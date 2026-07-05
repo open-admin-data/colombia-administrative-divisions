@@ -1,0 +1,45 @@
+{
+  "id": "CO23079",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Buenavista",
+    "en": "Buenavista",
+    "slug": "buenavista-co23079"
+  },
+  "code": {
+    "id": "CO23079",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.334",
+    "lon": "-74.95"
+  },
+  "metadata": {},
+  "source": {}
+}

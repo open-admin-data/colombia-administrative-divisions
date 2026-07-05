@@ -1,0 +1,45 @@
+{
+  "id": "CO05030",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Amagá",
+    "en": "Amaga",
+    "slug": "amaga-co05030"
+  },
+  "code": {
+    "id": "CO05030",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.028",
+    "lon": "-75.716"
+  },
+  "metadata": {},
+  "source": {}
+}

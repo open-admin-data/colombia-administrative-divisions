@@ -1,0 +1,45 @@
+{
+  "id": "CO73283",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Fresno",
+    "en": "Fresno",
+    "slug": "fresno-co73283"
+  },
+  "code": {
+    "id": "CO73283",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO73",
+    "level": 1,
+    "name": {
+      "local": "Tolima",
+      "en": "Tolima",
+      "slug": "tolima-co73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.185",
+    "lon": "-75.062"
+  },
+  "metadata": {},
+  "source": {}
+}

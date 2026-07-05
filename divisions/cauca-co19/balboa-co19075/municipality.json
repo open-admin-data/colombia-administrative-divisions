@@ -1,0 +1,45 @@
+{
+  "id": "CO19075",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Balboa",
+    "en": "Balboa",
+    "slug": "balboa-co19075"
+  },
+  "code": {
+    "id": "CO19075",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.915",
+    "lon": "-75.921"
+  },
+  "metadata": {},
+  "source": {}
+}

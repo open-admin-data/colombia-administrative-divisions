@@ -1,0 +1,317 @@
+[
+  {
+    "id": "CO81001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arauca",
+      "en": "Arauca",
+      "slug": "arauca-co81001"
+    },
+    "code": {
+      "id": "CO81001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO81",
+        "level": 1,
+        "name": {
+          "local": "Arauca",
+          "en": "Arauca",
+          "slug": "arauca-co81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.753",
+      "lon": "-70.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO81065",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arauquita",
+      "en": "Arauquita",
+      "slug": "arauquita-co81065"
+    },
+    "code": {
+      "id": "CO81065",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO81",
+        "level": 1,
+        "name": {
+          "local": "Arauca",
+          "en": "Arauca",
+          "slug": "arauca-co81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.727",
+      "lon": "-71.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO81220",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cravo Norte",
+      "en": "Cravo Norte",
+      "slug": "cravo-norte-co81220"
+    },
+    "code": {
+      "id": "CO81220",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO81",
+        "level": 1,
+        "name": {
+          "local": "Arauca",
+          "en": "Arauca",
+          "slug": "arauca-co81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.403",
+      "lon": "-70.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO81300",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fortul",
+      "en": "Fortul",
+      "slug": "fortul-co81300"
+    },
+    "code": {
+      "id": "CO81300",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO81",
+        "level": 1,
+        "name": {
+          "local": "Arauca",
+          "en": "Arauca",
+          "slug": "arauca-co81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.646",
+      "lon": "-71.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO81591",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Rondón",
+      "en": "Puerto Rondon",
+      "slug": "puerto-rondon-co81591"
+    },
+    "code": {
+      "id": "CO81591",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO81",
+        "level": 1,
+        "name": {
+          "local": "Arauca",
+          "en": "Arauca",
+          "slug": "arauca-co81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.479",
+      "lon": "-70.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO81736",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Saravena",
+      "en": "Saravena",
+      "slug": "saravena-co81736"
+    },
+    "code": {
+      "id": "CO81736",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO81",
+        "level": 1,
+        "name": {
+          "local": "Arauca",
+          "en": "Arauca",
+          "slug": "arauca-co81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.933",
+      "lon": "-71.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO81794",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tame",
+      "en": "Tame",
+      "slug": "tame-co81794"
+    },
+    "code": {
+      "id": "CO81794",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO81",
+        "level": 1,
+        "name": {
+          "local": "Arauca",
+          "en": "Arauca",
+          "slug": "arauca-co81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "-71.779"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

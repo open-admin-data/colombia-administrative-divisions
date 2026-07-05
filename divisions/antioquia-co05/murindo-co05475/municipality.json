@@ -1,0 +1,45 @@
+{
+  "id": "CO05475",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Murindó",
+    "en": "Murindo",
+    "slug": "murindo-co05475"
+  },
+  "code": {
+    "id": "CO05475",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.823",
+    "lon": "-76.723"
+  },
+  "metadata": {},
+  "source": {}
+}

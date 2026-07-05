@@ -1,0 +1,45 @@
+{
+  "id": "CO66594",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Quinchía",
+    "en": "Quinchia",
+    "slug": "quinchia-co66594"
+  },
+  "code": {
+    "id": "CO66594",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO66",
+    "level": 1,
+    "name": {
+      "local": "Risaralda",
+      "en": "Risaralda",
+      "slug": "risaralda-co66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.326",
+    "lon": "-75.718"
+  },
+  "metadata": {},
+  "source": {}
+}

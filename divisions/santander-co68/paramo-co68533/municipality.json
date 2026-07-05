@@ -1,0 +1,45 @@
+{
+  "id": "CO68533",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Páramo",
+    "en": "Paramo",
+    "slug": "paramo-co68533"
+  },
+  "code": {
+    "id": "CO68533",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.409",
+    "lon": "-73.175"
+  },
+  "metadata": {},
+  "source": {}
+}

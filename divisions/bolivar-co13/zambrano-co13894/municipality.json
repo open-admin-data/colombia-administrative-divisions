@@ -1,0 +1,45 @@
+{
+  "id": "CO13894",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Zambrano",
+    "en": "Zambrano",
+    "slug": "zambrano-co13894"
+  },
+  "code": {
+    "id": "CO13894",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.765",
+    "lon": "-74.899"
+  },
+  "metadata": {},
+  "source": {}
+}

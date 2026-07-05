@@ -1,0 +1,45 @@
+{
+  "id": "CO66088",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Belén de Umbría",
+    "en": "Belen de Umbria",
+    "slug": "belen-de-umbria-co66088"
+  },
+  "code": {
+    "id": "CO66088",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO66",
+    "level": 1,
+    "name": {
+      "local": "Risaralda",
+      "en": "Risaralda",
+      "slug": "risaralda-co66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.192",
+    "lon": "-75.866"
+  },
+  "metadata": {},
+  "source": {}
+}

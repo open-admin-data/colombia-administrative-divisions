@@ -1,0 +1,45 @@
+{
+  "id": "CO13667",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Martín de Loba",
+    "en": "San Martin de Loba",
+    "slug": "san-martin-de-loba-co13667"
+  },
+  "code": {
+    "id": "CO13667",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.763",
+    "lon": "-74.005"
+  },
+  "metadata": {},
+  "source": {}
+}

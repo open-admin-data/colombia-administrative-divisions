@@ -1,0 +1,45 @@
+{
+  "id": "CO76497",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Obando",
+    "en": "Obando",
+    "slug": "obando-co76497"
+  },
+  "code": {
+    "id": "CO76497",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO76",
+    "level": 1,
+    "name": {
+      "local": "Valle del Cauca",
+      "en": "Valle del Cauca",
+      "slug": "valle-del-cauca-co76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.591",
+    "lon": "-75.945"
+  },
+  "metadata": {},
+  "source": {}
+}

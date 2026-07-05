@@ -1,0 +1,45 @@
+{
+  "id": "CO05873",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Vigía del Fuerte",
+    "en": "Vigia del Fuerte",
+    "slug": "vigia-del-fuerte-co05873"
+  },
+  "code": {
+    "id": "CO05873",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.496",
+    "lon": "-76.741"
+  },
+  "metadata": {},
+  "source": {}
+}

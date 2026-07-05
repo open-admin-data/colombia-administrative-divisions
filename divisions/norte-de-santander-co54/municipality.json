@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "CO54003",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ábrego",
+      "en": "Abrego",
+      "slug": "abrego-co54003"
+    },
+    "code": {
+      "id": "CO54003",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.033",
+      "lon": "-73.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54051",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arboledas",
+      "en": "Arboledas",
+      "slug": "arboledas-co54051"
+    },
+    "code": {
+      "id": "CO54051",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.63",
+      "lon": "-72.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54099",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bochalema",
+      "en": "Bochalema",
+      "slug": "bochalema-co54099"
+    },
+    "code": {
+      "id": "CO54099",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.646",
+      "lon": "-72.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54109",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bucarasica",
+      "en": "Bucarasica",
+      "slug": "bucarasica-co54109"
+    },
+    "code": {
+      "id": "CO54109",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.086",
+      "lon": "-72.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54128",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cáchira",
+      "en": "Cachira",
+      "slug": "cachira-co54128"
+    },
+    "code": {
+      "id": "CO54128",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.679",
+      "lon": "-73.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54125",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cácota",
+      "en": "Cacota",
+      "slug": "cacota-co54125"
+    },
+    "code": {
+      "id": "CO54125",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.266",
+      "lon": "-72.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54172",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chinácota",
+      "en": "Chinacota",
+      "slug": "chinacota-co54172"
+    },
+    "code": {
+      "id": "CO54172",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.59",
+      "lon": "-72.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54174",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chitagá",
+      "en": "Chitaga",
+      "slug": "chitaga-co54174"
+    },
+    "code": {
+      "id": "CO54174",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.062",
+      "lon": "-72.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54206",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Convención",
+      "en": "Convencion",
+      "slug": "convencion-co54206"
+    },
+    "code": {
+      "id": "CO54206",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.87",
+      "lon": "-73.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54223",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cucutilla",
+      "en": "Cucutilla",
+      "slug": "cucutilla-co54223"
+    },
+    "code": {
+      "id": "CO54223",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.501",
+      "lon": "-72.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54239",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Durania",
+      "en": "Durania",
+      "slug": "durania-co54239"
+    },
+    "code": {
+      "id": "CO54239",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.76",
+      "lon": "-72.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54245",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Carmen",
+      "en": "El Carmen",
+      "slug": "el-carmen-co54245"
+    },
+    "code": {
+      "id": "CO54245",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.812",
+      "lon": "-76.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54250",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Tarra",
+      "en": "El Tarra",
+      "slug": "el-tarra-co54250"
+    },
+    "code": {
+      "id": "CO54250",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.687",
+      "lon": "-73.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54261",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Zulia",
+      "en": "El Zulia",
+      "slug": "el-zulia-co54261"
+    },
+    "code": {
+      "id": "CO54261",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.104",
+      "lon": "-72.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54313",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gramalote",
+      "en": "Gramalote",
+      "slug": "gramalote-co54313"
+    },
+    "code": {
+      "id": "CO54313",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.906",
+      "lon": "-72.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54344",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Hacarí",
+      "en": "Hacari",
+      "slug": "hacari-co54344"
+    },
+    "code": {
+      "id": "CO54344",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.365",
+      "lon": "-73.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54347",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Herrán",
+      "en": "Herran",
+      "slug": "herran-co54347"
+    },
+    "code": {
+      "id": "CO54347",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.492",
+      "lon": "-72.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54385",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Esperanza",
+      "en": "La Esperanza",
+      "slug": "la-esperanza-co54385"
+    },
+    "code": {
+      "id": "CO54385",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.699",
+      "lon": "-73.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54398",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Playa",
+      "en": "La Playa",
+      "slug": "la-playa-co54398"
+    },
+    "code": {
+      "id": "CO54398",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.264",
+      "lon": "-73.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54377",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Labateca",
+      "en": "Labateca",
+      "slug": "labateca-co54377"
+    },
+    "code": {
+      "id": "CO54377",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.261",
+      "lon": "-72.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54405",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Los Patios",
+      "en": "Los Patios",
+      "slug": "los-patios-co54405"
+    },
+    "code": {
+      "id": "CO54405",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.761",
+      "lon": "-72.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54418",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lourdes",
+      "en": "Lourdes",
+      "slug": "lourdes-co54418"
+    },
+    "code": {
+      "id": "CO54418",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.975",
+      "lon": "-72.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54480",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mutiscua",
+      "en": "Mutiscua",
+      "slug": "mutiscua-co54480"
+    },
+    "code": {
+      "id": "CO54480",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.319",
+      "lon": "-72.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54498",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ocaña",
+      "en": "Ocana",
+      "slug": "ocana-co54498"
+    },
+    "code": {
+      "id": "CO54498",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.234",
+      "lon": "-73.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54518",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pamplona",
+      "en": "Pamplona",
+      "slug": "pamplona-co54518"
+    },
+    "code": {
+      "id": "CO54518",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.373",
+      "lon": "-72.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pamplonita",
+      "en": "Pamplonita",
+      "slug": "pamplonita-co54520"
+    },
+    "code": {
+      "id": "CO54520",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.472",
+      "lon": "-72.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54553",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Santander",
+      "en": "Puerto Santander",
+      "slug": "puerto-santander-co54553"
+    },
+    "code": {
+      "id": "CO54553",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.324",
+      "lon": "-72.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54599",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ragonvalia",
+      "en": "Ragonvalia",
+      "slug": "ragonvalia-co54599"
+    },
+    "code": {
+      "id": "CO54599",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.6",
+      "lon": "-72.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54660",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Salazar",
+      "en": "Salazar",
+      "slug": "salazar-co54660"
+    },
+    "code": {
+      "id": "CO54660",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.788",
+      "lon": "-72.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54670",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Calixto",
+      "en": "San Calixto",
+      "slug": "san-calixto-co54670"
+    },
+    "code": {
+      "id": "CO54670",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.443",
+      "lon": "-73.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54673",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Cayetano",
+      "en": "San Cayetano",
+      "slug": "san-cayetano-co54673"
+    },
+    "code": {
+      "id": "CO54673",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.851",
+      "lon": "-72.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Cúcuta",
+      "en": "San Jose de Cucuta",
+      "slug": "san-jose-de-cucuta-co54001"
+    },
+    "code": {
+      "id": "CO54001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.051",
+      "lon": "-72.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54680",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santiago",
+      "en": "Santiago",
+      "slug": "santiago-co54680"
+    },
+    "code": {
+      "id": "CO54680",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.071",
+      "lon": "-76.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54720",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sardinata",
+      "en": "Sardinata",
+      "slug": "sardinata-co54720"
+    },
+    "code": {
+      "id": "CO54720",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.278",
+      "lon": "-72.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54743",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Silos",
+      "en": "Silos",
+      "slug": "silos-co54743"
+    },
+    "code": {
+      "id": "CO54743",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.185",
+      "lon": "-72.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54800",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Teorama",
+      "en": "Teorama",
+      "slug": "teorama-co54800"
+    },
+    "code": {
+      "id": "CO54800",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.759",
+      "lon": "-73.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54810",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tibú",
+      "en": "Tibu",
+      "slug": "tibu-co54810"
+    },
+    "code": {
+      "id": "CO54810",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.603",
+      "lon": "-72.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54820",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Toledo",
+      "en": "Toledo",
+      "slug": "toledo-co54820"
+    },
+    "code": {
+      "id": "CO54820",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.247",
+      "lon": "-72.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54871",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villa Caro",
+      "en": "Villa Caro",
+      "slug": "villa-caro-co54871"
+    },
+    "code": {
+      "id": "CO54871",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.945",
+      "lon": "-72.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO54874",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villa del Rosario",
+      "en": "Villa del Rosario",
+      "slug": "villa-del-rosario-co54874"
+    },
+    "code": {
+      "id": "CO54874",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO54",
+        "level": 1,
+        "name": {
+          "local": "Norte de Santander",
+          "en": "Norte de Santander",
+          "slug": "norte-de-santander-co54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.789",
+      "lon": "-72.475"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

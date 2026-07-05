@@ -1,0 +1,45 @@
+{
+  "id": "CO05079",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Barbosa",
+    "en": "Barbosa",
+    "slug": "barbosa-co05079"
+  },
+  "code": {
+    "id": "CO05079",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.438",
+    "lon": "-75.329"
+  },
+  "metadata": {},
+  "source": {}
+}

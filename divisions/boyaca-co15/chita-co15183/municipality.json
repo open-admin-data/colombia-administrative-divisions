@@ -1,0 +1,45 @@
+{
+  "id": "CO15183",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Chita",
+    "en": "Chita",
+    "slug": "chita-co15183"
+  },
+  "code": {
+    "id": "CO15183",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.093",
+    "lon": "-72.428"
+  },
+  "metadata": {},
+  "source": {}
+}

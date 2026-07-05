@@ -1,0 +1,45 @@
+{
+  "id": "CO73520",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Palocabildo",
+    "en": "Palocabildo",
+    "slug": "palocabildo-co73520"
+  },
+  "code": {
+    "id": "CO73520",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO73",
+    "level": 1,
+    "name": {
+      "local": "Tolima",
+      "en": "Tolima",
+      "slug": "tolima-co73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.089",
+    "lon": "-75.023"
+  },
+  "metadata": {},
+  "source": {}
+}

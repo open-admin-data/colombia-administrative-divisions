@@ -1,0 +1,45 @@
+{
+  "id": "CO81794",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tame",
+    "en": "Tame",
+    "slug": "tame-co81794"
+  },
+  "code": {
+    "id": "CO81794",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO81",
+    "level": 1,
+    "name": {
+      "local": "Arauca",
+      "en": "Arauca",
+      "slug": "arauca-co81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.38",
+    "lon": "-71.779"
+  },
+  "metadata": {},
+  "source": {}
+}

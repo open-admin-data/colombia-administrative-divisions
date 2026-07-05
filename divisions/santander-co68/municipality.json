@@ -1,0 +1,3917 @@
+[
+  {
+    "id": "CO68013",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aguada",
+      "en": "Aguada",
+      "slug": "aguada-co68013"
+    },
+    "code": {
+      "id": "CO68013",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.181",
+      "lon": "-73.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Albania",
+      "en": "Albania",
+      "slug": "albania-co68020"
+    },
+    "code": {
+      "id": "CO68020",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.791",
+      "lon": "-73.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68051",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aratoca",
+      "en": "Aratoca",
+      "slug": "aratoca-co68051"
+    },
+    "code": {
+      "id": "CO68051",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.726",
+      "lon": "-73.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68077",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Barbosa",
+      "en": "Barbosa",
+      "slug": "barbosa-co68077"
+    },
+    "code": {
+      "id": "CO68077",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.438",
+      "lon": "-75.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68079",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Barichara",
+      "en": "Barichara",
+      "slug": "barichara-co68079"
+    },
+    "code": {
+      "id": "CO68079",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.652",
+      "lon": "-73.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68081",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Barrancabermeja",
+      "en": "Barrancabermeja",
+      "slug": "barrancabermeja-co68081"
+    },
+    "code": {
+      "id": "CO68081",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.944",
+      "lon": "-73.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68092",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Betulia",
+      "en": "Betulia",
+      "slug": "betulia-co68092"
+    },
+    "code": {
+      "id": "CO68092",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.995",
+      "lon": "-73.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68101",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co68101"
+    },
+    "code": {
+      "id": "CO68101",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.356",
+      "lon": "-76.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bucaramanga",
+      "en": "Bucaramanga",
+      "slug": "bucaramanga-co68001"
+    },
+    "code": {
+      "id": "CO68001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.156",
+      "lon": "-73.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68121",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cabrera",
+      "en": "Cabrera",
+      "slug": "cabrera-co68121"
+    },
+    "code": {
+      "id": "CO68121",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.568",
+      "lon": "-73.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68132",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "California",
+      "en": "California",
+      "slug": "california-co68132"
+    },
+    "code": {
+      "id": "CO68132",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.358",
+      "lon": "-72.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68147",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Capitanejo",
+      "en": "Capitanejo",
+      "slug": "capitanejo-co68147"
+    },
+    "code": {
+      "id": "CO68147",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.523",
+      "lon": "-72.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68152",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carcasí",
+      "en": "Carcasi",
+      "slug": "carcasi-co68152"
+    },
+    "code": {
+      "id": "CO68152",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.66",
+      "lon": "-72.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68160",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cepitá",
+      "en": "Cepita",
+      "slug": "cepita-co68160"
+    },
+    "code": {
+      "id": "CO68160",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.757",
+      "lon": "-72.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68162",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cerrito",
+      "en": "Cerrito",
+      "slug": "cerrito-co68162"
+    },
+    "code": {
+      "id": "CO68162",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.897",
+      "lon": "-72.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68167",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Charalá",
+      "en": "Charala",
+      "slug": "charala-co68167"
+    },
+    "code": {
+      "id": "CO68167",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.209",
+      "lon": "-73.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68169",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Charta",
+      "en": "Charta",
+      "slug": "charta-co68169"
+    },
+    "code": {
+      "id": "CO68169",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.25",
+      "lon": "-72.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68176",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chima",
+      "en": "Chima",
+      "slug": "chima-co68176"
+    },
+    "code": {
+      "id": "CO68176",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "-73.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68179",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chipatá",
+      "en": "Chipata",
+      "slug": "chipata-co68179"
+    },
+    "code": {
+      "id": "CO68179",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.06",
+      "lon": "-73.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68190",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cimitarra",
+      "en": "Cimitarra",
+      "slug": "cimitarra-co68190"
+    },
+    "code": {
+      "id": "CO68190",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.353",
+      "lon": "-74.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68207",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Concepción",
+      "en": "Concepcion",
+      "slug": "concepcion-co68207"
+    },
+    "code": {
+      "id": "CO68207",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.794",
+      "lon": "-72.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68209",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Confines",
+      "en": "Confines",
+      "slug": "confines-co68209"
+    },
+    "code": {
+      "id": "CO68209",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.354",
+      "lon": "-73.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68211",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Contratación",
+      "en": "Contratacion",
+      "slug": "contratacion-co68211"
+    },
+    "code": {
+      "id": "CO68211",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.305",
+      "lon": "-73.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68217",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Coromoro",
+      "en": "Coromoro",
+      "slug": "coromoro-co68217"
+    },
+    "code": {
+      "id": "CO68217",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.231",
+      "lon": "-72.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68229",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Curití",
+      "en": "Curiti",
+      "slug": "curiti-co68229"
+    },
+    "code": {
+      "id": "CO68229",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.622",
+      "lon": "-73.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68235",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Carmen de Chucuri",
+      "en": "El Carmen de Chucuri",
+      "slug": "el-carmen-de-chucuri-co68235"
+    },
+    "code": {
+      "id": "CO68235",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.679",
+      "lon": "-73.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68245",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Guacamayo",
+      "en": "El Guacamayo",
+      "slug": "el-guacamayo-co68245"
+    },
+    "code": {
+      "id": "CO68245",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.256",
+      "lon": "-73.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68250",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Peñón",
+      "en": "El Penon",
+      "slug": "el-penon-co68250"
+    },
+    "code": {
+      "id": "CO68250",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.1",
+      "lon": "-73.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68255",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Playón",
+      "en": "El Playon",
+      "slug": "el-playon-co68255"
+    },
+    "code": {
+      "id": "CO68255",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.49",
+      "lon": "-73.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68264",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Encino",
+      "en": "Encino",
+      "slug": "encino-co68264"
+    },
+    "code": {
+      "id": "CO68264",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.079",
+      "lon": "-73.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68266",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Enciso",
+      "en": "Enciso",
+      "slug": "enciso-co68266"
+    },
+    "code": {
+      "id": "CO68266",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.657",
+      "lon": "-72.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68271",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Florián",
+      "en": "Florian",
+      "slug": "florian-co68271"
+    },
+    "code": {
+      "id": "CO68271",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.808",
+      "lon": "-73.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68276",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Floridablanca",
+      "en": "Floridablanca",
+      "slug": "floridablanca-co68276"
+    },
+    "code": {
+      "id": "CO68276",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.077",
+      "lon": "-73.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68296",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Galán",
+      "en": "Galan",
+      "slug": "galan-co68296"
+    },
+    "code": {
+      "id": "CO68296",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.671",
+      "lon": "-73.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68298",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gámbita",
+      "en": "Gambita",
+      "slug": "gambita-co68298"
+    },
+    "code": {
+      "id": "CO68298",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.928",
+      "lon": "-73.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68307",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Girón",
+      "en": "Giron",
+      "slug": "giron-co68307"
+    },
+    "code": {
+      "id": "CO68307",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.093",
+      "lon": "-73.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68318",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guaca",
+      "en": "Guaca",
+      "slug": "guaca-co68318"
+    },
+    "code": {
+      "id": "CO68318",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.93",
+      "lon": "-72.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68320",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guadalupe",
+      "en": "Guadalupe",
+      "slug": "guadalupe-co68320"
+    },
+    "code": {
+      "id": "CO68320",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.863",
+      "lon": "-75.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68322",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guapotá",
+      "en": "Guapota",
+      "slug": "guapota-co68322"
+    },
+    "code": {
+      "id": "CO68322",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.319",
+      "lon": "-73.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68324",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guavatá",
+      "en": "Guavata",
+      "slug": "guavata-co68324"
+    },
+    "code": {
+      "id": "CO68324",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.944",
+      "lon": "-73.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68327",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Güepsa",
+      "en": "Guepsa",
+      "slug": "guepsa-co68327"
+    },
+    "code": {
+      "id": "CO68327",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.034",
+      "lon": "-73.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68344",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Hato",
+      "en": "Hato",
+      "slug": "hato-co68344"
+    },
+    "code": {
+      "id": "CO68344",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.553",
+      "lon": "-73.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68368",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jesús María",
+      "en": "Jesus Maria",
+      "slug": "jesus-maria-co68368"
+    },
+    "code": {
+      "id": "CO68368",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.856",
+      "lon": "-73.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68370",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jordán",
+      "en": "Jordan",
+      "slug": "jordan-co68370"
+    },
+    "code": {
+      "id": "CO68370",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.673",
+      "lon": "-73.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68377",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Belleza",
+      "en": "La Belleza",
+      "slug": "la-belleza-co68377"
+    },
+    "code": {
+      "id": "CO68377",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.911",
+      "lon": "-74.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68397",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Paz",
+      "en": "La Paz",
+      "slug": "la-paz-co68397"
+    },
+    "code": {
+      "id": "CO68397",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.235",
+      "lon": "-73.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68385",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Landázuri",
+      "en": "Landazuri",
+      "slug": "landazuri-co68385"
+    },
+    "code": {
+      "id": "CO68385",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.29",
+      "lon": "-73.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68406",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lebrija",
+      "en": "Lebrija",
+      "slug": "lebrija-co68406"
+    },
+    "code": {
+      "id": "CO68406",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.246",
+      "lon": "-73.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68418",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Los Santos",
+      "en": "Los Santos",
+      "slug": "los-santos-co68418"
+    },
+    "code": {
+      "id": "CO68418",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.826",
+      "lon": "-73.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68425",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Macaravita",
+      "en": "Macaravita",
+      "slug": "macaravita-co68425"
+    },
+    "code": {
+      "id": "CO68425",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.504",
+      "lon": "-72.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68432",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Málaga",
+      "en": "Malaga",
+      "slug": "malaga-co68432"
+    },
+    "code": {
+      "id": "CO68432",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.719",
+      "lon": "-72.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68444",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Matanza",
+      "en": "Matanza",
+      "slug": "matanza-co68444"
+    },
+    "code": {
+      "id": "CO68444",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.317",
+      "lon": "-73.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68464",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mogotes",
+      "en": "Mogotes",
+      "slug": "mogotes-co68464"
+    },
+    "code": {
+      "id": "CO68464",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.511",
+      "lon": "-72.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68468",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Molagavita",
+      "en": "Molagavita",
+      "slug": "molagavita-co68468"
+    },
+    "code": {
+      "id": "CO68468",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.632",
+      "lon": "-72.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68498",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ocamonte",
+      "en": "Ocamonte",
+      "slug": "ocamonte-co68498"
+    },
+    "code": {
+      "id": "CO68498",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.346",
+      "lon": "-73.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68500",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Oiba",
+      "en": "Oiba",
+      "slug": "oiba-co68500"
+    },
+    "code": {
+      "id": "CO68500",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.211",
+      "lon": "-73.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68502",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Onzaga",
+      "en": "Onzaga",
+      "slug": "onzaga-co68502"
+    },
+    "code": {
+      "id": "CO68502",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.343",
+      "lon": "-72.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68522",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palmar",
+      "en": "Palmar",
+      "slug": "palmar-co68522"
+    },
+    "code": {
+      "id": "CO68522",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.529",
+      "lon": "-73.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68524",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palmas del Socorro",
+      "en": "Palmas del Socorro",
+      "slug": "palmas-del-socorro-co68524"
+    },
+    "code": {
+      "id": "CO68524",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.387",
+      "lon": "-73.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68533",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Páramo",
+      "en": "Paramo",
+      "slug": "paramo-co68533"
+    },
+    "code": {
+      "id": "CO68533",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.409",
+      "lon": "-73.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68547",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Piedecuesta",
+      "en": "Piedecuesta",
+      "slug": "piedecuesta-co68547"
+    },
+    "code": {
+      "id": "CO68547",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.951",
+      "lon": "-73.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68549",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pinchote",
+      "en": "Pinchote",
+      "slug": "pinchote-co68549"
+    },
+    "code": {
+      "id": "CO68549",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.516",
+      "lon": "-73.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68572",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puente Nacional",
+      "en": "Puente Nacional",
+      "slug": "puente-nacional-co68572"
+    },
+    "code": {
+      "id": "CO68572",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.836",
+      "lon": "-73.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68573",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Parra",
+      "en": "Puerto Parra",
+      "slug": "puerto-parra-co68573"
+    },
+    "code": {
+      "id": "CO68573",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.712",
+      "lon": "-73.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68575",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Wilches",
+      "en": "Puerto Wilches",
+      "slug": "puerto-wilches-co68575"
+    },
+    "code": {
+      "id": "CO68575",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.626",
+      "lon": "-73.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68615",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rionegro",
+      "en": "Rionegro",
+      "slug": "rionegro-co68615"
+    },
+    "code": {
+      "id": "CO68615",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.162",
+      "lon": "-75.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68655",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sabana de Torres",
+      "en": "Sabana de Torres",
+      "slug": "sabana-de-torres-co68655"
+    },
+    "code": {
+      "id": "CO68655",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.409",
+      "lon": "-73.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68669",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Andrés",
+      "en": "San Andres",
+      "slug": "san-andres-co68669"
+    },
+    "code": {
+      "id": "CO68669",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.551",
+      "lon": "-81.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68673",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Benito",
+      "en": "San Benito",
+      "slug": "san-benito-co68673"
+    },
+    "code": {
+      "id": "CO68673",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.104",
+      "lon": "-73.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68679",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Gil",
+      "en": "San Gil",
+      "slug": "san-gil-co68679"
+    },
+    "code": {
+      "id": "CO68679",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.56",
+      "lon": "-73.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68682",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Joaquín",
+      "en": "San Joaquin",
+      "slug": "san-joaquin-co68682"
+    },
+    "code": {
+      "id": "CO68682",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.472",
+      "lon": "-72.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68684",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Miranda",
+      "en": "San Jose de Miranda",
+      "slug": "san-jose-de-miranda-co68684"
+    },
+    "code": {
+      "id": "CO68684",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.631",
+      "lon": "-72.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68686",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-co68686"
+    },
+    "code": {
+      "id": "CO68686",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.571",
+      "lon": "-72.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68689",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Vicente de Chucurí",
+      "en": "San Vicente de Chucuri",
+      "slug": "san-vicente-de-chucuri-co68689"
+    },
+    "code": {
+      "id": "CO68689",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.86",
+      "lon": "-73.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68705",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Bárbara",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-co68705"
+    },
+    "code": {
+      "id": "CO68705",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.987",
+      "lon": "-72.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68720",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Helena del Opón",
+      "en": "Santa Helena del Opon",
+      "slug": "santa-helena-del-opon-co68720"
+    },
+    "code": {
+      "id": "CO68720",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.4",
+      "lon": "-73.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68745",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Simacota",
+      "en": "Simacota",
+      "slug": "simacota-co68745"
+    },
+    "code": {
+      "id": "CO68745",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.66",
+      "lon": "-73.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68755",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Socorro",
+      "en": "Socorro",
+      "slug": "socorro-co68755"
+    },
+    "code": {
+      "id": "CO68755",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.461",
+      "lon": "-73.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68770",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Suaita",
+      "en": "Suaita",
+      "slug": "suaita-co68770"
+    },
+    "code": {
+      "id": "CO68770",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.113",
+      "lon": "-73.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68773",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-co68773"
+    },
+    "code": {
+      "id": "CO68773",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.766",
+      "lon": "-74.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68780",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Suratá",
+      "en": "Surata",
+      "slug": "surata-co68780"
+    },
+    "code": {
+      "id": "CO68780",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.444",
+      "lon": "-72.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68820",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tona",
+      "en": "Tona",
+      "slug": "tona-co68820"
+    },
+    "code": {
+      "id": "CO68820",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.169",
+      "lon": "-72.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68855",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valle de San José",
+      "en": "Valle de San Jose",
+      "slug": "valle-de-san-jose-co68855"
+    },
+    "code": {
+      "id": "CO68855",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.438",
+      "lon": "-73.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68861",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Vélez",
+      "en": "Velez",
+      "slug": "velez-co68861"
+    },
+    "code": {
+      "id": "CO68861",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.25",
+      "lon": "-73.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68867",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Vetas",
+      "en": "Vetas",
+      "slug": "vetas-co68867"
+    },
+    "code": {
+      "id": "CO68867",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.325",
+      "lon": "-72.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68872",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villanueva",
+      "en": "Villanueva",
+      "slug": "villanueva-co68872"
+    },
+    "code": {
+      "id": "CO68872",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.487",
+      "lon": "-72.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO68895",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zapatoca",
+      "en": "Zapatoca",
+      "slug": "zapatoca-co68895"
+    },
+    "code": {
+      "id": "CO68895",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO68",
+        "level": 1,
+        "name": {
+          "local": "Santander",
+          "en": "Santander",
+          "slug": "santander-co68"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.878",
+      "lon": "-73.31"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

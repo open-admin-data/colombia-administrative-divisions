@@ -1,0 +1,45 @@
+{
+  "id": "CO47703",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Zenón",
+    "en": "San Zenon",
+    "slug": "san-zenon-co47703"
+  },
+  "code": {
+    "id": "CO47703",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO47",
+    "level": 1,
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-co47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.346",
+    "lon": "-74.356"
+  },
+  "metadata": {},
+  "source": {}
+}

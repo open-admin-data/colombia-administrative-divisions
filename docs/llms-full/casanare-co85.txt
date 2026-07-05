@@ -1,0 +1,104 @@
+# Casanare — Colombia Administrative Divisions
+
+> 19 municipalitys
+> Code: CO85
+> Coordinates: 5.585, -71.643
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Aguazul
+
+Code: CO85010, Coordinates: 5.095, -72.494
+
+
+### Chámeza (Chameza)
+
+Code: CO85015, Coordinates: 5.225, -72.863
+
+
+### Hato Corozal
+
+Code: CO85125, Coordinates: 6.084, -70.938
+
+
+### La Salina
+
+Code: CO85136, Coordinates: 6.206, -72.351
+
+
+### Maní (Mani)
+
+Code: CO85139, Coordinates: 4.722, -72.26
+
+
+### Monterrey
+
+Code: CO85162, Coordinates: 4.81, -72.824
+
+
+### Nunchía (Nunchia)
+
+Code: CO85225, Coordinates: 5.491, -72.074
+
+
+### Orocué (Orocue)
+
+Code: CO85230, Coordinates: 4.976, -71.561
+
+
+### Paz de Ariporo
+
+Code: CO85250, Coordinates: 5.786, -71.066
+
+
+### Pore
+
+Code: CO85263, Coordinates: 5.646, -71.863
+
+
+### Recetor
+
+Code: CO85279, Coordinates: 5.271, -72.776
+
+
+### Sabanalarga
+
+Code: CO85300, Coordinates: 4.826, -72.988
+
+
+### Sácama (Sacama)
+
+Code: CO85315, Coordinates: 6.048, -72.184
+
+
+### San Luis de Palenque
+
+Code: CO85325, Coordinates: 5.244, -71.546
+
+
+### Támara (Tamara)
+
+Code: CO85400, Coordinates: 5.887, -72.21
+
+
+### Tauramena
+
+Code: CO85410, Coordinates: 4.645, -72.599
+
+
+### Trinidad
+
+Code: CO85430, Coordinates: 5.423, -71.293
+
+
+### Villanueva
+
+Code: CO85440, Coordinates: 4.487, -72.766
+
+
+### Yopal
+
+Code: CO85001, Coordinates: 5.216, -72.26
+
+

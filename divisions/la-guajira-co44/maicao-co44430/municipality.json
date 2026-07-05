@@ -1,0 +1,45 @@
+{
+  "id": "CO44430",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Maicao",
+    "en": "Maicao",
+    "slug": "maicao-co44430"
+  },
+  "code": {
+    "id": "CO44430",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO44",
+    "level": 1,
+    "name": {
+      "local": "La Guajira",
+      "en": "La Guajira",
+      "slug": "la-guajira-co44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.323",
+    "lon": "-72.46"
+  },
+  "metadata": {},
+  "source": {}
+}

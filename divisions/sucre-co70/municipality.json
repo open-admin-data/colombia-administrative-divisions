@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "CO70110",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buenavista",
+      "en": "Buenavista",
+      "slug": "buenavista-co70110"
+    },
+    "code": {
+      "id": "CO70110",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.334",
+      "lon": "-74.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70124",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caimito",
+      "en": "Caimito",
+      "slug": "caimito-co70124"
+    },
+    "code": {
+      "id": "CO70124",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.786",
+      "lon": "-75.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70230",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chalán",
+      "en": "Chalan",
+      "slug": "chalan-co70230"
+    },
+    "code": {
+      "id": "CO70230",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.579",
+      "lon": "-75.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70204",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Colosó",
+      "en": "Coloso",
+      "slug": "coloso-co70204"
+    },
+    "code": {
+      "id": "CO70204",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.168",
+      "lon": "-75.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70215",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Corozal",
+      "en": "Corozal",
+      "slug": "corozal-co70215"
+    },
+    "code": {
+      "id": "CO70215",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.206",
+      "lon": "-75.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70221",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Coveñas",
+      "en": "Covenas",
+      "slug": "covenas-co70221"
+    },
+    "code": {
+      "id": "CO70221",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.401",
+      "lon": "-75.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70233",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Roble",
+      "en": "El Roble",
+      "slug": "el-roble-co70233"
+    },
+    "code": {
+      "id": "CO70233",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.082",
+      "lon": "-75.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70235",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Galeras",
+      "en": "Galeras",
+      "slug": "galeras-co70235"
+    },
+    "code": {
+      "id": "CO70235",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.117",
+      "lon": "-74.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70265",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guaranda",
+      "en": "Guaranda",
+      "slug": "guaranda-co70265"
+    },
+    "code": {
+      "id": "CO70265",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.383",
+      "lon": "-74.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70400",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Unión",
+      "en": "La Union",
+      "slug": "la-union-co70400"
+    },
+    "code": {
+      "id": "CO70400",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.804",
+      "lon": "-75.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70418",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Los Palmitos",
+      "en": "Los Palmitos",
+      "slug": "los-palmitos-co70418"
+    },
+    "code": {
+      "id": "CO70418",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.418",
+      "lon": "-75.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70429",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Majagual",
+      "en": "Majagual",
+      "slug": "majagual-co70429"
+    },
+    "code": {
+      "id": "CO70429",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.553",
+      "lon": "-74.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70473",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Morroa",
+      "en": "Morroa",
+      "slug": "morroa-co70473"
+    },
+    "code": {
+      "id": "CO70473",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.39",
+      "lon": "-75.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70508",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ovejas",
+      "en": "Ovejas",
+      "slug": "ovejas-co70508"
+    },
+    "code": {
+      "id": "CO70508",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.547",
+      "lon": "-75.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70523",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palmito",
+      "en": "Palmito",
+      "slug": "palmito-co70523"
+    },
+    "code": {
+      "id": "CO70523",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.318",
+      "lon": "-75.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70670",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sampués",
+      "en": "Sampues",
+      "slug": "sampues-co70670"
+    },
+    "code": {
+      "id": "CO70670",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.166",
+      "lon": "-75.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70678",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Benito Abad",
+      "en": "San Benito Abad",
+      "slug": "san-benito-abad-co70678"
+    },
+    "code": {
+      "id": "CO70678",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.843",
+      "lon": "-74.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70823",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Toluviejo",
+      "en": "San Jose de Toluviejo",
+      "slug": "san-jose-de-toluviejo-co70823"
+    },
+    "code": {
+      "id": "CO70823",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.168",
+      "lon": "-75.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70702",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan de Betulia",
+      "en": "San Juan de Betulia",
+      "slug": "san-juan-de-betulia-co70702"
+    },
+    "code": {
+      "id": "CO70702",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.289",
+      "lon": "-75.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70742",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Luis de Sincé",
+      "en": "San Luis de Since",
+      "slug": "san-luis-de-since-co70742"
+    },
+    "code": {
+      "id": "CO70742",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.259",
+      "lon": "-75.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70708",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Marcos",
+      "en": "San Marcos",
+      "slug": "san-marcos-co70708"
+    },
+    "code": {
+      "id": "CO70708",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.598",
+      "lon": "-75.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70713",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Onofre",
+      "en": "San Onofre",
+      "slug": "san-onofre-co70713"
+    },
+    "code": {
+      "id": "CO70713",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.808",
+      "lon": "-75.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70717",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-co70717"
+    },
+    "code": {
+      "id": "CO70717",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.387",
+      "lon": "-75.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70820",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santiago de Tolú",
+      "en": "Santiago de Tolu",
+      "slug": "santiago-de-tolu-co70820"
+    },
+    "code": {
+      "id": "CO70820",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.521",
+      "lon": "-75.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sincelejo",
+      "en": "Sincelejo",
+      "slug": "sincelejo-co70001"
+    },
+    "code": {
+      "id": "CO70001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.315",
+      "lon": "-75.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO70771",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-co70771"
+    },
+    "code": {
+      "id": "CO70771",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO70",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-co70"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.766",
+      "lon": "-74.761"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

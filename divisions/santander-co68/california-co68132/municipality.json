@@ -1,0 +1,45 @@
+{
+  "id": "CO68132",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "California",
+    "en": "California",
+    "slug": "california-co68132"
+  },
+  "code": {
+    "id": "CO68132",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.358",
+    "lon": "-72.919"
+  },
+  "metadata": {},
+  "source": {}
+}

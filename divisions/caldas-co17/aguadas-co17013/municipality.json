@@ -1,0 +1,45 @@
+{
+  "id": "CO17013",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Aguadas",
+    "en": "Aguadas",
+    "slug": "aguadas-co17013"
+  },
+  "code": {
+    "id": "CO17013",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO17",
+    "level": 1,
+    "name": {
+      "local": "Caldas",
+      "en": "Caldas",
+      "slug": "caldas-co17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.588",
+    "lon": "-75.444"
+  },
+  "metadata": {},
+  "source": {}
+}

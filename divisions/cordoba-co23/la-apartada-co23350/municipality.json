@@ -1,0 +1,45 @@
+{
+  "id": "CO23350",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Apartada",
+    "en": "La Apartada",
+    "slug": "la-apartada-co23350"
+  },
+  "code": {
+    "id": "CO23350",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.058",
+    "lon": "-75.291"
+  },
+  "metadata": {},
+  "source": {}
+}

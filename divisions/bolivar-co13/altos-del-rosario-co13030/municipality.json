@@ -1,0 +1,45 @@
+{
+  "id": "CO13030",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Altos del Rosario",
+    "en": "Altos del Rosario",
+    "slug": "altos-del-rosario-co13030"
+  },
+  "code": {
+    "id": "CO13030",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.744",
+    "lon": "-74.202"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO68276",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Floridablanca",
+    "en": "Floridablanca",
+    "slug": "floridablanca-co68276"
+  },
+  "code": {
+    "id": "CO68276",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.077",
+    "lon": "-73.074"
+  },
+  "metadata": {},
+  "source": {}
+}

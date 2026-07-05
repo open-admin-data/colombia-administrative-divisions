@@ -1,0 +1,45 @@
+{
+  "id": "CO05148",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Carmen de Viboral",
+    "en": "El Carmen de Viboral",
+    "slug": "el-carmen-de-viboral-co05148"
+  },
+  "code": {
+    "id": "CO05148",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.003",
+    "lon": "-75.282"
+  },
+  "metadata": {},
+  "source": {}
+}

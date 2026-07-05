@@ -1,0 +1,45 @@
+{
+  "id": "CO54313",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Gramalote",
+    "en": "Gramalote",
+    "slug": "gramalote-co54313"
+  },
+  "code": {
+    "id": "CO54313",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO54",
+    "level": 1,
+    "name": {
+      "local": "Norte de Santander",
+      "en": "Norte de Santander",
+      "slug": "norte-de-santander-co54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.906",
+    "lon": "-72.813"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO20770",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Martín",
+    "en": "San Martin",
+    "slug": "san-martin-co20770"
+  },
+  "code": {
+    "id": "CO20770",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.523",
+    "lon": "-72.92"
+  },
+  "metadata": {},
+  "source": {}
+}

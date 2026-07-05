@@ -1,0 +1,45 @@
+{
+  "id": "CO25168",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Chaguaní",
+    "en": "Chaguani",
+    "slug": "chaguani-co25168"
+  },
+  "code": {
+    "id": "CO25168",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO25",
+    "level": 1,
+    "name": {
+      "local": "Cundinamarca",
+      "en": "Cundinamarca",
+      "slug": "cundinamarca-co25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.965",
+    "lon": "-74.655"
+  },
+  "metadata": {},
+  "source": {}
+}

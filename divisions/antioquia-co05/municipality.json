@@ -1,0 +1,5627 @@
+[
+  {
+    "id": "CO05002",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Abejorral",
+      "en": "Abejorral",
+      "slug": "abejorral-co05002"
+    },
+    "code": {
+      "id": "CO05002",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.816",
+      "lon": "-75.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05004",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Abriaquí",
+      "en": "Abriaqui",
+      "slug": "abriaqui-co05004"
+    },
+    "code": {
+      "id": "CO05004",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.646",
+      "lon": "-76.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05021",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Alejandría",
+      "en": "Alejandria",
+      "slug": "alejandria-co05021"
+    },
+    "code": {
+      "id": "CO05021",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.358",
+      "lon": "-75.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Amagá",
+      "en": "Amaga",
+      "slug": "amaga-co05030"
+    },
+    "code": {
+      "id": "CO05030",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.028",
+      "lon": "-75.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05031",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Amalfi",
+      "en": "Amalfi",
+      "slug": "amalfi-co05031"
+    },
+    "code": {
+      "id": "CO05031",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.941",
+      "lon": "-74.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05034",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andes",
+      "en": "Andes",
+      "slug": "andes-co05034"
+    },
+    "code": {
+      "id": "CO05034",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.64",
+      "lon": "-75.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05036",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Angelópolis",
+      "en": "Angelopolis",
+      "slug": "angelopolis-co05036"
+    },
+    "code": {
+      "id": "CO05036",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.132",
+      "lon": "-75.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05038",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Angostura",
+      "en": "Angostura",
+      "slug": "angostura-co05038"
+    },
+    "code": {
+      "id": "CO05038",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.861",
+      "lon": "-75.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Anorí",
+      "en": "Anori",
+      "slug": "anori-co05040"
+    },
+    "code": {
+      "id": "CO05040",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.2",
+      "lon": "-75.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05044",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Anzá",
+      "en": "Anza",
+      "slug": "anza-co05044"
+    },
+    "code": {
+      "id": "CO05044",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.321",
+      "lon": "-75.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Apartadó",
+      "en": "Apartado",
+      "slug": "apartado-co05045"
+    },
+    "code": {
+      "id": "CO05045",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.891",
+      "lon": "-76.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05051",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arboletes",
+      "en": "Arboletes",
+      "slug": "arboletes-co05051"
+    },
+    "code": {
+      "id": "CO05051",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.594",
+      "lon": "-76.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05055",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Argelia",
+      "en": "Argelia",
+      "slug": "argelia-co05055"
+    },
+    "code": {
+      "id": "CO05055",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.709",
+      "lon": "-76.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05059",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Armenia",
+      "en": "Armenia",
+      "slug": "armenia-co05059"
+    },
+    "code": {
+      "id": "CO05059",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.501",
+      "lon": "-75.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05079",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Barbosa",
+      "en": "Barbosa",
+      "slug": "barbosa-co05079"
+    },
+    "code": {
+      "id": "CO05079",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.438",
+      "lon": "-75.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05088",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bello",
+      "en": "Bello",
+      "slug": "bello-co05088"
+    },
+    "code": {
+      "id": "CO05088",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.354",
+      "lon": "-75.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05086",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Belmira",
+      "en": "Belmira",
+      "slug": "belmira-co05086"
+    },
+    "code": {
+      "id": "CO05086",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.647",
+      "lon": "-75.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05091",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Betania",
+      "en": "Betania",
+      "slug": "betania-co05091"
+    },
+    "code": {
+      "id": "CO05091",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.728",
+      "lon": "-75.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05093",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Betulia",
+      "en": "Betulia",
+      "slug": "betulia-co05093"
+    },
+    "code": {
+      "id": "CO05093",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.995",
+      "lon": "-73.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05107",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Briceño",
+      "en": "Briceno",
+      "slug": "briceno-co05107"
+    },
+    "code": {
+      "id": "CO05107",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.099",
+      "lon": "-75.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05113",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buriticá",
+      "en": "Buritica",
+      "slug": "buritica-co05113"
+    },
+    "code": {
+      "id": "CO05113",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.802",
+      "lon": "-75.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05120",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cáceres",
+      "en": "Caceres",
+      "slug": "caceres-co05120"
+    },
+    "code": {
+      "id": "CO05120",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.667",
+      "lon": "-75.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05125",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caicedo",
+      "en": "Caicedo",
+      "slug": "caicedo-co05125"
+    },
+    "code": {
+      "id": "CO05125",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.421",
+      "lon": "-75.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05129",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caldas",
+      "en": "Caldas",
+      "slug": "caldas-co05129"
+    },
+    "code": {
+      "id": "CO05129",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.057",
+      "lon": "-75.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05134",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Campamento",
+      "en": "Campamento",
+      "slug": "campamento-co05134"
+    },
+    "code": {
+      "id": "CO05134",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.035",
+      "lon": "-75.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05138",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cañasgordas",
+      "en": "Canasgordas",
+      "slug": "canasgordas-co05138"
+    },
+    "code": {
+      "id": "CO05138",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.818",
+      "lon": "-76.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05142",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caracolí",
+      "en": "Caracoli",
+      "slug": "caracoli-co05142"
+    },
+    "code": {
+      "id": "CO05142",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.358",
+      "lon": "-74.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05145",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caramanta",
+      "en": "Caramanta",
+      "slug": "caramanta-co05145"
+    },
+    "code": {
+      "id": "CO05145",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.557",
+      "lon": "-75.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05147",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carepa",
+      "en": "Carepa",
+      "slug": "carepa-co05147"
+    },
+    "code": {
+      "id": "CO05147",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.794",
+      "lon": "-76.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05150",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carolina",
+      "en": "Carolina",
+      "slug": "carolina-co05150"
+    },
+    "code": {
+      "id": "CO05150",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.754",
+      "lon": "-75.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05154",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caucasia",
+      "en": "Caucasia",
+      "slug": "caucasia-co05154"
+    },
+    "code": {
+      "id": "CO05154",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.823",
+      "lon": "-75.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05172",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chigorodó",
+      "en": "Chigorodo",
+      "slug": "chigorodo-co05172"
+    },
+    "code": {
+      "id": "CO05172",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.622",
+      "lon": "-76.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05190",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cisneros",
+      "en": "Cisneros",
+      "slug": "cisneros-co05190"
+    },
+    "code": {
+      "id": "CO05190",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.554",
+      "lon": "-75.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05101",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciudad Bolívar",
+      "en": "Ciudad Bolivar",
+      "slug": "ciudad-bolivar-co05101"
+    },
+    "code": {
+      "id": "CO05101",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.848",
+      "lon": "-76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05197",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cocorná",
+      "en": "Cocorna",
+      "slug": "cocorna-co05197"
+    },
+    "code": {
+      "id": "CO05197",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.009",
+      "lon": "-75.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05206",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Concepción",
+      "en": "Concepcion",
+      "slug": "concepcion-co05206"
+    },
+    "code": {
+      "id": "CO05206",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.794",
+      "lon": "-72.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05209",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Concordia",
+      "en": "Concordia",
+      "slug": "concordia-co05209"
+    },
+    "code": {
+      "id": "CO05209",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.231",
+      "lon": "-74.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05212",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Copacabana",
+      "en": "Copacabana",
+      "slug": "copacabana-co05212"
+    },
+    "code": {
+      "id": "CO05212",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.353",
+      "lon": "-75.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05234",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dabeiba",
+      "en": "Dabeiba",
+      "slug": "dabeiba-co05234"
+    },
+    "code": {
+      "id": "CO05234",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.968",
+      "lon": "-76.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05237",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Donmatías",
+      "en": "Donmatias",
+      "slug": "donmatias-co05237"
+    },
+    "code": {
+      "id": "CO05237",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.508",
+      "lon": "-75.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05240",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ebéjico",
+      "en": "Ebejico",
+      "slug": "ebejico-co05240"
+    },
+    "code": {
+      "id": "CO05240",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.318",
+      "lon": "-75.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05250",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Bagre",
+      "en": "El Bagre",
+      "slug": "el-bagre-co05250"
+    },
+    "code": {
+      "id": "CO05250",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.721",
+      "lon": "-74.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05148",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Carmen de Viboral",
+      "en": "El Carmen de Viboral",
+      "slug": "el-carmen-de-viboral-co05148"
+    },
+    "code": {
+      "id": "CO05148",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.003",
+      "lon": "-75.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05697",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Santuario",
+      "en": "El Santuario",
+      "slug": "el-santuario-co05697"
+    },
+    "code": {
+      "id": "CO05697",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.035",
+      "lon": "-75.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05264",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Entrerríos",
+      "en": "Entrerrios",
+      "slug": "entrerrios-co05264"
+    },
+    "code": {
+      "id": "CO05264",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.607",
+      "lon": "-75.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05266",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Envigado",
+      "en": "Envigado",
+      "slug": "envigado-co05266"
+    },
+    "code": {
+      "id": "CO05266",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.159",
+      "lon": "-75.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05282",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fredonia",
+      "en": "Fredonia",
+      "slug": "fredonia-co05282"
+    },
+    "code": {
+      "id": "CO05282",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.903",
+      "lon": "-75.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05284",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Frontino",
+      "en": "Frontino",
+      "slug": "frontino-co05284"
+    },
+    "code": {
+      "id": "CO05284",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.699",
+      "lon": "-76.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05306",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Giraldo",
+      "en": "Giraldo",
+      "slug": "giraldo-co05306"
+    },
+    "code": {
+      "id": "CO05306",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.661",
+      "lon": "-75.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05308",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Girardota",
+      "en": "Girardota",
+      "slug": "girardota-co05308"
+    },
+    "code": {
+      "id": "CO05308",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.376",
+      "lon": "-75.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05310",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gómez Plata",
+      "en": "Gomez Plata",
+      "slug": "gomez-plata-co05310"
+    },
+    "code": {
+      "id": "CO05310",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.709",
+      "lon": "-75.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05313",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Granada",
+      "en": "Granada",
+      "slug": "granada-co05313"
+    },
+    "code": {
+      "id": "CO05313",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.492",
+      "lon": "-73.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05315",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guadalupe",
+      "en": "Guadalupe",
+      "slug": "guadalupe-co05315"
+    },
+    "code": {
+      "id": "CO05315",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.863",
+      "lon": "-75.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05318",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guarne",
+      "en": "Guarne",
+      "slug": "guarne-co05318"
+    },
+    "code": {
+      "id": "CO05318",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.268",
+      "lon": "-75.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05321",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guatapé",
+      "en": "Guatape",
+      "slug": "guatape-co05321"
+    },
+    "code": {
+      "id": "CO05321",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.256",
+      "lon": "-75.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05347",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Heliconia",
+      "en": "Heliconia",
+      "slug": "heliconia-co05347"
+    },
+    "code": {
+      "id": "CO05347",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.216",
+      "lon": "-75.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05353",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Hispania",
+      "en": "Hispania",
+      "slug": "hispania-co05353"
+    },
+    "code": {
+      "id": "CO05353",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.799",
+      "lon": "-75.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05360",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Itagüí",
+      "en": "Itagui",
+      "slug": "itagui-co05360"
+    },
+    "code": {
+      "id": "CO05360",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.183",
+      "lon": "-75.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05361",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ituango",
+      "en": "Ituango",
+      "slug": "ituango-co05361"
+    },
+    "code": {
+      "id": "CO05361",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.294",
+      "lon": "-75.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05364",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jardín",
+      "en": "Jardin",
+      "slug": "jardin-co05364"
+    },
+    "code": {
+      "id": "CO05364",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.576",
+      "lon": "-75.831"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05368",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jericó",
+      "en": "Jerico",
+      "slug": "jerico-co05368"
+    },
+    "code": {
+      "id": "CO05368",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.758",
+      "lon": "-75.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05376",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Ceja",
+      "en": "La Ceja",
+      "slug": "la-ceja-co05376"
+    },
+    "code": {
+      "id": "CO05376",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.979",
+      "lon": "-75.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05380",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Estrella",
+      "en": "La Estrella",
+      "slug": "la-estrella-co05380"
+    },
+    "code": {
+      "id": "CO05380",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.135",
+      "lon": "-75.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05390",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Pintada",
+      "en": "La Pintada",
+      "slug": "la-pintada-co05390"
+    },
+    "code": {
+      "id": "CO05390",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.749",
+      "lon": "-75.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05400",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Unión",
+      "en": "La Union",
+      "slug": "la-union-co05400"
+    },
+    "code": {
+      "id": "CO05400",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.804",
+      "lon": "-75.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05411",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Liborina",
+      "en": "Liborina",
+      "slug": "liborina-co05411"
+    },
+    "code": {
+      "id": "CO05411",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.721",
+      "lon": "-75.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05425",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Maceo",
+      "en": "Maceo",
+      "slug": "maceo-co05425"
+    },
+    "code": {
+      "id": "CO05425",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.527",
+      "lon": "-74.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05440",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Marinilla",
+      "en": "Marinilla",
+      "slug": "marinilla-co05440"
+    },
+    "code": {
+      "id": "CO05440",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.18",
+      "lon": "-75.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Medellín",
+      "en": "Medellin",
+      "slug": "medellin-co05001"
+    },
+    "code": {
+      "id": "CO05001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.255",
+      "lon": "-75.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05467",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Montebello",
+      "en": "Montebello",
+      "slug": "montebello-co05467"
+    },
+    "code": {
+      "id": "CO05467",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.926",
+      "lon": "-75.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05475",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Murindó",
+      "en": "Murindo",
+      "slug": "murindo-co05475"
+    },
+    "code": {
+      "id": "CO05475",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.823",
+      "lon": "-76.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05480",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mutatá",
+      "en": "Mutata",
+      "slug": "mutata-co05480"
+    },
+    "code": {
+      "id": "CO05480",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.328",
+      "lon": "-76.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05483",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co05483"
+    },
+    "code": {
+      "id": "CO05483",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.279",
+      "lon": "-77.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05495",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nechí",
+      "en": "Nechi",
+      "slug": "nechi-co05495"
+    },
+    "code": {
+      "id": "CO05495",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.967",
+      "lon": "-74.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05490",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Necoclí",
+      "en": "Necocli",
+      "slug": "necocli-co05490"
+    },
+    "code": {
+      "id": "CO05490",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.436",
+      "lon": "-76.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05501",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Olaya",
+      "en": "Olaya",
+      "slug": "olaya-co05501"
+    },
+    "code": {
+      "id": "CO05501",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.607",
+      "lon": "-75.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05541",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Peñol",
+      "en": "Penol",
+      "slug": "penol-co05541"
+    },
+    "code": {
+      "id": "CO05541",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.231",
+      "lon": "-75.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05543",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Peque",
+      "en": "Peque",
+      "slug": "peque-co05543"
+    },
+    "code": {
+      "id": "CO05543",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.057",
+      "lon": "-75.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05576",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pueblorrico",
+      "en": "Pueblorrico",
+      "slug": "pueblorrico-co05576"
+    },
+    "code": {
+      "id": "CO05576",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.823",
+      "lon": "-75.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05579",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Berrío",
+      "en": "Puerto Berrio",
+      "slug": "puerto-berrio-co05579"
+    },
+    "code": {
+      "id": "CO05579",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.497",
+      "lon": "-74.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05585",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Nare",
+      "en": "Puerto Nare",
+      "slug": "puerto-nare-co05585"
+    },
+    "code": {
+      "id": "CO05585",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.114",
+      "lon": "-74.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05591",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Triunfo",
+      "en": "Puerto Triunfo",
+      "slug": "puerto-triunfo-co05591"
+    },
+    "code": {
+      "id": "CO05591",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.993",
+      "lon": "-74.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05604",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Remedios",
+      "en": "Remedios",
+      "slug": "remedios-co05604"
+    },
+    "code": {
+      "id": "CO05604",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.957",
+      "lon": "-74.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05607",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Retiro",
+      "en": "Retiro",
+      "slug": "retiro-co05607"
+    },
+    "code": {
+      "id": "CO05607",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.05",
+      "lon": "-75.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05615",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rionegro",
+      "en": "Rionegro",
+      "slug": "rionegro-co05615"
+    },
+    "code": {
+      "id": "CO05615",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.162",
+      "lon": "-75.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05628",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sabanalarga",
+      "en": "Sabanalarga",
+      "slug": "sabanalarga-co05628"
+    },
+    "code": {
+      "id": "CO05628",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.826",
+      "lon": "-72.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05631",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sabaneta",
+      "en": "Sabaneta",
+      "slug": "sabaneta-co05631"
+    },
+    "code": {
+      "id": "CO05631",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.138",
+      "lon": "-75.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05642",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Salgar",
+      "en": "Salgar",
+      "slug": "salgar-co05642"
+    },
+    "code": {
+      "id": "CO05642",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.967",
+      "lon": "-75.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05647",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Andrés de Cuerquía",
+      "en": "San Andres de Cuerquia",
+      "slug": "san-andres-de-cuerquia-co05647"
+    },
+    "code": {
+      "id": "CO05647",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.035",
+      "lon": "-75.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05649",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Carlos",
+      "en": "San Carlos",
+      "slug": "san-carlos-co05649"
+    },
+    "code": {
+      "id": "CO05649",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.685",
+      "lon": "-75.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05652",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-co05652"
+    },
+    "code": {
+      "id": "CO05652",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.132",
+      "lon": "-76.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05656",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Jerónimo",
+      "en": "San Jeronimo",
+      "slug": "san-jeronimo-co05656"
+    },
+    "code": {
+      "id": "CO05656",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.432",
+      "lon": "-75.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05658",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de la Montaña",
+      "en": "San Jose de la Montana",
+      "slug": "san-jose-de-la-montana-co05658"
+    },
+    "code": {
+      "id": "CO05658",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.819",
+      "lon": "-75.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05659",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan de Urabá",
+      "en": "San Juan de Uraba",
+      "slug": "san-juan-de-uraba-co05659"
+    },
+    "code": {
+      "id": "CO05659",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.696",
+      "lon": "-76.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05660",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-co05660"
+    },
+    "code": {
+      "id": "CO05660",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.135",
+      "lon": "-75.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05664",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pedro de los Milagros",
+      "en": "San Pedro de los Milagros",
+      "slug": "san-pedro-de-los-milagros-co05664"
+    },
+    "code": {
+      "id": "CO05664",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.035",
+      "lon": "-75.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05665",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pedro de Urabá",
+      "en": "San Pedro de Uraba",
+      "slug": "san-pedro-de-uraba-co05665"
+    },
+    "code": {
+      "id": "CO05665",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.382",
+      "lon": "-76.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05667",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Rafael",
+      "en": "San Rafael",
+      "slug": "san-rafael-co05667"
+    },
+    "code": {
+      "id": "CO05667",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.303",
+      "lon": "-75.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05670",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Roque",
+      "en": "San Roque",
+      "slug": "san-roque-co05670"
+    },
+    "code": {
+      "id": "CO05670",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.452",
+      "lon": "-74.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05674",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Vicente Ferrer",
+      "en": "San Vicente Ferrer",
+      "slug": "san-vicente-ferrer-co05674"
+    },
+    "code": {
+      "id": "CO05674",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.035",
+      "lon": "-75.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05679",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Bárbara",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-co05679"
+    },
+    "code": {
+      "id": "CO05679",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.987",
+      "lon": "-72.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05042",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Fé de Antioquia",
+      "en": "Santa Fe de Antioquia",
+      "slug": "santa-fe-de-antioquia-co05042"
+    },
+    "code": {
+      "id": "CO05042",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.531",
+      "lon": "-75.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05686",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rosa de Osos",
+      "en": "Santa Rosa de Osos",
+      "slug": "santa-rosa-de-osos-co05686"
+    },
+    "code": {
+      "id": "CO05686",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.679",
+      "lon": "-75.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05690",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santo Domingo",
+      "en": "Santo Domingo",
+      "slug": "santo-domingo-co05690"
+    },
+    "code": {
+      "id": "CO05690",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.488",
+      "lon": "-75.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05736",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Segovia",
+      "en": "Segovia",
+      "slug": "segovia-co05736"
+    },
+    "code": {
+      "id": "CO05736",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.289",
+      "lon": "-74.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05756",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sonsón",
+      "en": "Sonson",
+      "slug": "sonson-co05756"
+    },
+    "code": {
+      "id": "CO05756",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.742",
+      "lon": "-75.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05761",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sopetrán",
+      "en": "Sopetran",
+      "slug": "sopetran-co05761"
+    },
+    "code": {
+      "id": "CO05761",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.507",
+      "lon": "-75.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05789",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Támesis",
+      "en": "Tamesis",
+      "slug": "tamesis-co05789"
+    },
+    "code": {
+      "id": "CO05789",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.668",
+      "lon": "-75.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05790",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tarazá",
+      "en": "Taraza",
+      "slug": "taraza-co05790"
+    },
+    "code": {
+      "id": "CO05790",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.471",
+      "lon": "-75.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05792",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tarso",
+      "en": "Tarso",
+      "slug": "tarso-co05792"
+    },
+    "code": {
+      "id": "CO05792",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.866",
+      "lon": "-75.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05809",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Titiribí",
+      "en": "Titiribi",
+      "slug": "titiribi-co05809"
+    },
+    "code": {
+      "id": "CO05809",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.061",
+      "lon": "-75.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05819",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Toledo",
+      "en": "Toledo",
+      "slug": "toledo-co05819"
+    },
+    "code": {
+      "id": "CO05819",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.247",
+      "lon": "-72.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05837",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Turbo",
+      "en": "Turbo",
+      "slug": "turbo-co05837"
+    },
+    "code": {
+      "id": "CO05837",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.049",
+      "lon": "-76.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05842",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Uramita",
+      "en": "Uramita",
+      "slug": "uramita-co05842"
+    },
+    "code": {
+      "id": "CO05842",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.918",
+      "lon": "-76.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05847",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Urrao",
+      "en": "Urrao",
+      "slug": "urrao-co05847"
+    },
+    "code": {
+      "id": "CO05847",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.353",
+      "lon": "-76.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05854",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valdivia",
+      "en": "Valdivia",
+      "slug": "valdivia-co05854"
+    },
+    "code": {
+      "id": "CO05854",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.297",
+      "lon": "-75.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05856",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valparaíso",
+      "en": "Valparaiso",
+      "slug": "valparaiso-co05856"
+    },
+    "code": {
+      "id": "CO05856",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.136",
+      "lon": "-75.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05858",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Vegachí",
+      "en": "Vegachi",
+      "slug": "vegachi-co05858"
+    },
+    "code": {
+      "id": "CO05858",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.834",
+      "lon": "-74.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05861",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Venecia",
+      "en": "Venecia",
+      "slug": "venecia-co05861"
+    },
+    "code": {
+      "id": "CO05861",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.06",
+      "lon": "-74.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05873",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Vigía del Fuerte",
+      "en": "Vigia del Fuerte",
+      "slug": "vigia-del-fuerte-co05873"
+    },
+    "code": {
+      "id": "CO05873",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.496",
+      "lon": "-76.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05885",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yalí",
+      "en": "Yali",
+      "slug": "yali-co05885"
+    },
+    "code": {
+      "id": "CO05885",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.725",
+      "lon": "-74.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05887",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yarumal",
+      "en": "Yarumal",
+      "slug": "yarumal-co05887"
+    },
+    "code": {
+      "id": "CO05887",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.008",
+      "lon": "-75.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05890",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yolombó",
+      "en": "Yolombo",
+      "slug": "yolombo-co05890"
+    },
+    "code": {
+      "id": "CO05890",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.662",
+      "lon": "-74.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05893",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yondó",
+      "en": "Yondo",
+      "slug": "yondo-co05893"
+    },
+    "code": {
+      "id": "CO05893",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.035",
+      "lon": "-75.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO05895",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zaragoza",
+      "en": "Zaragoza",
+      "slug": "zaragoza-co05895"
+    },
+    "code": {
+      "id": "CO05895",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO05",
+        "level": 1,
+        "name": {
+          "local": "Antioquia",
+          "en": "Antioquia",
+          "slug": "antioquia-co05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.552",
+      "lon": "-74.894"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "CO27361",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Istmina",
+    "en": "Istmina",
+    "slug": "istmina-co27361"
+  },
+  "code": {
+    "id": "CO27361",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO27",
+    "level": 1,
+    "name": {
+      "local": "Chocó",
+      "en": "Choco",
+      "slug": "choco-co27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.773",
+    "lon": "-76.832"
+  },
+  "metadata": {},
+  "source": {}
+}

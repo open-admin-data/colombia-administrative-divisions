@@ -1,0 +1,45 @@
+{
+  "id": "CO66572",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pueblo Rico",
+    "en": "Pueblo Rico",
+    "slug": "pueblo-rico-co66572"
+  },
+  "code": {
+    "id": "CO66572",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO66",
+    "level": 1,
+    "name": {
+      "local": "Risaralda",
+      "en": "Risaralda",
+      "slug": "risaralda-co66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.289",
+    "lon": "-76.079"
+  },
+  "metadata": {},
+  "source": {}
+}

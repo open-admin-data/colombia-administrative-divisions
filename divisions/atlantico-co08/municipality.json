@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "CO08078",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Baranoa",
+      "en": "Baranoa",
+      "slug": "baranoa-co08078"
+    },
+    "code": {
+      "id": "CO08078",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.786",
+      "lon": "-74.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Barranquilla",
+      "en": "Barranquilla",
+      "slug": "barranquilla-co08001"
+    },
+    "code": {
+      "id": "CO08001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.716",
+      "lon": "-75.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08137",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Campo de la Cruz",
+      "en": "Campo de la Cruz",
+      "slug": "campo-de-la-cruz-co08137"
+    },
+    "code": {
+      "id": "CO08137",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "-74.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08141",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Candelaria",
+      "en": "Candelaria",
+      "slug": "candelaria-co08141"
+    },
+    "code": {
+      "id": "CO08141",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.395",
+      "lon": "-76.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08296",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Galapa",
+      "en": "Galapa",
+      "slug": "galapa-co08296"
+    },
+    "code": {
+      "id": "CO08296",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.885",
+      "lon": "-74.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08372",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Juan de Acosta",
+      "en": "Juan de Acosta",
+      "slug": "juan-de-acosta-co08372"
+    },
+    "code": {
+      "id": "CO08372",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.821",
+      "lon": "-75.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08421",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Luruaco",
+      "en": "Luruaco",
+      "slug": "luruaco-co08421"
+    },
+    "code": {
+      "id": "CO08421",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.638",
+      "lon": "-75.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08433",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Malambo",
+      "en": "Malambo",
+      "slug": "malambo-co08433"
+    },
+    "code": {
+      "id": "CO08433",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.865",
+      "lon": "-74.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08436",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Manatí",
+      "en": "Manati",
+      "slug": "manati-co08436"
+    },
+    "code": {
+      "id": "CO08436",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.444",
+      "lon": "-74.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palmar de Varela",
+      "en": "Palmar de Varela",
+      "slug": "palmar-de-varela-co08520"
+    },
+    "code": {
+      "id": "CO08520",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.689",
+      "lon": "-74.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08549",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Piojó",
+      "en": "Piojo",
+      "slug": "piojo-co08549"
+    },
+    "code": {
+      "id": "CO08549",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.75",
+      "lon": "-75.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08558",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Polonuevo",
+      "en": "Polonuevo",
+      "slug": "polonuevo-co08558"
+    },
+    "code": {
+      "id": "CO08558",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.754",
+      "lon": "-74.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08560",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ponedera",
+      "en": "Ponedera",
+      "slug": "ponedera-co08560"
+    },
+    "code": {
+      "id": "CO08560",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.637",
+      "lon": "-74.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08573",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Colombia",
+      "en": "Puerto Colombia",
+      "slug": "puerto-colombia-co08573"
+    },
+    "code": {
+      "id": "CO08573",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.483",
+      "lon": "-68.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08606",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Repelón",
+      "en": "Repelon",
+      "slug": "repelon-co08606"
+    },
+    "code": {
+      "id": "CO08606",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.499",
+      "lon": "-75.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08634",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sabanagrande",
+      "en": "Sabanagrande",
+      "slug": "sabanagrande-co08634"
+    },
+    "code": {
+      "id": "CO08634",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.797",
+      "lon": "-74.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08638",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sabanalarga",
+      "en": "Sabanalarga",
+      "slug": "sabanalarga-co08638"
+    },
+    "code": {
+      "id": "CO08638",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.826",
+      "lon": "-72.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08675",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Lucía",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-co08675"
+    },
+    "code": {
+      "id": "CO08675",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.358",
+      "lon": "-74.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08685",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santo Tomás",
+      "en": "Santo Tomas",
+      "slug": "santo-tomas-co08685"
+    },
+    "code": {
+      "id": "CO08685",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.727",
+      "lon": "-74.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08758",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Soledad",
+      "en": "Soledad",
+      "slug": "soledad-co08758"
+    },
+    "code": {
+      "id": "CO08758",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.906",
+      "lon": "-74.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08770",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Suan",
+      "en": "Suan",
+      "slug": "suan-co08770"
+    },
+    "code": {
+      "id": "CO08770",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.329",
+      "lon": "-74.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08832",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tubará",
+      "en": "Tubara",
+      "slug": "tubara-co08832"
+    },
+    "code": {
+      "id": "CO08832",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.889",
+      "lon": "-74.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO08849",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Usiacurí",
+      "en": "Usiacuri",
+      "slug": "usiacuri-co08849"
+    },
+    "code": {
+      "id": "CO08849",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO08",
+        "level": 1,
+        "name": {
+          "local": "Atlántico",
+          "en": "Atlantico",
+          "slug": "atlantico-co08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.738",
+      "lon": "-74.984"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

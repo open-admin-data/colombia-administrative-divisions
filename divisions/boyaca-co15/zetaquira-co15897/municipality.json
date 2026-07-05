@@ -1,0 +1,45 @@
+{
+  "id": "CO15897",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Zetaquira",
+    "en": "Zetaquira",
+    "slug": "zetaquira-co15897"
+  },
+  "code": {
+    "id": "CO15897",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.281",
+    "lon": "-73.178"
+  },
+  "metadata": {},
+  "source": {}
+}

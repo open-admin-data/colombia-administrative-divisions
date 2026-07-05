@@ -1,0 +1,5222 @@
+[
+  {
+    "id": "CO25001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agua de Dios",
+      "en": "Agua de Dios",
+      "slug": "agua-de-dios-co25001"
+    },
+    "code": {
+      "id": "CO25001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.382",
+      "lon": "-74.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25019",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Albán",
+      "en": "Alban",
+      "slug": "alban-co25019"
+    },
+    "code": {
+      "id": "CO25019",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.893",
+      "lon": "-74.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Anapoima",
+      "en": "Anapoima",
+      "slug": "anapoima-co25035"
+    },
+    "code": {
+      "id": "CO25035",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.558",
+      "lon": "-74.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25040",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Anolaima",
+      "en": "Anolaima",
+      "slug": "anolaima-co25040"
+    },
+    "code": {
+      "id": "CO25040",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.788",
+      "lon": "-74.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25599",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Apulo",
+      "en": "Apulo",
+      "slug": "apulo-co25599"
+    },
+    "code": {
+      "id": "CO25599",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.513",
+      "lon": "-74.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25053",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arbeláez",
+      "en": "Arbelaez",
+      "slug": "arbelaez-co25053"
+    },
+    "code": {
+      "id": "CO25053",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.229",
+      "lon": "-74.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25086",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Beltrán",
+      "en": "Beltran",
+      "slug": "beltran-co25086"
+    },
+    "code": {
+      "id": "CO25086",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.731",
+      "lon": "-74.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25095",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bituima",
+      "en": "Bituima",
+      "slug": "bituima-co25095"
+    },
+    "code": {
+      "id": "CO25095",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.865",
+      "lon": "-74.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25099",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bojacá",
+      "en": "Bojaca",
+      "slug": "bojaca-co25099"
+    },
+    "code": {
+      "id": "CO25099",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.689",
+      "lon": "-74.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25120",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cabrera",
+      "en": "Cabrera",
+      "slug": "cabrera-co25120"
+    },
+    "code": {
+      "id": "CO25120",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.568",
+      "lon": "-73.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25123",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cachipay",
+      "en": "Cachipay",
+      "slug": "cachipay-co25123"
+    },
+    "code": {
+      "id": "CO25123",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.719",
+      "lon": "-74.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25126",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cajicá",
+      "en": "Cajica",
+      "slug": "cajica-co25126"
+    },
+    "code": {
+      "id": "CO25126",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.932",
+      "lon": "-74.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25148",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caparrapí",
+      "en": "Caparrapi",
+      "slug": "caparrapi-co25148"
+    },
+    "code": {
+      "id": "CO25148",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.374",
+      "lon": "-74.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25151",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cáqueza",
+      "en": "Caqueza",
+      "slug": "caqueza-co25151"
+    },
+    "code": {
+      "id": "CO25151",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.393",
+      "lon": "-73.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25154",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carmen de Carupa",
+      "en": "Carmen de Carupa",
+      "slug": "carmen-de-carupa-co25154"
+    },
+    "code": {
+      "id": "CO25154",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.341",
+      "lon": "-73.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25168",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chaguaní",
+      "en": "Chaguani",
+      "slug": "chaguani-co25168"
+    },
+    "code": {
+      "id": "CO25168",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.965",
+      "lon": "-74.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25175",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chía",
+      "en": "Chia",
+      "slug": "chia-co25175"
+    },
+    "code": {
+      "id": "CO25175",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.872",
+      "lon": "-74.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25178",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chipaque",
+      "en": "Chipaque",
+      "slug": "chipaque-co25178"
+    },
+    "code": {
+      "id": "CO25178",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.407",
+      "lon": "-74.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25181",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Choachí",
+      "en": "Choachi",
+      "slug": "choachi-co25181"
+    },
+    "code": {
+      "id": "CO25181",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.587",
+      "lon": "-73.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25183",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chocontá",
+      "en": "Choconta",
+      "slug": "choconta-co25183"
+    },
+    "code": {
+      "id": "CO25183",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.114",
+      "lon": "-73.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25200",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cogua",
+      "en": "Cogua",
+      "slug": "cogua-co25200"
+    },
+    "code": {
+      "id": "CO25200",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.112",
+      "lon": "-73.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25214",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cota",
+      "en": "Cota",
+      "slug": "cota-co25214"
+    },
+    "code": {
+      "id": "CO25214",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.774",
+      "lon": "-74.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25224",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cucunubá",
+      "en": "Cucunuba",
+      "slug": "cucunuba-co25224"
+    },
+    "code": {
+      "id": "CO25224",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.23",
+      "lon": "-73.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25245",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Colegio",
+      "en": "El Colegio",
+      "slug": "el-colegio-co25245"
+    },
+    "code": {
+      "id": "CO25245",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.552",
+      "lon": "-74.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25258",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Peñón",
+      "en": "El Penon",
+      "slug": "el-penon-co25258"
+    },
+    "code": {
+      "id": "CO25258",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.1",
+      "lon": "-73.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25260",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Rosal",
+      "en": "El Rosal",
+      "slug": "el-rosal-co25260"
+    },
+    "code": {
+      "id": "CO25260",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.876",
+      "lon": "-74.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25269",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Facatativá",
+      "en": "Facatativa",
+      "slug": "facatativa-co25269"
+    },
+    "code": {
+      "id": "CO25269",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.832",
+      "lon": "-74.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25279",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fómeque",
+      "en": "Fomeque",
+      "slug": "fomeque-co25279"
+    },
+    "code": {
+      "id": "CO25279",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.519",
+      "lon": "-73.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25281",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fosca",
+      "en": "Fosca",
+      "slug": "fosca-co25281"
+    },
+    "code": {
+      "id": "CO25281",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.316",
+      "lon": "-73.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25286",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Funza",
+      "en": "Funza",
+      "slug": "funza-co25286"
+    },
+    "code": {
+      "id": "CO25286",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.733",
+      "lon": "-74.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25288",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fúquene",
+      "en": "Fuquene",
+      "slug": "fuquene-co25288"
+    },
+    "code": {
+      "id": "CO25288",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.418",
+      "lon": "-73.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25290",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fusagasugá",
+      "en": "Fusagasuga",
+      "slug": "fusagasuga-co25290"
+    },
+    "code": {
+      "id": "CO25290",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.324",
+      "lon": "-74.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25293",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gachalá",
+      "en": "Gachala",
+      "slug": "gachala-co25293"
+    },
+    "code": {
+      "id": "CO25293",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.684",
+      "lon": "-73.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25295",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gachancipá",
+      "en": "Gachancipa",
+      "slug": "gachancipa-co25295"
+    },
+    "code": {
+      "id": "CO25295",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.008",
+      "lon": "-73.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25297",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gachetá",
+      "en": "Gacheta",
+      "slug": "gacheta-co25297"
+    },
+    "code": {
+      "id": "CO25297",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.857",
+      "lon": "-73.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25299",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gama",
+      "en": "Gama",
+      "slug": "gama-co25299"
+    },
+    "code": {
+      "id": "CO25299",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.725",
+      "lon": "-73.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25307",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Girardot",
+      "en": "Girardot",
+      "slug": "girardot-co25307"
+    },
+    "code": {
+      "id": "CO25307",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.339",
+      "lon": "-74.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25312",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Granada",
+      "en": "Granada",
+      "slug": "granada-co25312"
+    },
+    "code": {
+      "id": "CO25312",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.492",
+      "lon": "-73.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25317",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guachetá",
+      "en": "Guacheta",
+      "slug": "guacheta-co25317"
+    },
+    "code": {
+      "id": "CO25317",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.389",
+      "lon": "-73.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25320",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guaduas",
+      "en": "Guaduas",
+      "slug": "guaduas-co25320"
+    },
+    "code": {
+      "id": "CO25320",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.176",
+      "lon": "-74.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25322",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guasca",
+      "en": "Guasca",
+      "slug": "guasca-co25322"
+    },
+    "code": {
+      "id": "CO25322",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.793",
+      "lon": "-73.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25324",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guataquí",
+      "en": "Guataqui",
+      "slug": "guataqui-co25324"
+    },
+    "code": {
+      "id": "CO25324",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.517",
+      "lon": "-74.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25326",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guatavita",
+      "en": "Guatavita",
+      "slug": "guatavita-co25326"
+    },
+    "code": {
+      "id": "CO25326",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.903",
+      "lon": "-73.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25328",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guayabal de Síquima",
+      "en": "Guayabal de Siquima",
+      "slug": "guayabal-de-siquima-co25328"
+    },
+    "code": {
+      "id": "CO25328",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.884",
+      "lon": "-74.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25335",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guayabetal",
+      "en": "Guayabetal",
+      "slug": "guayabetal-co25335"
+    },
+    "code": {
+      "id": "CO25335",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.235",
+      "lon": "-73.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25339",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gutiérrez",
+      "en": "Gutierrez",
+      "slug": "gutierrez-co25339"
+    },
+    "code": {
+      "id": "CO25339",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.154",
+      "lon": "-74.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25368",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jerusalén",
+      "en": "Jerusalen",
+      "slug": "jerusalen-co25368"
+    },
+    "code": {
+      "id": "CO25368",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.582",
+      "lon": "-74.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25372",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Junín",
+      "en": "Junin",
+      "slug": "junin-co25372"
+    },
+    "code": {
+      "id": "CO25372",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.717",
+      "lon": "-73.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25377",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Calera",
+      "en": "La Calera",
+      "slug": "la-calera-co25377"
+    },
+    "code": {
+      "id": "CO25377",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.701",
+      "lon": "-73.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25386",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Mesa",
+      "en": "La Mesa",
+      "slug": "la-mesa-co25386"
+    },
+    "code": {
+      "id": "CO25386",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.657",
+      "lon": "-74.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25394",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Palma",
+      "en": "La Palma",
+      "slug": "la-palma-co25394"
+    },
+    "code": {
+      "id": "CO25394",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.329",
+      "lon": "-74.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25398",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Peña",
+      "en": "La Pena",
+      "slug": "la-pena-co25398"
+    },
+    "code": {
+      "id": "CO25398",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.207",
+      "lon": "-74.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25402",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Vega",
+      "en": "La Vega",
+      "slug": "la-vega-co25402"
+    },
+    "code": {
+      "id": "CO25402",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.063",
+      "lon": "-76.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25407",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lenguazaque",
+      "en": "Lenguazaque",
+      "slug": "lenguazaque-co25407"
+    },
+    "code": {
+      "id": "CO25407",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.307",
+      "lon": "-73.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25426",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Machetá",
+      "en": "Macheta",
+      "slug": "macheta-co25426"
+    },
+    "code": {
+      "id": "CO25426",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.037",
+      "lon": "-73.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25430",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Madrid",
+      "en": "Madrid",
+      "slug": "madrid-co25430"
+    },
+    "code": {
+      "id": "CO25430",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.781",
+      "lon": "-74.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25436",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Manta",
+      "en": "Manta",
+      "slug": "manta-co25436"
+    },
+    "code": {
+      "id": "CO25436",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.992",
+      "lon": "-73.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25438",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Medina",
+      "en": "Medina",
+      "slug": "medina-co25438"
+    },
+    "code": {
+      "id": "CO25438",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.496",
+      "lon": "-73.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25473",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mosquera",
+      "en": "Mosquera",
+      "slug": "mosquera-co25473"
+    },
+    "code": {
+      "id": "CO25473",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.404",
+      "lon": "-78.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25483",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co25483"
+    },
+    "code": {
+      "id": "CO25483",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.279",
+      "lon": "-77.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25486",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nemocón",
+      "en": "Nemocon",
+      "slug": "nemocon-co25486"
+    },
+    "code": {
+      "id": "CO25486",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.102",
+      "lon": "-73.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25488",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nilo",
+      "en": "Nilo",
+      "slug": "nilo-co25488"
+    },
+    "code": {
+      "id": "CO25488",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.281",
+      "lon": "-74.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25489",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nimaima",
+      "en": "Nimaima",
+      "slug": "nimaima-co25489"
+    },
+    "code": {
+      "id": "CO25489",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.133",
+      "lon": "-74.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25491",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nocaima",
+      "en": "Nocaima",
+      "slug": "nocaima-co25491"
+    },
+    "code": {
+      "id": "CO25491",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.061",
+      "lon": "-74.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25513",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pacho",
+      "en": "Pacho",
+      "slug": "pacho-co25513"
+    },
+    "code": {
+      "id": "CO25513",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.181",
+      "lon": "-74.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25518",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paime",
+      "en": "Paime",
+      "slug": "paime-co25518"
+    },
+    "code": {
+      "id": "CO25518",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.4",
+      "lon": "-74.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25524",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pandi",
+      "en": "Pandi",
+      "slug": "pandi-co25524"
+    },
+    "code": {
+      "id": "CO25524",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.177",
+      "lon": "-74.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paratebueno",
+      "en": "Paratebueno",
+      "slug": "paratebueno-co25530"
+    },
+    "code": {
+      "id": "CO25530",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.454",
+      "lon": "-73.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25535",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pasca",
+      "en": "Pasca",
+      "slug": "pasca-co25535"
+    },
+    "code": {
+      "id": "CO25535",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.291",
+      "lon": "-74.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25572",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Salgar",
+      "en": "Puerto Salgar",
+      "slug": "puerto-salgar-co25572"
+    },
+    "code": {
+      "id": "CO25572",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.631",
+      "lon": "-74.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25580",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pulí",
+      "en": "Puli",
+      "slug": "puli-co25580"
+    },
+    "code": {
+      "id": "CO25580",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.691",
+      "lon": "-74.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25592",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quebradanegra",
+      "en": "Quebradanegra",
+      "slug": "quebradanegra-co25592"
+    },
+    "code": {
+      "id": "CO25592",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.106",
+      "lon": "-74.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25594",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quetame",
+      "en": "Quetame",
+      "slug": "quetame-co25594"
+    },
+    "code": {
+      "id": "CO25594",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.338",
+      "lon": "-73.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25596",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quipile",
+      "en": "Quipile",
+      "slug": "quipile-co25596"
+    },
+    "code": {
+      "id": "CO25596",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.703",
+      "lon": "-74.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25612",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ricaurte",
+      "en": "Ricaurte",
+      "slug": "ricaurte-co25612"
+    },
+    "code": {
+      "id": "CO25612",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.256",
+      "lon": "-78.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25645",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Antonio del Tequendama",
+      "en": "San Antonio del Tequendama",
+      "slug": "san-antonio-del-tequendama-co25645"
+    },
+    "code": {
+      "id": "CO25645",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.597",
+      "lon": "-74.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25649",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Bernardo",
+      "en": "San Bernardo",
+      "slug": "san-bernardo-co25649"
+    },
+    "code": {
+      "id": "CO25649",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.526",
+      "lon": "-77.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25653",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Cayetano",
+      "en": "San Cayetano",
+      "slug": "san-cayetano-co25653"
+    },
+    "code": {
+      "id": "CO25653",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.851",
+      "lon": "-72.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25658",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-co25658"
+    },
+    "code": {
+      "id": "CO25658",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.132",
+      "lon": "-76.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25662",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan de Rioseco",
+      "en": "San Juan de Rioseco",
+      "slug": "san-juan-de-rioseco-co25662"
+    },
+    "code": {
+      "id": "CO25662",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.851",
+      "lon": "-74.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25718",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sasaima",
+      "en": "Sasaima",
+      "slug": "sasaima-co25718"
+    },
+    "code": {
+      "id": "CO25718",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.953",
+      "lon": "-74.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25736",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sesquilé",
+      "en": "Sesquile",
+      "slug": "sesquile-co25736"
+    },
+    "code": {
+      "id": "CO25736",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.013",
+      "lon": "-73.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25740",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sibaté",
+      "en": "Sibate",
+      "slug": "sibate-co25740"
+    },
+    "code": {
+      "id": "CO25740",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.468",
+      "lon": "-74.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25743",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Silvania",
+      "en": "Silvania",
+      "slug": "silvania-co25743"
+    },
+    "code": {
+      "id": "CO25743",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.428",
+      "lon": "-74.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25745",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Simijaca",
+      "en": "Simijaca",
+      "slug": "simijaca-co25745"
+    },
+    "code": {
+      "id": "CO25745",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.506",
+      "lon": "-73.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25754",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Soacha",
+      "en": "Soacha",
+      "slug": "soacha-co25754"
+    },
+    "code": {
+      "id": "CO25754",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.564",
+      "lon": "-74.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25758",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sopó",
+      "en": "Sopo",
+      "slug": "sopo-co25758"
+    },
+    "code": {
+      "id": "CO25758",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.901",
+      "lon": "-73.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25769",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Subachoque",
+      "en": "Subachoque",
+      "slug": "subachoque-co25769"
+    },
+    "code": {
+      "id": "CO25769",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.965",
+      "lon": "-74.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25772",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Suesca",
+      "en": "Suesca",
+      "slug": "suesca-co25772"
+    },
+    "code": {
+      "id": "CO25772",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.127",
+      "lon": "-73.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25777",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Supatá",
+      "en": "Supata",
+      "slug": "supata-co25777"
+    },
+    "code": {
+      "id": "CO25777",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.059",
+      "lon": "-74.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25779",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Susa",
+      "en": "Susa",
+      "slug": "susa-co25779"
+    },
+    "code": {
+      "id": "CO25779",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.444",
+      "lon": "-73.831"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25781",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sutatausa",
+      "en": "Sutatausa",
+      "slug": "sutatausa-co25781"
+    },
+    "code": {
+      "id": "CO25781",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.242",
+      "lon": "-73.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25785",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tabio",
+      "en": "Tabio",
+      "slug": "tabio-co25785"
+    },
+    "code": {
+      "id": "CO25785",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.954",
+      "lon": "-74.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25793",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tausa",
+      "en": "Tausa",
+      "slug": "tausa-co25793"
+    },
+    "code": {
+      "id": "CO25793",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.193",
+      "lon": "-73.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25797",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tena",
+      "en": "Tena",
+      "slug": "tena-co25797"
+    },
+    "code": {
+      "id": "CO25797",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.651",
+      "lon": "-74.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25799",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tenjo",
+      "en": "Tenjo",
+      "slug": "tenjo-co25799"
+    },
+    "code": {
+      "id": "CO25799",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.826",
+      "lon": "-74.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25805",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tibacuy",
+      "en": "Tibacuy",
+      "slug": "tibacuy-co25805"
+    },
+    "code": {
+      "id": "CO25805",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.32",
+      "lon": "-74.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25807",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tibirita",
+      "en": "Tibirita",
+      "slug": "tibirita-co25807"
+    },
+    "code": {
+      "id": "CO25807",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.085",
+      "lon": "-73.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25815",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tocaima",
+      "en": "Tocaima",
+      "slug": "tocaima-co25815"
+    },
+    "code": {
+      "id": "CO25815",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.451",
+      "lon": "-74.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25817",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tocancipá",
+      "en": "Tocancipa",
+      "slug": "tocancipa-co25817"
+    },
+    "code": {
+      "id": "CO25817",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.976",
+      "lon": "-73.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25823",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Topaipí",
+      "en": "Topaipi",
+      "slug": "topaipi-co25823"
+    },
+    "code": {
+      "id": "CO25823",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.354",
+      "lon": "-74.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25839",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ubalá",
+      "en": "Ubala",
+      "slug": "ubala-co25839"
+    },
+    "code": {
+      "id": "CO25839",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.7",
+      "lon": "-73.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25841",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ubaque",
+      "en": "Ubaque",
+      "slug": "ubaque-co25841"
+    },
+    "code": {
+      "id": "CO25841",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.495",
+      "lon": "-73.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25845",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Une",
+      "en": "Une",
+      "slug": "une-co25845"
+    },
+    "code": {
+      "id": "CO25845",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.302",
+      "lon": "-74.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25851",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Útica",
+      "en": "Utica",
+      "slug": "utica-co25851"
+    },
+    "code": {
+      "id": "CO25851",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.193",
+      "lon": "-74.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25506",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Venecia",
+      "en": "Venecia",
+      "slug": "venecia-co25506"
+    },
+    "code": {
+      "id": "CO25506",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.06",
+      "lon": "-74.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25862",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Vergara",
+      "en": "Vergara",
+      "slug": "vergara-co25862"
+    },
+    "code": {
+      "id": "CO25862",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.124",
+      "lon": "-74.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25867",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Vianí",
+      "en": "Viani",
+      "slug": "viani-co25867"
+    },
+    "code": {
+      "id": "CO25867",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.889",
+      "lon": "-74.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25843",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villa de San Diego de Ubaté",
+      "en": "Villa de San Diego de Ubate",
+      "slug": "villa-de-san-diego-de-ubate-co25843"
+    },
+    "code": {
+      "id": "CO25843",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.762",
+      "lon": "-74.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25871",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villagómez",
+      "en": "Villagomez",
+      "slug": "villagomez-co25871"
+    },
+    "code": {
+      "id": "CO25871",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.271",
+      "lon": "-74.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25873",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villapinzón",
+      "en": "Villapinzon",
+      "slug": "villapinzon-co25873"
+    },
+    "code": {
+      "id": "CO25873",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.232",
+      "lon": "-73.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25875",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villeta",
+      "en": "Villeta",
+      "slug": "villeta-co25875"
+    },
+    "code": {
+      "id": "CO25875",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.015",
+      "lon": "-74.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25878",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Viotá",
+      "en": "Viota",
+      "slug": "viota-co25878"
+    },
+    "code": {
+      "id": "CO25878",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.442",
+      "lon": "-74.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25885",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yacopí",
+      "en": "Yacopi",
+      "slug": "yacopi-co25885"
+    },
+    "code": {
+      "id": "CO25885",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.61",
+      "lon": "-74.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25898",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zipacón",
+      "en": "Zipacon",
+      "slug": "zipacon-co25898"
+    },
+    "code": {
+      "id": "CO25898",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.756",
+      "lon": "-74.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO25899",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zipaquirá",
+      "en": "Zipaquira",
+      "slug": "zipaquira-co25899"
+    },
+    "code": {
+      "id": "CO25899",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO25",
+        "level": 1,
+        "name": {
+          "local": "Cundinamarca",
+          "en": "Cundinamarca",
+          "slug": "cundinamarca-co25"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.039",
+      "lon": "-74.011"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

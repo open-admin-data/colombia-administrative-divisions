@@ -1,0 +1,159 @@
+# Cordoba — Colombia Administrative Divisions
+
+> 30 municipalitys
+> Code: CO23
+> Coordinates: 8.63, -75.61
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Ayapel
+
+Code: CO23068, Coordinates: 8.253, -75.086
+
+
+### Buenavista
+
+Code: CO23079, Coordinates: 9.334, -74.95
+
+
+### Canalete
+
+Code: CO23090, Coordinates: 8.731, -76.229
+
+
+### Cereté (Cerete)
+
+Code: CO23162, Coordinates: 8.897, -75.871
+
+
+### Chimá (Chima)
+
+Code: CO23168, Coordinates: 6.38, -73.413
+
+
+### Chinú (Chinu)
+
+Code: CO23182, Coordinates: 9.018, -75.374
+
+
+### Ciénaga de Oro (Cienaga de Oro)
+
+Code: CO23189, Coordinates: 8.803, -75.593
+
+
+### Cotorra
+
+Code: CO23300, Coordinates: 9.056, -75.783
+
+
+### La Apartada
+
+Code: CO23350, Coordinates: 8.058, -75.291
+
+
+### Lorica
+
+Code: CO23417, Coordinates: 9.145, -75.922
+
+
+### Los Córdobas (Los Cordobas)
+
+Code: CO23419, Coordinates: 8.825, -76.248
+
+
+### Momil
+
+Code: CO23464, Coordinates: 9.267, -75.648
+
+
+### Moñitos (Monitos)
+
+Code: CO23500, Coordinates: 9.171, -76.118
+
+
+### Montelíbano (Montelibano)
+
+Code: CO23466, Coordinates: 7.883, -75.729
+
+
+### Montería (Monteria)
+
+Code: CO23001, Coordinates: 8.638, -75.954
+
+
+### Planeta Rica
+
+Code: CO23555, Coordinates: 8.312, -75.612
+
+
+### Pueblo Nuevo
+
+Code: CO23570, Coordinates: 8.508, -75.435
+
+
+### Puerto Escondido
+
+Code: CO23574, Coordinates: 8.999, -76.156
+
+
+### Puerto Libertador
+
+Code: CO23580, Coordinates: 7.782, -75.725
+
+
+### Purísima de la Concepción (Purisima de la Concepcion)
+
+Code: CO23586, Coordinates: 8.63, -75.61
+
+
+### Sahagún (Sahagun)
+
+Code: CO23660, Coordinates: 8.78, -75.421
+
+
+### San Andrés de Sotavento (San Andres de Sotavento)
+
+Code: CO23670, Coordinates: 9.132, -75.519
+
+
+### San Antero
+
+Code: CO23672, Coordinates: 9.366, -75.794
+
+
+### San Bernardo del Viento
+
+Code: CO23675, Coordinates: 9.32, -75.986
+
+
+### San Carlos
+
+Code: CO23678, Coordinates: 8.685, -75.685
+
+
+### San José de Uré (San Jose de Ure)
+
+Code: CO23682, Coordinates: 7.815, -75.562
+
+
+### San Pelayo
+
+Code: CO23686, Coordinates: 8.999, -75.92
+
+
+### Tierralta
+
+Code: CO23807, Coordinates: 7.972, -76.104
+
+
+### Tuchín (Tuchin)
+
+Code: CO23815, Coordinates: 9.237, -75.525
+
+
+### Valencia
+
+Code: CO23855, Coordinates: 8.189, -76.218
+
+

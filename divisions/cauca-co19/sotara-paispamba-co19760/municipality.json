@@ -1,0 +1,45 @@
+{
+  "id": "CO19760",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sotará - Paispamba",
+    "en": "Sotara - Paispamba",
+    "slug": "sotara-paispamba-co19760"
+  },
+  "code": {
+    "id": "CO19760",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.247",
+    "lon": "-76.618"
+  },
+  "metadata": {},
+  "source": {}
+}

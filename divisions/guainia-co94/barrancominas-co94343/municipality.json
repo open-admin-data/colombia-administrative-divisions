@@ -1,0 +1,45 @@
+{
+  "id": "CO94343",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Barrancominas",
+    "en": "Barrancominas",
+    "slug": "barrancominas-co94343"
+  },
+  "code": {
+    "id": "CO94343",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO94",
+    "level": 1,
+    "name": {
+      "local": "Guainía",
+      "en": "Guainia",
+      "slug": "guainia-co94"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO94",
+      "level": 1,
+      "name": {
+        "local": "Guainía",
+        "en": "Guainia",
+        "slug": "guainia-co94"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.58",
+    "lon": "-69.143"
+  },
+  "metadata": {},
+  "source": {}
+}

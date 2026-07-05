@@ -1,0 +1,45 @@
+{
+  "id": "CO05659",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Juan de Urabá",
+    "en": "San Juan de Uraba",
+    "slug": "san-juan-de-uraba-co05659"
+  },
+  "code": {
+    "id": "CO05659",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.696",
+    "lon": "-76.527"
+  },
+  "metadata": {},
+  "source": {}
+}

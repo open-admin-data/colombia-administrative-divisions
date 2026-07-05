@@ -1,0 +1,33 @@
+{
+  "id": "CO44",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "La Guajira",
+    "en": "La Guajira",
+    "slug": "la-guajira-co44"
+  },
+  "code": {
+    "id": "CO44",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.593",
+    "lon": "-72.384"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/la-guajira-co44/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO15317",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Guacamayas",
+    "en": "Guacamayas",
+    "slug": "guacamayas-co15317"
+  },
+  "code": {
+    "id": "CO15317",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.446",
+    "lon": "-72.517"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,79 @@
+# Risaralda — Colombia Administrative Divisions
+
+> 14 municipalitys
+> Code: CO66
+> Coordinates: 5.022, -75.8
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Apía (Apia)
+
+Code: CO66045, Coordinates: 5.125, -75.948
+
+
+### Balboa
+
+Code: CO66075, Coordinates: 4.915, -75.921
+
+
+### Belén de Umbría (Belen de Umbria)
+
+Code: CO66088, Coordinates: 5.192, -75.866
+
+
+### Dosquebradas
+
+Code: CO66170, Coordinates: 4.843, -75.668
+
+
+### Guática (Guatica)
+
+Code: CO66318, Coordinates: 5.326, -75.795
+
+
+### La Celia
+
+Code: CO66383, Coordinates: 4.979, -76.006
+
+
+### La Virginia
+
+Code: CO66400, Coordinates: 4.907, -75.872
+
+
+### Marsella
+
+Code: CO66440, Coordinates: 4.949, -75.749
+
+
+### Mistrató (Mistrato)
+
+Code: CO66456, Coordinates: 5.397, -75.94
+
+
+### Pereira
+
+Code: CO66001, Coordinates: 4.758, -75.696
+
+
+### Pueblo Rico
+
+Code: CO66572, Coordinates: 5.289, -76.079
+
+
+### Quinchía (Quinchia)
+
+Code: CO66594, Coordinates: 5.326, -75.718
+
+
+### Santa Rosa de Cabal
+
+Code: CO66682, Coordinates: 4.861, -75.579
+
+
+### Santuario
+
+Code: CO66687, Coordinates: 5.016, -75.944
+
+

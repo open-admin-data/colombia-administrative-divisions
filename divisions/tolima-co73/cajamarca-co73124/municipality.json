@@ -1,0 +1,45 @@
+{
+  "id": "CO73124",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cajamarca",
+    "en": "Cajamarca",
+    "slug": "cajamarca-co73124"
+  },
+  "code": {
+    "id": "CO73124",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO73",
+    "level": 1,
+    "name": {
+      "local": "Tolima",
+      "en": "Tolima",
+      "slug": "tolima-co73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.407",
+    "lon": "-75.506"
+  },
+  "metadata": {},
+  "source": {}
+}

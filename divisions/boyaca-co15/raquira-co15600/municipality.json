@@ -1,0 +1,45 @@
+{
+  "id": "CO15600",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ráquira",
+    "en": "Raquira",
+    "slug": "raquira-co15600"
+  },
+  "code": {
+    "id": "CO15600",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.493",
+    "lon": "-73.634"
+  },
+  "metadata": {},
+  "source": {}
+}

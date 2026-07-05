@@ -1,0 +1,45 @@
+{
+  "id": "CO52885",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Yacuanquer",
+    "en": "Yacuanquer",
+    "slug": "yacuanquer-co52885"
+  },
+  "code": {
+    "id": "CO52885",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.123",
+    "lon": "-77.429"
+  },
+  "metadata": {},
+  "source": {}
+}

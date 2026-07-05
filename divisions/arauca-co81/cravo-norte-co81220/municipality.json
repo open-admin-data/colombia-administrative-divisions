@@ -1,0 +1,45 @@
+{
+  "id": "CO81220",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cravo Norte",
+    "en": "Cravo Norte",
+    "slug": "cravo-norte-co81220"
+  },
+  "code": {
+    "id": "CO81220",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO81",
+    "level": 1,
+    "name": {
+      "local": "Arauca",
+      "en": "Arauca",
+      "slug": "arauca-co81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.403",
+    "lon": "-70.119"
+  },
+  "metadata": {},
+  "source": {}
+}

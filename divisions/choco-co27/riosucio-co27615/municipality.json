@@ -1,0 +1,45 @@
+{
+  "id": "CO27615",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Riosucio",
+    "en": "Riosucio",
+    "slug": "riosucio-co27615"
+  },
+  "code": {
+    "id": "CO27615",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO27",
+    "level": 1,
+    "name": {
+      "local": "Chocó",
+      "en": "Choco",
+      "slug": "choco-co27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.337",
+    "lon": "-77.276"
+  },
+  "metadata": {},
+  "source": {}
+}

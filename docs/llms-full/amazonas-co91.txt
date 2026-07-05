@@ -1,0 +1,64 @@
+# Amazonas — Colombia Administrative Divisions
+
+> 11 municipalitys
+> Code: CO91
+> Coordinates: -1.35, -71.627
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### El Encanto
+
+Code: CO91263, Coordinates: -2.006, -72.546
+
+
+### La Chorrera
+
+Code: CO91405, Coordinates: -1.471, -72.454
+
+
+### La Pedrera
+
+Code: CO91407, Coordinates: -0.937, -69.968
+
+
+### La Victoria
+
+Code: CO91430, Coordinates: 4.465, -75.96
+
+
+### Leticia
+
+Code: CO91001, Coordinates: -3.4, -70.18
+
+
+### Mirití - Paraná (Miriti - Parana)
+
+Code: CO91460, Coordinates: -1.35, -71.627
+
+
+### Puerto Alegría (Puerto Alegria)
+
+Code: CO91530, Coordinates: -1.063, -73.979
+
+
+### Puerto Arica
+
+Code: CO91536, Coordinates: -1.812, -71.376
+
+
+### Puerto Nariño (Puerto Narino)
+
+Code: CO91540, Coordinates: -3.76, -70.385
+
+
+### Puerto Santander
+
+Code: CO91669, Coordinates: 8.324, -72.409
+
+
+### Tarapacá (Tarapaca)
+
+Code: CO91798, Coordinates: -2.945, -70.176
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "CO19050",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Argelia",
+    "en": "Argelia",
+    "slug": "argelia-co19050"
+  },
+  "code": {
+    "id": "CO19050",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.709",
+    "lon": "-76.147"
+  },
+  "metadata": {},
+  "source": {}
+}

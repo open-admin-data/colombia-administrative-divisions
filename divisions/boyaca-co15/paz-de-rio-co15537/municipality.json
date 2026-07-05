@@ -1,0 +1,45 @@
+{
+  "id": "CO15537",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Paz de Río",
+    "en": "Paz de Rio",
+    "slug": "paz-de-rio-co15537"
+  },
+  "code": {
+    "id": "CO15537",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.017",
+    "lon": "-72.763"
+  },
+  "metadata": {},
+  "source": {}
+}

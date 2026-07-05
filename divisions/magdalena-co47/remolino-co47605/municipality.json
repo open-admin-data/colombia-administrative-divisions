@@ -1,0 +1,45 @@
+{
+  "id": "CO47605",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Remolino",
+    "en": "Remolino",
+    "slug": "remolino-co47605"
+  },
+  "code": {
+    "id": "CO47605",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO47",
+    "level": 1,
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-co47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.625",
+    "lon": "-74.569"
+  },
+  "metadata": {},
+  "source": {}
+}

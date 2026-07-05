@@ -1,0 +1,45 @@
+{
+  "id": "CO41206",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Colombia",
+    "en": "Colombia",
+    "slug": "colombia-co41206"
+  },
+  "code": {
+    "id": "CO41206",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO41",
+    "level": 1,
+    "name": {
+      "local": "Huila",
+      "en": "Huila",
+      "slug": "huila-co41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.464",
+    "lon": "-74.685"
+  },
+  "metadata": {},
+  "source": {}
+}

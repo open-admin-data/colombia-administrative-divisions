@@ -1,0 +1,45 @@
+{
+  "id": "CO99524",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Primavera",
+    "en": "La Primavera",
+    "slug": "la-primavera-co99524"
+  },
+  "code": {
+    "id": "CO99524",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO99",
+    "level": 1,
+    "name": {
+      "local": "Vichada",
+      "en": "Vichada",
+      "slug": "vichada-co99"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO99",
+      "level": 1,
+      "name": {
+        "local": "Vichada",
+        "en": "Vichada",
+        "slug": "vichada-co99"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.224",
+    "lon": "-69.63"
+  },
+  "metadata": {},
+  "source": {}
+}

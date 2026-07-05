@@ -1,0 +1,45 @@
+{
+  "id": "CO86760",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santiago",
+    "en": "Santiago",
+    "slug": "santiago-co86760"
+  },
+  "code": {
+    "id": "CO86760",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO86",
+    "level": 1,
+    "name": {
+      "local": "Putumayo",
+      "en": "Putumayo",
+      "slug": "putumayo-co86"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO86",
+      "level": 1,
+      "name": {
+        "local": "Putumayo",
+        "en": "Putumayo",
+        "slug": "putumayo-co86"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.071",
+    "lon": "-76.984"
+  },
+  "metadata": {},
+  "source": {}
+}

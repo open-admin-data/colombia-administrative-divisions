@@ -1,0 +1,45 @@
+{
+  "id": "CO68169",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Charta",
+    "en": "Charta",
+    "slug": "charta-co68169"
+  },
+  "code": {
+    "id": "CO68169",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.25",
+    "lon": "-72.998"
+  },
+  "metadata": {},
+  "source": {}
+}

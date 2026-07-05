@@ -1,0 +1,33 @@
+{
+  "id": "CO25",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Cundinamarca",
+    "en": "Cundinamarca",
+    "slug": "cundinamarca-co25"
+  },
+  "code": {
+    "id": "CO25",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 116
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.762",
+    "lon": "-74.165"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/cundinamarca-co25/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

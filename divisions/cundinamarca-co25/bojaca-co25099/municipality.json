@@ -1,0 +1,45 @@
+{
+  "id": "CO25099",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bojacá",
+    "en": "Bojaca",
+    "slug": "bojaca-co25099"
+  },
+  "code": {
+    "id": "CO25099",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO25",
+    "level": 1,
+    "name": {
+      "local": "Cundinamarca",
+      "en": "Cundinamarca",
+      "slug": "cundinamarca-co25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.689",
+    "lon": "-74.339"
+  },
+  "metadata": {},
+  "source": {}
+}

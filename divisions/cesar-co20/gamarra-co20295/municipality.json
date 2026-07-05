@@ -1,0 +1,45 @@
+{
+  "id": "CO20295",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Gamarra",
+    "en": "Gamarra",
+    "slug": "gamarra-co20295"
+  },
+  "code": {
+    "id": "CO20295",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.333",
+    "lon": "-73.708"
+  },
+  "metadata": {},
+  "source": {}
+}

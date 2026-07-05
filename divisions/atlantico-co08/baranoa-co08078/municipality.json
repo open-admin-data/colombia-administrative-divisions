@@ -1,0 +1,45 @@
+{
+  "id": "CO08078",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Baranoa",
+    "en": "Baranoa",
+    "slug": "baranoa-co08078"
+  },
+  "code": {
+    "id": "CO08078",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.786",
+    "lon": "-74.928"
+  },
+  "metadata": {},
+  "source": {}
+}

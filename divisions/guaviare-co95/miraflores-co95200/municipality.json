@@ -1,0 +1,45 @@
+{
+  "id": "CO95200",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Miraflores",
+    "en": "Miraflores",
+    "slug": "miraflores-co95200"
+  },
+  "code": {
+    "id": "CO95200",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO95",
+    "level": 1,
+    "name": {
+      "local": "Guaviare",
+      "en": "Guaviare",
+      "slug": "guaviare-co95"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO95",
+      "level": 1,
+      "name": {
+        "local": "Guaviare",
+        "en": "Guaviare",
+        "slug": "guaviare-co95"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.435",
+    "lon": "-72.033"
+  },
+  "metadata": {},
+  "source": {}
+}

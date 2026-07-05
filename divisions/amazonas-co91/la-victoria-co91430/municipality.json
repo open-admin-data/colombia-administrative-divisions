@@ -1,0 +1,45 @@
+{
+  "id": "CO91430",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Victoria",
+    "en": "La Victoria",
+    "slug": "la-victoria-co91430"
+  },
+  "code": {
+    "id": "CO91430",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO91",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-co91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.465",
+    "lon": "-75.96"
+  },
+  "metadata": {},
+  "source": {}
+}

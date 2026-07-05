@@ -1,0 +1,45 @@
+{
+  "id": "CO23678",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Carlos",
+    "en": "San Carlos",
+    "slug": "san-carlos-co23678"
+  },
+  "code": {
+    "id": "CO23678",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.685",
+    "lon": "-75.685"
+  },
+  "metadata": {},
+  "source": {}
+}

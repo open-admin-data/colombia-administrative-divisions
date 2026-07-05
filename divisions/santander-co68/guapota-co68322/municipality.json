@@ -1,0 +1,45 @@
+{
+  "id": "CO68322",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Guapotá",
+    "en": "Guapota",
+    "slug": "guapota-co68322"
+  },
+  "code": {
+    "id": "CO68322",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.319",
+    "lon": "-73.335"
+  },
+  "metadata": {},
+  "source": {}
+}

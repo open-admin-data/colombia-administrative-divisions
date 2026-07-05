@@ -1,0 +1,45 @@
+{
+  "id": "CO20238",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Copey",
+    "en": "El Copey",
+    "slug": "el-copey-co20238"
+  },
+  "code": {
+    "id": "CO20238",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.228",
+    "lon": "-73.917"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO25740",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sibaté",
+    "en": "Sibate",
+    "slug": "sibate-co25740"
+  },
+  "code": {
+    "id": "CO25740",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO25",
+    "level": 1,
+    "name": {
+      "local": "Cundinamarca",
+      "en": "Cundinamarca",
+      "slug": "cundinamarca-co25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.468",
+    "lon": "-74.266"
+  },
+  "metadata": {},
+  "source": {}
+}

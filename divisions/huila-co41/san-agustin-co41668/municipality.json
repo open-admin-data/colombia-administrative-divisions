@@ -1,0 +1,45 @@
+{
+  "id": "CO41668",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Agustín",
+    "en": "San Agustin",
+    "slug": "san-agustin-co41668"
+  },
+  "code": {
+    "id": "CO41668",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO41",
+    "level": 1,
+    "name": {
+      "local": "Huila",
+      "en": "Huila",
+      "slug": "huila-co41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.939",
+    "lon": "-76.393"
+  },
+  "metadata": {},
+  "source": {}
+}

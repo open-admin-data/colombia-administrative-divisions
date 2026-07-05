@@ -1,0 +1,45 @@
+{
+  "id": "CO73168",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Chaparral",
+    "en": "Chaparral",
+    "slug": "chaparral-co73168"
+  },
+  "code": {
+    "id": "CO73168",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO73",
+    "level": 1,
+    "name": {
+      "local": "Tolima",
+      "en": "Tolima",
+      "slug": "tolima-co73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.752",
+    "lon": "-75.593"
+  },
+  "metadata": {},
+  "source": {}
+}

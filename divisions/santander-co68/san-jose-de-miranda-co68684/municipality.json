@@ -1,0 +1,45 @@
+{
+  "id": "CO68684",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San José de Miranda",
+    "en": "San Jose de Miranda",
+    "slug": "san-jose-de-miranda-co68684"
+  },
+  "code": {
+    "id": "CO68684",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.631",
+    "lon": "-72.744"
+  },
+  "metadata": {},
+  "source": {}
+}

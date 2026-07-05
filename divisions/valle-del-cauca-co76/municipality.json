@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "CO76020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Alcalá",
+      "en": "Alcala",
+      "slug": "alcala-co76020"
+    },
+    "code": {
+      "id": "CO76020",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.683",
+      "lon": "-75.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76036",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andalucía",
+      "en": "Andalucia",
+      "slug": "andalucia-co76036"
+    },
+    "code": {
+      "id": "CO76036",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.14",
+      "lon": "-76.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76041",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ansermanuevo",
+      "en": "Ansermanuevo",
+      "slug": "ansermanuevo-co76041"
+    },
+    "code": {
+      "id": "CO76041",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.798",
+      "lon": "-76.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76054",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Argelia",
+      "en": "Argelia",
+      "slug": "argelia-co76054"
+    },
+    "code": {
+      "id": "CO76054",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.709",
+      "lon": "-76.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76100",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co76100"
+    },
+    "code": {
+      "id": "CO76100",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.356",
+      "lon": "-76.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76109",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buenaventura",
+      "en": "Buenaventura",
+      "slug": "buenaventura-co76109"
+    },
+    "code": {
+      "id": "CO76109",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.685",
+      "lon": "-77.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76113",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bugalagrande",
+      "en": "Bugalagrande",
+      "slug": "bugalagrande-co76113"
+    },
+    "code": {
+      "id": "CO76113",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.204",
+      "lon": "-76.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76122",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caicedonia",
+      "en": "Caicedonia",
+      "slug": "caicedonia-co76122"
+    },
+    "code": {
+      "id": "CO76122",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.335",
+      "lon": "-75.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cali",
+      "en": "Cali",
+      "slug": "cali-co76001"
+    },
+    "code": {
+      "id": "CO76001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.384",
+      "lon": "-76.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76126",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Calima",
+      "en": "Calima",
+      "slug": "calima-co76126"
+    },
+    "code": {
+      "id": "CO76126",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.97",
+      "lon": "-76.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76130",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Candelaria",
+      "en": "Candelaria",
+      "slug": "candelaria-co76130"
+    },
+    "code": {
+      "id": "CO76130",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.395",
+      "lon": "-76.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76147",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cartago",
+      "en": "Cartago",
+      "slug": "cartago-co76147"
+    },
+    "code": {
+      "id": "CO76147",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.725",
+      "lon": "-75.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76233",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dagua",
+      "en": "Dagua",
+      "slug": "dagua-co76233"
+    },
+    "code": {
+      "id": "CO76233",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.663",
+      "lon": "-76.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76243",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Águila",
+      "en": "El Aguila",
+      "slug": "el-aguila-co76243"
+    },
+    "code": {
+      "id": "CO76243",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.921",
+      "lon": "-76.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76246",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Cairo",
+      "en": "El Cairo",
+      "slug": "el-cairo-co76246"
+    },
+    "code": {
+      "id": "CO76246",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.748",
+      "lon": "-76.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76248",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Cerrito",
+      "en": "El Cerrito",
+      "slug": "el-cerrito-co76248"
+    },
+    "code": {
+      "id": "CO76248",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.67",
+      "lon": "-76.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76250",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Dovio",
+      "en": "El Dovio",
+      "slug": "el-dovio-co76250"
+    },
+    "code": {
+      "id": "CO76250",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.552",
+      "lon": "-76.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76275",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Florida",
+      "en": "Florida",
+      "slug": "florida-co76275"
+    },
+    "code": {
+      "id": "CO76275",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.301",
+      "lon": "-76.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76306",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ginebra",
+      "en": "Ginebra",
+      "slug": "ginebra-co76306"
+    },
+    "code": {
+      "id": "CO76306",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.741",
+      "lon": "-76.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76318",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guacarí",
+      "en": "Guacari",
+      "slug": "guacari-co76318"
+    },
+    "code": {
+      "id": "CO76318",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.783",
+      "lon": "-76.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76111",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guadalajara de Buga",
+      "en": "Guadalajara de Buga",
+      "slug": "guadalajara-de-buga-co76111"
+    },
+    "code": {
+      "id": "CO76111",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.891",
+      "lon": "-76.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76364",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jamundí",
+      "en": "Jamundi",
+      "slug": "jamundi-co76364"
+    },
+    "code": {
+      "id": "CO76364",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.201",
+      "lon": "-76.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76377",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Cumbre",
+      "en": "La Cumbre",
+      "slug": "la-cumbre-co76377"
+    },
+    "code": {
+      "id": "CO76377",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.715",
+      "lon": "-76.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76400",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Unión",
+      "en": "La Union",
+      "slug": "la-union-co76400"
+    },
+    "code": {
+      "id": "CO76400",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.804",
+      "lon": "-75.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76403",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Victoria",
+      "en": "La Victoria",
+      "slug": "la-victoria-co76403"
+    },
+    "code": {
+      "id": "CO76403",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.465",
+      "lon": "-75.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76497",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Obando",
+      "en": "Obando",
+      "slug": "obando-co76497"
+    },
+    "code": {
+      "id": "CO76497",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.591",
+      "lon": "-75.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palmira",
+      "en": "Palmira",
+      "slug": "palmira-co76520"
+    },
+    "code": {
+      "id": "CO76520",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.577",
+      "lon": "-76.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76563",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pradera",
+      "en": "Pradera",
+      "slug": "pradera-co76563"
+    },
+    "code": {
+      "id": "CO76563",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.416",
+      "lon": "-76.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76606",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Restrepo",
+      "en": "Restrepo",
+      "slug": "restrepo-co76606"
+    },
+    "code": {
+      "id": "CO76606",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.79",
+      "lon": "-76.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76616",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Riofrío",
+      "en": "Riofrio",
+      "slug": "riofrio-co76616"
+    },
+    "code": {
+      "id": "CO76616",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.105",
+      "lon": "-76.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76622",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Roldanillo",
+      "en": "Roldanillo",
+      "slug": "roldanillo-co76622"
+    },
+    "code": {
+      "id": "CO76622",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.448",
+      "lon": "-76.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76670",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-co76670"
+    },
+    "code": {
+      "id": "CO76670",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.387",
+      "lon": "-75.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76736",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sevilla",
+      "en": "Sevilla",
+      "slug": "sevilla-co76736"
+    },
+    "code": {
+      "id": "CO76736",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.205",
+      "lon": "-75.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76823",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Toro",
+      "en": "Toro",
+      "slug": "toro-co76823"
+    },
+    "code": {
+      "id": "CO76823",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.639",
+      "lon": "-76.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76828",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-co76828"
+    },
+    "code": {
+      "id": "CO76828",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.24",
+      "lon": "-76.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76834",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tuluá",
+      "en": "Tulua",
+      "slug": "tulua-co76834"
+    },
+    "code": {
+      "id": "CO76834",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.054",
+      "lon": "-76.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76845",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ulloa",
+      "en": "Ulloa",
+      "slug": "ulloa-co76845"
+    },
+    "code": {
+      "id": "CO76845",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.71",
+      "lon": "-75.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76863",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Versalles",
+      "en": "Versalles",
+      "slug": "versalles-co76863"
+    },
+    "code": {
+      "id": "CO76863",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.613",
+      "lon": "-76.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76869",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Vijes",
+      "en": "Vijes",
+      "slug": "vijes-co76869"
+    },
+    "code": {
+      "id": "CO76869",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.75",
+      "lon": "-76.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76890",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yotoco",
+      "en": "Yotoco",
+      "slug": "yotoco-co76890"
+    },
+    "code": {
+      "id": "CO76890",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.918",
+      "lon": "-76.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76892",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yumbo",
+      "en": "Yumbo",
+      "slug": "yumbo-co76892"
+    },
+    "code": {
+      "id": "CO76892",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.591",
+      "lon": "-76.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO76895",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zarzal",
+      "en": "Zarzal",
+      "slug": "zarzal-co76895"
+    },
+    "code": {
+      "id": "CO76895",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO76",
+        "level": 1,
+        "name": {
+          "local": "Valle del Cauca",
+          "en": "Valle del Cauca",
+          "slug": "valle-del-cauca-co76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.369",
+      "lon": "-76.017"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

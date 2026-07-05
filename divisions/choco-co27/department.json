@@ -1,0 +1,33 @@
+{
+  "id": "CO27",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Chocó",
+    "en": "Choco",
+    "slug": "choco-co27"
+  },
+  "code": {
+    "id": "CO27",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 30
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.215",
+    "lon": "-77.178"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/choco-co27/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

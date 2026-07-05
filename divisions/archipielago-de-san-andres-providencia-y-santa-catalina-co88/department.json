@@ -1,0 +1,33 @@
+{
+  "id": "CO88",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Archipiélago de San Andrés, Providencia y Santa Catalina",
+    "en": "Archipielago de San Andres, Providencia y Santa Catalina",
+    "slug": "archipielago-de-san-andres-providencia-y-santa-catalina-co88"
+  },
+  "code": {
+    "id": "CO88",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.55",
+    "lon": "-81.714"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/archipielago-de-san-andres-providencia-y-santa-catalina-co88/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

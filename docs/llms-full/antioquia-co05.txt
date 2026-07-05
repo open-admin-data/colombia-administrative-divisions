@@ -1,0 +1,634 @@
+# Antioquia — Colombia Administrative Divisions
+
+> 125 municipalitys
+> Code: CO05
+> Coordinates: 7.035, -75.885
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Abejorral
+
+Code: CO05002, Coordinates: 5.816, -75.429
+
+
+### Abriaquí (Abriaqui)
+
+Code: CO05004, Coordinates: 6.646, -76.085
+
+
+### Alejandría (Alejandria)
+
+Code: CO05021, Coordinates: 6.358, -75.095
+
+
+### Amagá (Amaga)
+
+Code: CO05030, Coordinates: 6.028, -75.716
+
+
+### Amalfi
+
+Code: CO05031, Coordinates: 6.941, -74.977
+
+
+### Andes
+
+Code: CO05034, Coordinates: 5.64, -75.917
+
+
+### Angelópolis (Angelopolis)
+
+Code: CO05036, Coordinates: 6.132, -75.714
+
+
+### Angostura
+
+Code: CO05038, Coordinates: 6.861, -75.359
+
+
+### Anorí (Anori)
+
+Code: CO05040, Coordinates: 7.2, -75.101
+
+
+### Anzá (Anza)
+
+Code: CO05044, Coordinates: 6.321, -75.9
+
+
+### Apartadó (Apartado)
+
+Code: CO05045, Coordinates: 7.891, -76.587
+
+
+### Arboletes
+
+Code: CO05051, Coordinates: 8.594, -76.413
+
+
+### Argelia
+
+Code: CO05055, Coordinates: 4.709, -76.147
+
+
+### Armenia
+
+Code: CO05059, Coordinates: 4.501, -75.724
+
+
+### Barbosa
+
+Code: CO05079, Coordinates: 6.438, -75.329
+
+
+### Bello
+
+Code: CO05088, Coordinates: 6.354, -75.586
+
+
+### Belmira
+
+Code: CO05086, Coordinates: 6.647, -75.639
+
+
+### Betania
+
+Code: CO05091, Coordinates: 5.728, -75.975
+
+
+### Betulia
+
+Code: CO05093, Coordinates: 6.995, -73.378
+
+
+### Briceño (Briceno)
+
+Code: CO05107, Coordinates: 7.099, -75.549
+
+
+### Buriticá (Buritica)
+
+Code: CO05113, Coordinates: 6.802, -75.909
+
+
+### Cáceres (Caceres)
+
+Code: CO05120, Coordinates: 7.667, -75.215
+
+
+### Caicedo
+
+Code: CO05125, Coordinates: 6.421, -75.997
+
+
+### Caldas
+
+Code: CO05129, Coordinates: 6.057, -75.63
+
+
+### Campamento
+
+Code: CO05134, Coordinates: 7.035, -75.29
+
+
+### Cañasgordas (Canasgordas)
+
+Code: CO05138, Coordinates: 6.818, -76.045
+
+
+### Caracolí (Caracoli)
+
+Code: CO05142, Coordinates: 6.358, -74.747
+
+
+### Caramanta
+
+Code: CO05145, Coordinates: 5.557, -75.644
+
+
+### Carepa
+
+Code: CO05147, Coordinates: 7.794, -76.666
+
+
+### Carolina
+
+Code: CO05150, Coordinates: 6.754, -75.301
+
+
+### Caucasia
+
+Code: CO05154, Coordinates: 7.823, -75.043
+
+
+### Chigorodó (Chigorodo)
+
+Code: CO05172, Coordinates: 7.622, -76.698
+
+
+### Cisneros
+
+Code: CO05190, Coordinates: 6.554, -75.083
+
+
+### Ciudad Bolívar (Ciudad Bolivar)
+
+Code: CO05101, Coordinates: 5.848, -76
+
+
+### Cocorná (Cocorna)
+
+Code: CO05197, Coordinates: 6.009, -75.167
+
+
+### Concepción (Concepcion)
+
+Code: CO05206, Coordinates: 6.794, -72.6
+
+
+### Concordia
+
+Code: CO05209, Coordinates: 10.231, -74.781
+
+
+### Copacabana
+
+Code: CO05212, Coordinates: 6.353, -75.499
+
+
+### Dabeiba
+
+Code: CO05234, Coordinates: 6.968, -76.328
+
+
+### Donmatías (Donmatias)
+
+Code: CO05237, Coordinates: 6.508, -75.356
+
+
+### Ebéjico (Ebejico)
+
+Code: CO05240, Coordinates: 6.318, -75.791
+
+
+### El Bagre
+
+Code: CO05250, Coordinates: 7.721, -74.678
+
+
+### El Carmen de Viboral
+
+Code: CO05148, Coordinates: 6.003, -75.282
+
+
+### El Santuario
+
+Code: CO05697, Coordinates: 7.035, -75.885
+
+
+### Entrerríos (Entrerrios)
+
+Code: CO05264, Coordinates: 6.607, -75.558
+
+
+### Envigado
+
+Code: CO05266, Coordinates: 6.159, -75.539
+
+
+### Fredonia
+
+Code: CO05282, Coordinates: 5.903, -75.673
+
+
+### Frontino
+
+Code: CO05284, Coordinates: 6.699, -76.299
+
+
+### Giraldo
+
+Code: CO05306, Coordinates: 6.661, -75.941
+
+
+### Girardota
+
+Code: CO05308, Coordinates: 6.376, -75.44
+
+
+### Gómez Plata (Gomez Plata)
+
+Code: CO05310, Coordinates: 6.709, -75.192
+
+
+### Granada
+
+Code: CO05313, Coordinates: 3.492, -73.752
+
+
+### Guadalupe
+
+Code: CO05315, Coordinates: 6.863, -75.232
+
+
+### Guarne
+
+Code: CO05318, Coordinates: 6.268, -75.444
+
+
+### Guatapé (Guatape)
+
+Code: CO05321, Coordinates: 6.256, -75.156
+
+
+### Heliconia
+
+Code: CO05347, Coordinates: 6.216, -75.756
+
+
+### Hispania
+
+Code: CO05353, Coordinates: 5.799, -75.908
+
+
+### Itagüí (Itagui)
+
+Code: CO05360, Coordinates: 6.183, -75.612
+
+
+### Ituango
+
+Code: CO05361, Coordinates: 7.294, -75.767
+
+
+### Jardín (Jardin)
+
+Code: CO05364, Coordinates: 5.576, -75.831
+
+
+### Jericó (Jerico)
+
+Code: CO05368, Coordinates: 5.758, -75.772
+
+
+### La Ceja
+
+Code: CO05376, Coordinates: 5.979, -75.437
+
+
+### La Estrella
+
+Code: CO05380, Coordinates: 6.135, -75.646
+
+
+### La Pintada
+
+Code: CO05390, Coordinates: 5.749, -75.609
+
+
+### La Unión (La Union)
+
+Code: CO05400, Coordinates: 8.804, -75.276
+
+
+### Liborina
+
+Code: CO05411, Coordinates: 6.721, -75.785
+
+
+### Maceo
+
+Code: CO05425, Coordinates: 6.527, -74.688
+
+
+### Marinilla
+
+Code: CO05440, Coordinates: 6.18, -75.313
+
+
+### Medellín (Medellin)
+
+Code: CO05001, Coordinates: 6.255, -75.598
+
+
+### Montebello
+
+Code: CO05467, Coordinates: 5.926, -75.53
+
+
+### Murindó (Murindo)
+
+Code: CO05475, Coordinates: 6.823, -76.723
+
+
+### Mutatá (Mutata)
+
+Code: CO05480, Coordinates: 7.328, -76.488
+
+
+### Nariño (Narino)
+
+Code: CO05483, Coordinates: 1.279, -77.353
+
+
+### Nechí (Nechi)
+
+Code: CO05495, Coordinates: 7.967, -74.788
+
+
+### Necoclí (Necocli)
+
+Code: CO05490, Coordinates: 8.436, -76.611
+
+
+### Olaya
+
+Code: CO05501, Coordinates: 6.607, -75.771
+
+
+### Peñol (Penol)
+
+Code: CO05541, Coordinates: 6.231, -75.22
+
+
+### Peque
+
+Code: CO05543, Coordinates: 7.057, -75.881
+
+
+### Pueblorrico
+
+Code: CO05576, Coordinates: 5.823, -75.867
+
+
+### Puerto Berrío (Puerto Berrio)
+
+Code: CO05579, Coordinates: 6.497, -74.58
+
+
+### Puerto Nare
+
+Code: CO05585, Coordinates: 6.114, -74.693
+
+
+### Puerto Triunfo
+
+Code: CO05591, Coordinates: 5.993, -74.676
+
+
+### Remedios
+
+Code: CO05604, Coordinates: 6.957, -74.53
+
+
+### Retiro
+
+Code: CO05607, Coordinates: 6.05, -75.517
+
+
+### Rionegro
+
+Code: CO05615, Coordinates: 6.162, -75.403
+
+
+### Sabanalarga
+
+Code: CO05628, Coordinates: 4.826, -72.988
+
+
+### Sabaneta
+
+Code: CO05631, Coordinates: 6.138, -75.609
+
+
+### Salgar
+
+Code: CO05642, Coordinates: 5.967, -75.968
+
+
+### San Andrés de Cuerquía (San Andres de Cuerquia)
+
+Code: CO05647, Coordinates: 7.035, -75.885
+
+
+### San Carlos
+
+Code: CO05649, Coordinates: 8.685, -75.685
+
+
+### San Francisco
+
+Code: CO05652, Coordinates: 1.132, -76.845
+
+
+### San Jerónimo (San Jeronimo)
+
+Code: CO05656, Coordinates: 6.432, -75.706
+
+
+### San José de la Montaña (San Jose de la Montana)
+
+Code: CO05658, Coordinates: 6.819, -75.664
+
+
+### San Juan de Urabá (San Juan de Uraba)
+
+Code: CO05659, Coordinates: 8.696, -76.527
+
+
+### San Luis
+
+Code: CO05660, Coordinates: 4.135, -75.105
+
+
+### San Pedro de los Milagros
+
+Code: CO05664, Coordinates: 7.035, -75.885
+
+
+### San Pedro de Urabá (San Pedro de Uraba)
+
+Code: CO05665, Coordinates: 8.382, -76.336
+
+
+### San Rafael
+
+Code: CO05667, Coordinates: 6.303, -75.007
+
+
+### San Roque
+
+Code: CO05670, Coordinates: 6.452, -74.93
+
+
+### San Vicente Ferrer
+
+Code: CO05674, Coordinates: 7.035, -75.885
+
+
+### Santa Bárbara (Santa Barbara)
+
+Code: CO05679, Coordinates: 6.987, -72.895
+
+
+### Santa Fé de Antioquia (Santa Fe de Antioquia)
+
+Code: CO05042, Coordinates: 6.531, -75.904
+
+
+### Santa Rosa de Osos
+
+Code: CO05686, Coordinates: 6.679, -75.454
+
+
+### Santo Domingo
+
+Code: CO05690, Coordinates: 6.488, -75.13
+
+
+### Segovia
+
+Code: CO05736, Coordinates: 7.289, -74.552
+
+
+### Sonsón (Sonson)
+
+Code: CO05756, Coordinates: 5.742, -75.1
+
+
+### Sopetrán (Sopetran)
+
+Code: CO05761, Coordinates: 6.507, -75.752
+
+
+### Támesis (Tamesis)
+
+Code: CO05789, Coordinates: 5.668, -75.714
+
+
+### Tarazá (Taraza)
+
+Code: CO05790, Coordinates: 7.471, -75.365
+
+
+### Tarso
+
+Code: CO05792, Coordinates: 5.866, -75.832
+
+
+### Titiribí (Titiribi)
+
+Code: CO05809, Coordinates: 6.061, -75.79
+
+
+### Toledo
+
+Code: CO05819, Coordinates: 7.247, -72.35
+
+
+### Turbo
+
+Code: CO05837, Coordinates: 8.049, -76.727
+
+
+### Uramita
+
+Code: CO05842, Coordinates: 6.918, -76.109
+
+
+### Urrao
+
+Code: CO05847, Coordinates: 6.353, -76.265
+
+
+### Valdivia
+
+Code: CO05854, Coordinates: 7.297, -75.392
+
+
+### Valparaíso (Valparaiso)
+
+Code: CO05856, Coordinates: 1.136, -75.701
+
+
+### Vegachí (Vegachi)
+
+Code: CO05858, Coordinates: 6.834, -74.743
+
+
+### Venecia
+
+Code: CO05861, Coordinates: 4.06, -74.459
+
+
+### Vigía del Fuerte (Vigia del Fuerte)
+
+Code: CO05873, Coordinates: 6.496, -76.741
+
+
+### Yalí (Yali)
+
+Code: CO05885, Coordinates: 6.725, -74.741
+
+
+### Yarumal
+
+Code: CO05887, Coordinates: 7.008, -75.456
+
+
+### Yolombó (Yolombo)
+
+Code: CO05890, Coordinates: 6.662, -74.882
+
+
+### Yondó (Yondo)
+
+Code: CO05893, Coordinates: 7.035, -75.885
+
+
+### Zaragoza
+
+Code: CO05895, Coordinates: 7.552, -74.894
+
+

@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "CO47030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Algarrobo",
+      "en": "Algarrobo",
+      "slug": "algarrobo-co47030"
+    },
+    "code": {
+      "id": "CO47030",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.199",
+      "lon": "-74.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47053",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aracataca",
+      "en": "Aracataca",
+      "slug": "aracataca-co47053"
+    },
+    "code": {
+      "id": "CO47053",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.623",
+      "lon": "-73.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47058",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ariguaní",
+      "en": "Ariguani",
+      "slug": "ariguani-co47058"
+    },
+    "code": {
+      "id": "CO47058",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.83",
+      "lon": "-74.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47161",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cerro de San Antonio",
+      "en": "Cerro de San Antonio",
+      "slug": "cerro-de-san-antonio-co47161"
+    },
+    "code": {
+      "id": "CO47161",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.288",
+      "lon": "-74.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47170",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chivolo",
+      "en": "Chivolo",
+      "slug": "chivolo-co47170"
+    },
+    "code": {
+      "id": "CO47170",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.098",
+      "lon": "-74.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47189",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciénaga",
+      "en": "Cienaga",
+      "slug": "cienaga-co47189"
+    },
+    "code": {
+      "id": "CO47189",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.855",
+      "lon": "-74.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47205",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Concordia",
+      "en": "Concordia",
+      "slug": "concordia-co47205"
+    },
+    "code": {
+      "id": "CO47205",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.231",
+      "lon": "-74.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47245",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Banco",
+      "en": "El Banco",
+      "slug": "el-banco-co47245"
+    },
+    "code": {
+      "id": "CO47245",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.115",
+      "lon": "-73.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47258",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Piñón",
+      "en": "El Pinon",
+      "slug": "el-pinon-co47258"
+    },
+    "code": {
+      "id": "CO47258",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.33",
+      "lon": "-74.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47268",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Retén",
+      "en": "El Reten",
+      "slug": "el-reten-co47268"
+    },
+    "code": {
+      "id": "CO47268",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.64",
+      "lon": "-74.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47288",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fundación",
+      "en": "Fundacion",
+      "slug": "fundacion-co47288"
+    },
+    "code": {
+      "id": "CO47288",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.465",
+      "lon": "-73.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47318",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guamal",
+      "en": "Guamal",
+      "slug": "guamal-co47318"
+    },
+    "code": {
+      "id": "CO47318",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.951",
+      "lon": "-73.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47460",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nueva Granada",
+      "en": "Nueva Granada",
+      "slug": "nueva-granada-co47460"
+    },
+    "code": {
+      "id": "CO47460",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.732",
+      "lon": "-74.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47541",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pedraza",
+      "en": "Pedraza",
+      "slug": "pedraza-co47541"
+    },
+    "code": {
+      "id": "CO47541",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.149",
+      "lon": "-74.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47545",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pijiño del Carmen",
+      "en": "Pijino del Carmen",
+      "slug": "pijino-del-carmen-co47545"
+    },
+    "code": {
+      "id": "CO47545",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.532",
+      "lon": "-74.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47551",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pivijay",
+      "en": "Pivijay",
+      "slug": "pivijay-co47551"
+    },
+    "code": {
+      "id": "CO47551",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.45",
+      "lon": "-74.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47555",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Plato",
+      "en": "Plato",
+      "slug": "plato-co47555"
+    },
+    "code": {
+      "id": "CO47555",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.759",
+      "lon": "-74.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47570",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puebloviejo",
+      "en": "Puebloviejo",
+      "slug": "puebloviejo-co47570"
+    },
+    "code": {
+      "id": "CO47570",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.807",
+      "lon": "-74.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47605",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Remolino",
+      "en": "Remolino",
+      "slug": "remolino-co47605"
+    },
+    "code": {
+      "id": "CO47605",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.625",
+      "lon": "-74.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47660",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sabanas de San Ángel",
+      "en": "Sabanas de San Angel",
+      "slug": "sabanas-de-san-angel-co47660"
+    },
+    "code": {
+      "id": "CO47660",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.111",
+      "lon": "-74.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47675",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Salamina",
+      "en": "Salamina",
+      "slug": "salamina-co47675"
+    },
+    "code": {
+      "id": "CO47675",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.517",
+      "lon": "-74.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47692",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Sebastián de Buenavista",
+      "en": "San Sebastian de Buenavista",
+      "slug": "san-sebastian-de-buenavista-co47692"
+    },
+    "code": {
+      "id": "CO47692",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.363",
+      "lon": "-74.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47703",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Zenón",
+      "en": "San Zenon",
+      "slug": "san-zenon-co47703"
+    },
+    "code": {
+      "id": "CO47703",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.346",
+      "lon": "-74.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47707",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Ana",
+      "en": "Santa Ana",
+      "slug": "santa-ana-co47707"
+    },
+    "code": {
+      "id": "CO47707",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.586",
+      "lon": "-74.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47720",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Bárbara de Pinto",
+      "en": "Santa Barbara de Pinto",
+      "slug": "santa-barbara-de-pinto-co47720"
+    },
+    "code": {
+      "id": "CO47720",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.543",
+      "lon": "-74.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Marta",
+      "en": "Santa Marta",
+      "slug": "santa-marta-co47001"
+    },
+    "code": {
+      "id": "CO47001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.157",
+      "lon": "-73.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47745",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sitionuevo",
+      "en": "Sitionuevo",
+      "slug": "sitionuevo-co47745"
+    },
+    "code": {
+      "id": "CO47745",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.836",
+      "lon": "-74.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47798",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tenerife",
+      "en": "Tenerife",
+      "slug": "tenerife-co47798"
+    },
+    "code": {
+      "id": "CO47798",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.919",
+      "lon": "-74.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47960",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zapayán",
+      "en": "Zapayan",
+      "slug": "zapayan-co47960"
+    },
+    "code": {
+      "id": "CO47960",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.123",
+      "lon": "-74.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO47980",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zona Bananera",
+      "en": "Zona Bananera",
+      "slug": "zona-bananera-co47980"
+    },
+    "code": {
+      "id": "CO47980",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO47",
+        "level": 1,
+        "name": {
+          "local": "Magdalena",
+          "en": "Magdalena",
+          "slug": "magdalena-co47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.804",
+      "lon": "-74.166"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

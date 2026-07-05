@@ -1,0 +1,45 @@
+{
+  "id": "CO15759",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sogamoso",
+    "en": "Sogamoso",
+    "slug": "sogamoso-co15759"
+  },
+  "code": {
+    "id": "CO15759",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.681",
+    "lon": "-72.886"
+  },
+  "metadata": {},
+  "source": {}
+}

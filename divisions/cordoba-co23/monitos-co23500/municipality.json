@@ -1,0 +1,45 @@
+{
+  "id": "CO23500",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Moñitos",
+    "en": "Monitos",
+    "slug": "monitos-co23500"
+  },
+  "code": {
+    "id": "CO23500",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.171",
+    "lon": "-76.118"
+  },
+  "metadata": {},
+  "source": {}
+}

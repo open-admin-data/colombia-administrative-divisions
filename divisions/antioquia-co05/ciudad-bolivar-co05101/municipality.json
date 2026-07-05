@@ -1,0 +1,45 @@
+{
+  "id": "CO05101",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ciudad Bolívar",
+    "en": "Ciudad Bolivar",
+    "slug": "ciudad-bolivar-co05101"
+  },
+  "code": {
+    "id": "CO05101",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.848",
+    "lon": "-76"
+  },
+  "metadata": {},
+  "source": {}
+}

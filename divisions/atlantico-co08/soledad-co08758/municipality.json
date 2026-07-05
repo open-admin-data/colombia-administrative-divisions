@@ -1,0 +1,45 @@
+{
+  "id": "CO08758",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Soledad",
+    "en": "Soledad",
+    "slug": "soledad-co08758"
+  },
+  "code": {
+    "id": "CO08758",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.906",
+    "lon": "-74.785"
+  },
+  "metadata": {},
+  "source": {}
+}

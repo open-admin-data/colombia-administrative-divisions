@@ -1,0 +1,45 @@
+{
+  "id": "CO66440",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Marsella",
+    "en": "Marsella",
+    "slug": "marsella-co66440"
+  },
+  "code": {
+    "id": "CO66440",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO66",
+    "level": 1,
+    "name": {
+      "local": "Risaralda",
+      "en": "Risaralda",
+      "slug": "risaralda-co66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.949",
+    "lon": "-75.749"
+  },
+  "metadata": {},
+  "source": {}
+}

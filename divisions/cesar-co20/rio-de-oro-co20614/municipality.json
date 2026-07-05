@@ -1,0 +1,45 @@
+{
+  "id": "CO20614",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Río de Oro",
+    "en": "Rio de Oro",
+    "slug": "rio-de-oro-co20614"
+  },
+  "code": {
+    "id": "CO20614",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.191",
+    "lon": "-73.485"
+  },
+  "metadata": {},
+  "source": {}
+}

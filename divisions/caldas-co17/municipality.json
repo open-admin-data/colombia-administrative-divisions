@@ -1,0 +1,1217 @@
+[
+  {
+    "id": "CO17013",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aguadas",
+      "en": "Aguadas",
+      "slug": "aguadas-co17013"
+    },
+    "code": {
+      "id": "CO17013",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.588",
+      "lon": "-75.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17042",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Anserma",
+      "en": "Anserma",
+      "slug": "anserma-co17042"
+    },
+    "code": {
+      "id": "CO17042",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.19",
+      "lon": "-75.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17050",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aranzazu",
+      "en": "Aranzazu",
+      "slug": "aranzazu-co17050"
+    },
+    "code": {
+      "id": "CO17050",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.268",
+      "lon": "-75.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17088",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Belalcázar",
+      "en": "Belalcazar",
+      "slug": "belalcazar-co17088"
+    },
+    "code": {
+      "id": "CO17088",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.996",
+      "lon": "-75.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17174",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chinchiná",
+      "en": "Chinchina",
+      "slug": "chinchina-co17174"
+    },
+    "code": {
+      "id": "CO17174",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.988",
+      "lon": "-75.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17272",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Filadelfia",
+      "en": "Filadelfia",
+      "slug": "filadelfia-co17272"
+    },
+    "code": {
+      "id": "CO17272",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.283",
+      "lon": "-75.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17380",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Dorada",
+      "en": "La Dorada",
+      "slug": "la-dorada-co17380"
+    },
+    "code": {
+      "id": "CO17380",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.517",
+      "lon": "-74.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17388",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Merced",
+      "en": "La Merced",
+      "slug": "la-merced-co17388"
+    },
+    "code": {
+      "id": "CO17388",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.388",
+      "lon": "-75.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Manizales",
+      "en": "Manizales",
+      "slug": "manizales-co17001"
+    },
+    "code": {
+      "id": "CO17001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.086",
+      "lon": "-75.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17433",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Manzanares",
+      "en": "Manzanares",
+      "slug": "manzanares-co17433"
+    },
+    "code": {
+      "id": "CO17433",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.233",
+      "lon": "-75.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17442",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Marmato",
+      "en": "Marmato",
+      "slug": "marmato-co17442"
+    },
+    "code": {
+      "id": "CO17442",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.495",
+      "lon": "-75.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17444",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Marquetalia",
+      "en": "Marquetalia",
+      "slug": "marquetalia-co17444"
+    },
+    "code": {
+      "id": "CO17444",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.309",
+      "lon": "-75.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17446",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Marulanda",
+      "en": "Marulanda",
+      "slug": "marulanda-co17446"
+    },
+    "code": {
+      "id": "CO17446",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.198",
+      "lon": "-75.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17486",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Neira",
+      "en": "Neira",
+      "slug": "neira-co17486"
+    },
+    "code": {
+      "id": "CO17486",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.176",
+      "lon": "-75.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17495",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Norcasia",
+      "en": "Norcasia",
+      "slug": "norcasia-co17495"
+    },
+    "code": {
+      "id": "CO17495",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.636",
+      "lon": "-74.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17513",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pácora",
+      "en": "Pacora",
+      "slug": "pacora-co17513"
+    },
+    "code": {
+      "id": "CO17513",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.497",
+      "lon": "-75.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17524",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palestina",
+      "en": "Palestina",
+      "slug": "palestina-co17524"
+    },
+    "code": {
+      "id": "CO17524",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.685",
+      "lon": "-76.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17541",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pensilvania",
+      "en": "Pensilvania",
+      "slug": "pensilvania-co17541"
+    },
+    "code": {
+      "id": "CO17541",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.405",
+      "lon": "-75.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17614",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Riosucio",
+      "en": "Riosucio",
+      "slug": "riosucio-co17614"
+    },
+    "code": {
+      "id": "CO17614",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.337",
+      "lon": "-77.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17616",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Risaralda",
+      "en": "Risaralda",
+      "slug": "risaralda-co17616"
+    },
+    "code": {
+      "id": "CO17616",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.11",
+      "lon": "-75.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17653",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Salamina",
+      "en": "Salamina",
+      "slug": "salamina-co17653"
+    },
+    "code": {
+      "id": "CO17653",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.517",
+      "lon": "-74.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17662",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Samaná",
+      "en": "Samana",
+      "slug": "samana-co17662"
+    },
+    "code": {
+      "id": "CO17662",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.544",
+      "lon": "-74.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17665",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-co17665"
+    },
+    "code": {
+      "id": "CO17665",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.078",
+      "lon": "-75.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17777",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Supía",
+      "en": "Supia",
+      "slug": "supia-co17777"
+    },
+    "code": {
+      "id": "CO17777",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.466",
+      "lon": "-75.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17867",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Victoria",
+      "en": "Victoria",
+      "slug": "victoria-co17867"
+    },
+    "code": {
+      "id": "CO17867",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.444",
+      "lon": "-74.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17873",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villamaría",
+      "en": "Villamaria",
+      "slug": "villamaria-co17873"
+    },
+    "code": {
+      "id": "CO17873",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.954",
+      "lon": "-75.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO17877",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Viterbo",
+      "en": "Viterbo",
+      "slug": "viterbo-co17877"
+    },
+    "code": {
+      "id": "CO17877",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO17",
+        "level": 1,
+        "name": {
+          "local": "Caldas",
+          "en": "Caldas",
+          "slug": "caldas-co17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.037",
+      "lon": "-75.873"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "CO50006",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Acacías",
+      "en": "Acacias",
+      "slug": "acacias-co50006"
+    },
+    "code": {
+      "id": "CO50006",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.988",
+      "lon": "-73.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50110",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Barranca de Upía",
+      "en": "Barranca de Upia",
+      "slug": "barranca-de-upia-co50110"
+    },
+    "code": {
+      "id": "CO50110",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.461",
+      "lon": "-72.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50124",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cabuyaro",
+      "en": "Cabuyaro",
+      "slug": "cabuyaro-co50124"
+    },
+    "code": {
+      "id": "CO50124",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.333",
+      "lon": "-72.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50150",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Castilla la Nueva",
+      "en": "Castilla la Nueva",
+      "slug": "castilla-la-nueva-co50150"
+    },
+    "code": {
+      "id": "CO50150",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.822",
+      "lon": "-73.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50223",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cubarral",
+      "en": "Cubarral",
+      "slug": "cubarral-co50223"
+    },
+    "code": {
+      "id": "CO50223",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.814",
+      "lon": "-74.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50226",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cumaral",
+      "en": "Cumaral",
+      "slug": "cumaral-co50226"
+    },
+    "code": {
+      "id": "CO50226",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.22",
+      "lon": "-73.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50245",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Calvario",
+      "en": "El Calvario",
+      "slug": "el-calvario-co50245"
+    },
+    "code": {
+      "id": "CO50245",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.354",
+      "lon": "-73.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50251",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Castillo",
+      "en": "El Castillo",
+      "slug": "el-castillo-co50251"
+    },
+    "code": {
+      "id": "CO50251",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.602",
+      "lon": "-73.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50270",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Dorado",
+      "en": "El Dorado",
+      "slug": "el-dorado-co50270"
+    },
+    "code": {
+      "id": "CO50270",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.707",
+      "lon": "-73.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50287",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fuente de Oro",
+      "en": "Fuente de Oro",
+      "slug": "fuente-de-oro-co50287"
+    },
+    "code": {
+      "id": "CO50287",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.383",
+      "lon": "-73.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50313",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Granada",
+      "en": "Granada",
+      "slug": "granada-co50313"
+    },
+    "code": {
+      "id": "CO50313",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.492",
+      "lon": "-73.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50318",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guamal",
+      "en": "Guamal",
+      "slug": "guamal-co50318"
+    },
+    "code": {
+      "id": "CO50318",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.951",
+      "lon": "-73.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50350",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Macarena",
+      "en": "La Macarena",
+      "slug": "la-macarena-co50350"
+    },
+    "code": {
+      "id": "CO50350",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.323",
+      "lon": "-74.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50400",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lejanías",
+      "en": "Lejanias",
+      "slug": "lejanias-co50400"
+    },
+    "code": {
+      "id": "CO50400",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.583",
+      "lon": "-74.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50325",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mapiripán",
+      "en": "Mapiripan",
+      "slug": "mapiripan-co50325"
+    },
+    "code": {
+      "id": "CO50325",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.178",
+      "lon": "-72.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50330",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mesetas",
+      "en": "Mesetas",
+      "slug": "mesetas-co50330"
+    },
+    "code": {
+      "id": "CO50330",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.059",
+      "lon": "-74.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50450",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Concordia",
+      "en": "Puerto Concordia",
+      "slug": "puerto-concordia-co50450"
+    },
+    "code": {
+      "id": "CO50450",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.802",
+      "lon": "-72.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50568",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Gaitán",
+      "en": "Puerto Gaitan",
+      "slug": "puerto-gaitan-co50568"
+    },
+    "code": {
+      "id": "CO50568",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.691",
+      "lon": "-71.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50577",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Lleras",
+      "en": "Puerto Lleras",
+      "slug": "puerto-lleras-co50577"
+    },
+    "code": {
+      "id": "CO50577",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.221",
+      "lon": "-73.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50573",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto López",
+      "en": "Puerto Lopez",
+      "slug": "puerto-lopez-co50573"
+    },
+    "code": {
+      "id": "CO50573",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.966",
+      "lon": "-72.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50590",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Rico",
+      "en": "Puerto Rico",
+      "slug": "puerto-rico-co50590"
+    },
+    "code": {
+      "id": "CO50590",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.715",
+      "lon": "-73.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50606",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Restrepo",
+      "en": "Restrepo",
+      "slug": "restrepo-co50606"
+    },
+    "code": {
+      "id": "CO50606",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.79",
+      "lon": "-76.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50680",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Carlos de Guaroa",
+      "en": "San Carlos de Guaroa",
+      "slug": "san-carlos-de-guaroa-co50680"
+    },
+    "code": {
+      "id": "CO50680",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.844",
+      "lon": "-73.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50683",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan de Arama",
+      "en": "San Juan de Arama",
+      "slug": "san-juan-de-arama-co50683"
+    },
+    "code": {
+      "id": "CO50683",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.274",
+      "lon": "-73.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50686",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juanito",
+      "en": "San Juanito",
+      "slug": "san-juanito-co50686"
+    },
+    "code": {
+      "id": "CO50686",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.463",
+      "lon": "-73.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50689",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Martín",
+      "en": "San Martin",
+      "slug": "san-martin-co50689"
+    },
+    "code": {
+      "id": "CO50689",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.523",
+      "lon": "-72.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50370",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Uribe",
+      "en": "Uribe",
+      "slug": "uribe-co50370"
+    },
+    "code": {
+      "id": "CO50370",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.996",
+      "lon": "-74.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villavicencio",
+      "en": "Villavicencio",
+      "slug": "villavicencio-co50001"
+    },
+    "code": {
+      "id": "CO50001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.13",
+      "lon": "-73.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO50711",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Vistahermosa",
+      "en": "Vistahermosa",
+      "slug": "vistahermosa-co50711"
+    },
+    "code": {
+      "id": "CO50711",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO50",
+        "level": 1,
+        "name": {
+          "local": "Meta",
+          "en": "Meta",
+          "slug": "meta-co50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.721",
+      "lon": "-73.541"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

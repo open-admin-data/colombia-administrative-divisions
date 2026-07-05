@@ -1,0 +1,45 @@
+{
+  "id": "CO23675",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Bernardo del Viento",
+    "en": "San Bernardo del Viento",
+    "slug": "san-bernardo-del-viento-co23675"
+  },
+  "code": {
+    "id": "CO23675",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.32",
+    "lon": "-75.986"
+  },
+  "metadata": {},
+  "source": {}
+}

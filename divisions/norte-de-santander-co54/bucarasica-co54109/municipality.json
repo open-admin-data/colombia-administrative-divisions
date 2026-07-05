@@ -1,0 +1,45 @@
+{
+  "id": "CO54109",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bucarasica",
+    "en": "Bucarasica",
+    "slug": "bucarasica-co54109"
+  },
+  "code": {
+    "id": "CO54109",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO54",
+    "level": 1,
+    "name": {
+      "local": "Norte de Santander",
+      "en": "Norte de Santander",
+      "slug": "norte-de-santander-co54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.086",
+    "lon": "-72.928"
+  },
+  "metadata": {},
+  "source": {}
+}

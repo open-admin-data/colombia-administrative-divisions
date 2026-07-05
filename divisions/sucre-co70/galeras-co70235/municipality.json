@@ -1,0 +1,45 @@
+{
+  "id": "CO70235",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Galeras",
+    "en": "Galeras",
+    "slug": "galeras-co70235"
+  },
+  "code": {
+    "id": "CO70235",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO70",
+    "level": 1,
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-co70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.117",
+    "lon": "-74.987"
+  },
+  "metadata": {},
+  "source": {}
+}

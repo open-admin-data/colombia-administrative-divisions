@@ -1,0 +1,194 @@
+# Huila — Colombia Administrative Divisions
+
+> 37 municipalitys
+> Code: CO41
+> Coordinates: 2.786, -75.525
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Acevedo
+
+Code: CO41006, Coordinates: 1.712, -75.991
+
+
+### Agrado
+
+Code: CO41013, Coordinates: 2.269, -75.715
+
+
+### Aipe
+
+Code: CO41016, Coordinates: 3.268, -75.379
+
+
+### Algeciras
+
+Code: CO41020, Coordinates: 2.51, -75.283
+
+
+### Altamira
+
+Code: CO41026, Coordinates: 2.077, -75.767
+
+
+### Baraya
+
+Code: CO41078, Coordinates: 3.13, -74.981
+
+
+### Campoalegre
+
+Code: CO41132, Coordinates: 2.66, -75.328
+
+
+### Colombia
+
+Code: CO41206, Coordinates: 3.464, -74.685
+
+
+### Elías (Elias)
+
+Code: CO41244, Coordinates: 2.009, -75.938
+
+
+### Garzón (Garzon)
+
+Code: CO41298, Coordinates: 2.183, -75.582
+
+
+### Gigante
+
+Code: CO41306, Coordinates: 2.382, -75.531
+
+
+### Guadalupe
+
+Code: CO41319, Coordinates: 6.863, -75.232
+
+
+### Hobo
+
+Code: CO41349, Coordinates: 2.559, -75.457
+
+
+### Íquira (Iquira)
+
+Code: CO41357, Coordinates: 2.673, -75.676
+
+
+### Isnos
+
+Code: CO41359, Coordinates: 2.028, -76.276
+
+
+### La Argentina
+
+Code: CO41378, Coordinates: 2.195, -76.097
+
+
+### La Plata
+
+Code: CO41396, Coordinates: 2.323, -75.976
+
+
+### Nátaga (Nataga)
+
+Code: CO41483, Coordinates: 2.585, -75.787
+
+
+### Neiva
+
+Code: CO41001, Coordinates: 3.026, -75.294
+
+
+### Oporapa
+
+Code: CO41503, Coordinates: 2.065, -76.052
+
+
+### Paicol
+
+Code: CO41518, Coordinates: 2.416, -75.714
+
+
+### Palermo
+
+Code: CO41524, Coordinates: 2.929, -75.46
+
+
+### Palestina
+
+Code: CO41530, Coordinates: 1.685, -76.144
+
+
+### Pital
+
+Code: CO41548, Coordinates: 2.252, -75.819
+
+
+### Pitalito
+
+Code: CO41551, Coordinates: 1.845, -76.12
+
+
+### Rivera
+
+Code: CO41615, Coordinates: 2.782, -75.234
+
+
+### Saladoblanco
+
+Code: CO41660, Coordinates: 2.073, -76.205
+
+
+### San Agustín (San Agustin)
+
+Code: CO41668, Coordinates: 1.939, -76.393
+
+
+### Santa María (Santa Maria)
+
+Code: CO41676, Coordinates: 2.926, -75.629
+
+
+### Suaza
+
+Code: CO41770, Coordinates: 1.878, -75.82
+
+
+### Tarqui
+
+Code: CO41791, Coordinates: 2.124, -75.871
+
+
+### Tello
+
+Code: CO41799, Coordinates: 3.046, -75.106
+
+
+### Teruel
+
+Code: CO41801, Coordinates: 2.83, -75.718
+
+
+### Tesalia
+
+Code: CO41797, Coordinates: 2.512, -75.683
+
+
+### Timaná (Timana)
+
+Code: CO41807, Coordinates: 1.96, -75.909
+
+
+### Villavieja
+
+Code: CO41872, Coordinates: 3.249, -75.147
+
+
+### Yaguará (Yaguara)
+
+Code: CO41885, Coordinates: 2.645, -75.5
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "CO91263",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Encanto",
+    "en": "El Encanto",
+    "slug": "el-encanto-co91263"
+  },
+  "code": {
+    "id": "CO91263",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO91",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-co91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.006",
+    "lon": "-72.546"
+  },
+  "metadata": {},
+  "source": {}
+}

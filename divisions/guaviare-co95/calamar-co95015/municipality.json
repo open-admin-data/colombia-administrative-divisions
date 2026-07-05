@@ -1,0 +1,45 @@
+{
+  "id": "CO95015",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Calamar",
+    "en": "Calamar",
+    "slug": "calamar-co95015"
+  },
+  "code": {
+    "id": "CO95015",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO95",
+    "level": 1,
+    "name": {
+      "local": "Guaviare",
+      "en": "Guaviare",
+      "slug": "guaviare-co95"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO95",
+      "level": 1,
+      "name": {
+        "local": "Guaviare",
+        "en": "Guaviare",
+        "slug": "guaviare-co95"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.472",
+    "lon": "-72.91"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO25322",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Guasca",
+    "en": "Guasca",
+    "slug": "guasca-co25322"
+  },
+  "code": {
+    "id": "CO25322",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO25",
+    "level": 1,
+    "name": {
+      "local": "Cundinamarca",
+      "en": "Cundinamarca",
+      "slug": "cundinamarca-co25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.793",
+    "lon": "-73.85"
+  },
+  "metadata": {},
+  "source": {}
+}

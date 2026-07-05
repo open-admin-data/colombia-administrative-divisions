@@ -1,0 +1,45 @@
+{
+  "id": "CO13673",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Catalina",
+    "en": "Santa Catalina",
+    "slug": "santa-catalina-co13673"
+  },
+  "code": {
+    "id": "CO13673",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.638",
+    "lon": "-75.271"
+  },
+  "metadata": {},
+  "source": {}
+}

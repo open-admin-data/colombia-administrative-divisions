@@ -1,0 +1,45 @@
+{
+  "id": "CO52019",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Albán",
+    "en": "Alban",
+    "slug": "alban-co52019"
+  },
+  "code": {
+    "id": "CO52019",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.893",
+    "lon": "-74.45"
+  },
+  "metadata": {},
+  "source": {}
+}

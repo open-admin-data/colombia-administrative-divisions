@@ -1,0 +1,45 @@
+{
+  "id": "CO66045",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Apía",
+    "en": "Apia",
+    "slug": "apia-co66045"
+  },
+  "code": {
+    "id": "CO66045",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO66",
+    "level": 1,
+    "name": {
+      "local": "Risaralda",
+      "en": "Risaralda",
+      "slug": "risaralda-co66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.125",
+    "lon": "-75.948"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO47692",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Sebastián de Buenavista",
+    "en": "San Sebastian de Buenavista",
+    "slug": "san-sebastian-de-buenavista-co47692"
+  },
+  "code": {
+    "id": "CO47692",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO47",
+    "level": 1,
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-co47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.363",
+    "lon": "-74.159"
+  },
+  "metadata": {},
+  "source": {}
+}

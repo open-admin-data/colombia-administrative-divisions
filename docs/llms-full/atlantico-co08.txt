@@ -1,0 +1,124 @@
+# Atlantico — Colombia Administrative Divisions
+
+> 23 municipalitys
+> Code: CO08
+> Coordinates: 10.716, -75.014
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Baranoa
+
+Code: CO08078, Coordinates: 10.786, -74.928
+
+
+### Barranquilla
+
+Code: CO08001, Coordinates: 10.716, -75.014
+
+
+### Campo de la Cruz
+
+Code: CO08137, Coordinates: 10.396, -74.891
+
+
+### Candelaria
+
+Code: CO08141, Coordinates: 3.395, -76.378
+
+
+### Galapa
+
+Code: CO08296, Coordinates: 10.885, -74.889
+
+
+### Juan de Acosta
+
+Code: CO08372, Coordinates: 10.821, -75.07
+
+
+### Luruaco
+
+Code: CO08421, Coordinates: 10.638, -75.148
+
+
+### Malambo
+
+Code: CO08433, Coordinates: 10.865, -74.802
+
+
+### Manatí (Manati)
+
+Code: CO08436, Coordinates: 10.444, -74.97
+
+
+### Palmar de Varela
+
+Code: CO08520, Coordinates: 10.689, -74.793
+
+
+### Piojó (Piojo)
+
+Code: CO08549, Coordinates: 10.75, -75.144
+
+
+### Polonuevo
+
+Code: CO08558, Coordinates: 10.754, -74.86
+
+
+### Ponedera
+
+Code: CO08560, Coordinates: 10.637, -74.815
+
+
+### Puerto Colombia
+
+Code: CO08573, Coordinates: 2.483, -68.311
+
+
+### Repelón (Repelon)
+
+Code: CO08606, Coordinates: 10.499, -75.144
+
+
+### Sabanagrande
+
+Code: CO08634, Coordinates: 10.797, -74.781
+
+
+### Sabanalarga
+
+Code: CO08638, Coordinates: 4.826, -72.988
+
+
+### Santa Lucía (Santa Lucia)
+
+Code: CO08675, Coordinates: 10.358, -74.965
+
+
+### Santo Tomás (Santo Tomas)
+
+Code: CO08685, Coordinates: 10.727, -74.808
+
+
+### Soledad
+
+Code: CO08758, Coordinates: 10.906, -74.785
+
+
+### Suan
+
+Code: CO08770, Coordinates: 10.329, -74.908
+
+
+### Tubará (Tubara)
+
+Code: CO08832, Coordinates: 10.889, -74.991
+
+
+### Usiacurí (Usiacuri)
+
+Code: CO08849, Coordinates: 10.738, -74.984
+
+

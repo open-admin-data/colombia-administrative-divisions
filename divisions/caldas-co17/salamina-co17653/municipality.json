@@ -1,0 +1,45 @@
+{
+  "id": "CO17653",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Salamina",
+    "en": "Salamina",
+    "slug": "salamina-co17653"
+  },
+  "code": {
+    "id": "CO17653",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO17",
+    "level": 1,
+    "name": {
+      "local": "Caldas",
+      "en": "Caldas",
+      "slug": "caldas-co17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.517",
+    "lon": "-74.725"
+  },
+  "metadata": {},
+  "source": {}
+}

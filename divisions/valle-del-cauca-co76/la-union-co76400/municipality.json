@@ -1,0 +1,45 @@
+{
+  "id": "CO76400",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Unión",
+    "en": "La Union",
+    "slug": "la-union-co76400"
+  },
+  "code": {
+    "id": "CO76400",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO76",
+    "level": 1,
+    "name": {
+      "local": "Valle del Cauca",
+      "en": "Valle del Cauca",
+      "slug": "valle-del-cauca-co76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.804",
+    "lon": "-75.276"
+  },
+  "metadata": {},
+  "source": {}
+}

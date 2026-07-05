@@ -1,0 +1,45 @@
+{
+  "id": "CO20400",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Jagua de Ibirico",
+    "en": "La Jagua de Ibirico",
+    "slug": "la-jagua-de-ibirico-co20400"
+  },
+  "code": {
+    "id": "CO20400",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.573",
+    "lon": "-73.361"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "CO66045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Apía",
+      "en": "Apia",
+      "slug": "apia-co66045"
+    },
+    "code": {
+      "id": "CO66045",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.125",
+      "lon": "-75.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66075",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Balboa",
+      "en": "Balboa",
+      "slug": "balboa-co66075"
+    },
+    "code": {
+      "id": "CO66075",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.915",
+      "lon": "-75.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66088",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Belén de Umbría",
+      "en": "Belen de Umbria",
+      "slug": "belen-de-umbria-co66088"
+    },
+    "code": {
+      "id": "CO66088",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.192",
+      "lon": "-75.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66170",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dosquebradas",
+      "en": "Dosquebradas",
+      "slug": "dosquebradas-co66170"
+    },
+    "code": {
+      "id": "CO66170",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.843",
+      "lon": "-75.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66318",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guática",
+      "en": "Guatica",
+      "slug": "guatica-co66318"
+    },
+    "code": {
+      "id": "CO66318",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.326",
+      "lon": "-75.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66383",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Celia",
+      "en": "La Celia",
+      "slug": "la-celia-co66383"
+    },
+    "code": {
+      "id": "CO66383",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.979",
+      "lon": "-76.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66400",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Virginia",
+      "en": "La Virginia",
+      "slug": "la-virginia-co66400"
+    },
+    "code": {
+      "id": "CO66400",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.907",
+      "lon": "-75.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66440",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Marsella",
+      "en": "Marsella",
+      "slug": "marsella-co66440"
+    },
+    "code": {
+      "id": "CO66440",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.949",
+      "lon": "-75.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66456",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mistrató",
+      "en": "Mistrato",
+      "slug": "mistrato-co66456"
+    },
+    "code": {
+      "id": "CO66456",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.397",
+      "lon": "-75.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pereira",
+      "en": "Pereira",
+      "slug": "pereira-co66001"
+    },
+    "code": {
+      "id": "CO66001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.758",
+      "lon": "-75.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66572",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pueblo Rico",
+      "en": "Pueblo Rico",
+      "slug": "pueblo-rico-co66572"
+    },
+    "code": {
+      "id": "CO66572",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.289",
+      "lon": "-76.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66594",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quinchía",
+      "en": "Quinchia",
+      "slug": "quinchia-co66594"
+    },
+    "code": {
+      "id": "CO66594",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.326",
+      "lon": "-75.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66682",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rosa de Cabal",
+      "en": "Santa Rosa de Cabal",
+      "slug": "santa-rosa-de-cabal-co66682"
+    },
+    "code": {
+      "id": "CO66682",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.861",
+      "lon": "-75.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO66687",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santuario",
+      "en": "Santuario",
+      "slug": "santuario-co66687"
+    },
+    "code": {
+      "id": "CO66687",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO66",
+        "level": 1,
+        "name": {
+          "local": "Risaralda",
+          "en": "Risaralda",
+          "slug": "risaralda-co66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.016",
+      "lon": "-75.944"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "CO47720",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Bárbara de Pinto",
+    "en": "Santa Barbara de Pinto",
+    "slug": "santa-barbara-de-pinto-co47720"
+  },
+  "code": {
+    "id": "CO47720",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO47",
+    "level": 1,
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-co47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.543",
+    "lon": "-74.636"
+  },
+  "metadata": {},
+  "source": {}
+}

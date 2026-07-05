@@ -1,0 +1,45 @@
+{
+  "id": "CO76306",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ginebra",
+    "en": "Ginebra",
+    "slug": "ginebra-co76306"
+  },
+  "code": {
+    "id": "CO76306",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO76",
+    "level": 1,
+    "name": {
+      "local": "Valle del Cauca",
+      "en": "Valle del Cauca",
+      "slug": "valle-del-cauca-co76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.741",
+    "lon": "-76.199"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO68425",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Macaravita",
+    "en": "Macaravita",
+    "slug": "macaravita-co68425"
+  },
+  "code": {
+    "id": "CO68425",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.504",
+    "lon": "-72.588"
+  },
+  "metadata": {},
+  "source": {}
+}

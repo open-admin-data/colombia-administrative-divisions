@@ -1,0 +1,45 @@
+{
+  "id": "CO18094",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Belén de los Andaquíes",
+    "en": "Belen de los Andaquies",
+    "slug": "belen-de-los-andaquies-co18094"
+  },
+  "code": {
+    "id": "CO18094",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO18",
+    "level": 1,
+    "name": {
+      "local": "Caquetá",
+      "en": "Caqueta",
+      "slug": "caqueta-co18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.459",
+    "lon": "-75.847"
+  },
+  "metadata": {},
+  "source": {}
+}

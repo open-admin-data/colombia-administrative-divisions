@@ -1,0 +1,45 @@
+{
+  "id": "CO13248",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Guamo",
+    "en": "El Guamo",
+    "slug": "el-guamo-co13248"
+  },
+  "code": {
+    "id": "CO13248",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.03",
+    "lon": "-74.964"
+  },
+  "metadata": {},
+  "source": {}
+}

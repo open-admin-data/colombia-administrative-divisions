@@ -1,0 +1,45 @@
+{
+  "id": "CO52287",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Funes",
+    "en": "Funes",
+    "slug": "funes-co52287"
+  },
+  "code": {
+    "id": "CO52287",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.92",
+    "lon": "-77.334"
+  },
+  "metadata": {},
+  "source": {}
+}

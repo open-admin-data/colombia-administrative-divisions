@@ -1,0 +1,45 @@
+{
+  "id": "CO99773",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cumaribo",
+    "en": "Cumaribo",
+    "slug": "cumaribo-co99773"
+  },
+  "code": {
+    "id": "CO99773",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO99",
+    "level": 1,
+    "name": {
+      "local": "Vichada",
+      "en": "Vichada",
+      "slug": "vichada-co99"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO99",
+      "level": 1,
+      "name": {
+        "local": "Vichada",
+        "en": "Vichada",
+        "slug": "vichada-co99"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.438",
+    "lon": "-69.523"
+  },
+  "metadata": {},
+  "source": {}
+}

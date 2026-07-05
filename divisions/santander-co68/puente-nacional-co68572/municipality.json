@@ -1,0 +1,45 @@
+{
+  "id": "CO68572",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puente Nacional",
+    "en": "Puente Nacional",
+    "slug": "puente-nacional-co68572"
+  },
+  "code": {
+    "id": "CO68572",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.836",
+    "lon": "-73.696"
+  },
+  "metadata": {},
+  "source": {}
+}

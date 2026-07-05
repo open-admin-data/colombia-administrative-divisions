@@ -1,0 +1,45 @@
+{
+  "id": "CO13600",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Río Viejo",
+    "en": "Rio Viejo",
+    "slug": "rio-viejo-co13600"
+  },
+  "code": {
+    "id": "CO13600",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.488",
+    "lon": "-74.043"
+  },
+  "metadata": {},
+  "source": {}
+}

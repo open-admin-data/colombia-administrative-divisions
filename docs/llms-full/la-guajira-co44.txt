@@ -1,0 +1,84 @@
+# La Guajira — Colombia Administrative Divisions
+
+> 15 municipalitys
+> Code: CO44
+> Coordinates: 11.593, -72.384
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Albania
+
+Code: CO44035, Coordinates: 5.791, -73.829
+
+
+### Barrancas
+
+Code: CO44078, Coordinates: 10.995, -72.709
+
+
+### Dibulla
+
+Code: CO44090, Coordinates: 11.107, -73.433
+
+
+### Distracción (Distraccion)
+
+Code: CO44098, Coordinates: 10.921, -72.939
+
+
+### El Molino
+
+Code: CO44110, Coordinates: 10.645, -72.906
+
+
+### Fonseca
+
+Code: CO44279, Coordinates: 10.851, -72.815
+
+
+### Hatonuevo
+
+Code: CO44378, Coordinates: 11.088, -72.732
+
+
+### La Jagua del Pilar
+
+Code: CO44420, Coordinates: 10.443, -73.074
+
+
+### Maicao
+
+Code: CO44430, Coordinates: 11.323, -72.46
+
+
+### Manaure
+
+Code: CO44560, Coordinates: 11.559, -72.649
+
+
+### Riohacha
+
+Code: CO44001, Coordinates: 11.26, -72.929
+
+
+### San Juan del Cesar
+
+Code: CO44650, Coordinates: 10.804, -73.093
+
+
+### Uribia
+
+Code: CO44847, Coordinates: 12.134, -71.79
+
+
+### Urumita
+
+Code: CO44855, Coordinates: 10.515, -73.04
+
+
+### Villanueva
+
+Code: CO44874, Coordinates: 4.487, -72.766
+
+

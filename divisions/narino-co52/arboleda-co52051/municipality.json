@@ -1,0 +1,45 @@
+{
+  "id": "CO52051",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Arboleda",
+    "en": "Arboleda",
+    "slug": "arboleda-co52051"
+  },
+  "code": {
+    "id": "CO52051",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.48",
+    "lon": "-77.13"
+  },
+  "metadata": {},
+  "source": {}
+}

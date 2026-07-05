@@ -1,0 +1,45 @@
+{
+  "id": "CO13654",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Jacinto",
+    "en": "San Jacinto",
+    "slug": "san-jacinto-co13654"
+  },
+  "code": {
+    "id": "CO13654",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.843",
+    "lon": "-75.125"
+  },
+  "metadata": {},
+  "source": {}
+}

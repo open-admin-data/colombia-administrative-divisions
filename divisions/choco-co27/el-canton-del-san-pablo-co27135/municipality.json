@@ -1,0 +1,45 @@
+{
+  "id": "CO27135",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Cantón del San Pablo",
+    "en": "El Canton del San Pablo",
+    "slug": "el-canton-del-san-pablo-co27135"
+  },
+  "code": {
+    "id": "CO27135",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO27",
+    "level": 1,
+    "name": {
+      "local": "Chocó",
+      "en": "Choco",
+      "slug": "choco-co27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.215",
+    "lon": "-77.178"
+  },
+  "metadata": {},
+  "source": {}
+}

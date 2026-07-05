@@ -1,0 +1,139 @@
+# Sucre — Colombia Administrative Divisions
+
+> 26 municipalitys
+> Code: CO70
+> Coordinates: 9.168, -75.164
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Buenavista
+
+Code: CO70110, Coordinates: 9.334, -74.95
+
+
+### Caimito
+
+Code: CO70124, Coordinates: 8.786, -75.127
+
+
+### Chalán (Chalan)
+
+Code: CO70230, Coordinates: 9.579, -75.327
+
+
+### Colosó (Coloso)
+
+Code: CO70204, Coordinates: 9.168, -75.164
+
+
+### Corozal
+
+Code: CO70215, Coordinates: 9.206, -75.25
+
+
+### Coveñas (Covenas)
+
+Code: CO70221, Coordinates: 9.401, -75.654
+
+
+### El Roble
+
+Code: CO70233, Coordinates: 9.082, -75.143
+
+
+### Galeras
+
+Code: CO70235, Coordinates: 9.117, -74.987
+
+
+### Guaranda
+
+Code: CO70265, Coordinates: 8.383, -74.698
+
+
+### La Unión (La Union)
+
+Code: CO70400, Coordinates: 8.804, -75.276
+
+
+### Los Palmitos
+
+Code: CO70418, Coordinates: 9.418, -75.224
+
+
+### Majagual
+
+Code: CO70429, Coordinates: 8.553, -74.731
+
+
+### Morroa
+
+Code: CO70473, Coordinates: 9.39, -75.325
+
+
+### Ovejas
+
+Code: CO70508, Coordinates: 9.547, -75.178
+
+
+### Palmito
+
+Code: CO70523, Coordinates: 9.318, -75.552
+
+
+### Sampués (Sampues)
+
+Code: CO70670, Coordinates: 9.166, -75.357
+
+
+### San Benito Abad
+
+Code: CO70678, Coordinates: 8.843, -74.965
+
+
+### San José de Toluviejo (San Jose de Toluviejo)
+
+Code: CO70823, Coordinates: 9.168, -75.164
+
+
+### San Juan de Betulia
+
+Code: CO70702, Coordinates: 9.289, -75.203
+
+
+### San Luis de Sincé (San Luis de Since)
+
+Code: CO70742, Coordinates: 9.259, -75.104
+
+
+### San Marcos
+
+Code: CO70708, Coordinates: 8.598, -75.197
+
+
+### San Onofre
+
+Code: CO70713, Coordinates: 9.808, -75.484
+
+
+### San Pedro
+
+Code: CO70717, Coordinates: 9.387, -75.047
+
+
+### Santiago de Tolú (Santiago de Tolu)
+
+Code: CO70820, Coordinates: 9.521, -75.534
+
+
+### Sincelejo
+
+Code: CO70001, Coordinates: 9.315, -75.431
+
+
+### Sucre
+
+Code: CO70771, Coordinates: 8.766, -74.761
+
+

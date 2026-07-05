@@ -1,0 +1,45 @@
+{
+  "id": "CO19807",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Timbío",
+    "en": "Timbio",
+    "slug": "timbio-co19807"
+  },
+  "code": {
+    "id": "CO19807",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.375",
+    "lon": "-76.713"
+  },
+  "metadata": {},
+  "source": {}
+}

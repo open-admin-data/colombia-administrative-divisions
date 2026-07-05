@@ -1,0 +1,45 @@
+{
+  "id": "CO27491",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Nóvita",
+    "en": "Novita",
+    "slug": "novita-co27491"
+  },
+  "code": {
+    "id": "CO27491",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO27",
+    "level": 1,
+    "name": {
+      "local": "Chocó",
+      "en": "Choco",
+      "slug": "choco-co27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.853",
+    "lon": "-76.649"
+  },
+  "metadata": {},
+  "source": {}
+}

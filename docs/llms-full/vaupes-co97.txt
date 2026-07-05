@@ -1,0 +1,39 @@
+# Vaupes — Colombia Administrative Divisions
+
+> 6 municipalitys
+> Code: CO97
+> Coordinates: 0.432, -70.324
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Carurú (Caruru)
+
+Code: CO97161, Coordinates: 1.032, -71.417
+
+
+### Mitú (Mitu)
+
+Code: CO97001, Coordinates: 0.961, -70.342
+
+
+### Pacoa
+
+Code: CO97511, Coordinates: 0.432, -70.324
+
+
+### Papunahua
+
+Code: CO97777, Coordinates: 0.432, -70.324
+
+
+### Taraira
+
+Code: CO97666, Coordinates: -0.676, -69.811
+
+
+### Yavaraté (Yavarate)
+
+Code: CO97889, Coordinates: 0.432, -70.324
+
+

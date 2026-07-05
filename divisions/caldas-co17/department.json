@@ -1,0 +1,33 @@
+{
+  "id": "CO17",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Caldas",
+    "en": "Caldas",
+    "slug": "caldas-co17"
+  },
+  "code": {
+    "id": "CO17",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.339",
+    "lon": "-75.373"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/caldas-co17/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

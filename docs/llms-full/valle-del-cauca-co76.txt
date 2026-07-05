@@ -1,0 +1,219 @@
+# Valle del Cauca — Colombia Administrative Divisions
+
+> 42 municipalitys
+> Code: CO76
+> Coordinates: 3.891, -76.734
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Alcalá (Alcala)
+
+Code: CO76020, Coordinates: 4.683, -75.789
+
+
+### Andalucía (Andalucia)
+
+Code: CO76036, Coordinates: 4.14, -76.17
+
+
+### Ansermanuevo
+
+Code: CO76041, Coordinates: 4.798, -76.02
+
+
+### Argelia
+
+Code: CO76054, Coordinates: 4.709, -76.147
+
+
+### Bolívar (Bolivar)
+
+Code: CO76100, Coordinates: 4.356, -76.32
+
+
+### Buenaventura
+
+Code: CO76109, Coordinates: 3.685, -77.144
+
+
+### Bugalagrande
+
+Code: CO76113, Coordinates: 4.204, -76.076
+
+
+### Caicedonia
+
+Code: CO76122, Coordinates: 4.335, -75.846
+
+
+### Cali
+
+Code: CO76001, Coordinates: 3.384, -76.564
+
+
+### Calima
+
+Code: CO76126, Coordinates: 3.97, -76.611
+
+
+### Candelaria
+
+Code: CO76130, Coordinates: 3.395, -76.378
+
+
+### Cartago
+
+Code: CO76147, Coordinates: 4.725, -75.909
+
+
+### Dagua
+
+Code: CO76233, Coordinates: 3.663, -76.73
+
+
+### El Águila (El Aguila)
+
+Code: CO76243, Coordinates: 4.921, -76.065
+
+
+### El Cairo
+
+Code: CO76246, Coordinates: 4.748, -76.214
+
+
+### El Cerrito
+
+Code: CO76248, Coordinates: 3.67, -76.242
+
+
+### El Dovio
+
+Code: CO76250, Coordinates: 4.552, -76.269
+
+
+### Florida
+
+Code: CO76275, Coordinates: 3.301, -76.194
+
+
+### Ginebra
+
+Code: CO76306, Coordinates: 3.741, -76.199
+
+
+### Guacarí (Guacari)
+
+Code: CO76318, Coordinates: 3.783, -76.309
+
+
+### Guadalajara de Buga
+
+Code: CO76111, Coordinates: 3.891, -76.734
+
+
+### Jamundí (Jamundi)
+
+Code: CO76364, Coordinates: 3.201, -76.596
+
+
+### La Cumbre
+
+Code: CO76377, Coordinates: 3.715, -76.59
+
+
+### La Unión (La Union)
+
+Code: CO76400, Coordinates: 8.804, -75.276
+
+
+### La Victoria
+
+Code: CO76403, Coordinates: 4.465, -75.96
+
+
+### Obando
+
+Code: CO76497, Coordinates: 4.591, -75.945
+
+
+### Palmira
+
+Code: CO76520, Coordinates: 3.577, -76.261
+
+
+### Pradera
+
+Code: CO76563, Coordinates: 3.416, -76.178
+
+
+### Restrepo
+
+Code: CO76606, Coordinates: 3.79, -76.547
+
+
+### Riofrío (Riofrio)
+
+Code: CO76616, Coordinates: 4.105, -76.335
+
+
+### Roldanillo
+
+Code: CO76622, Coordinates: 4.448, -76.164
+
+
+### San Pedro
+
+Code: CO76670, Coordinates: 9.387, -75.047
+
+
+### Sevilla
+
+Code: CO76736, Coordinates: 4.205, -75.891
+
+
+### Toro
+
+Code: CO76823, Coordinates: 4.639, -76.072
+
+
+### Trujillo
+
+Code: CO76828, Coordinates: 4.24, -76.307
+
+
+### Tuluá (Tulua)
+
+Code: CO76834, Coordinates: 4.054, -76.076
+
+
+### Ulloa
+
+Code: CO76845, Coordinates: 4.71, -75.782
+
+
+### Versalles
+
+Code: CO76863, Coordinates: 4.613, -76.223
+
+
+### Vijes
+
+Code: CO76869, Coordinates: 3.75, -76.468
+
+
+### Yotoco
+
+Code: CO76890, Coordinates: 3.918, -76.372
+
+
+### Yumbo
+
+Code: CO76892, Coordinates: 3.591, -76.5
+
+
+### Zarzal
+
+Code: CO76895, Coordinates: 4.369, -76.017
+
+

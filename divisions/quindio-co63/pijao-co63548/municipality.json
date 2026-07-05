@@ -1,0 +1,45 @@
+{
+  "id": "CO63548",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pijao",
+    "en": "Pijao",
+    "slug": "pijao-co63548"
+  },
+  "code": {
+    "id": "CO63548",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO63",
+    "level": 1,
+    "name": {
+      "local": "Quindio",
+      "en": "Quindio",
+      "slug": "quindio-co63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.308",
+    "lon": "-75.698"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO88564",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Providencia",
+    "en": "Providencia",
+    "slug": "providencia-co88564"
+  },
+  "code": {
+    "id": "CO88564",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO88",
+    "level": 1,
+    "name": {
+      "local": "Archipiélago de San Andrés, Providencia y Santa Catalina",
+      "en": "Archipielago de San Andres, Providencia y Santa Catalina",
+      "slug": "archipielago-de-san-andres-providencia-y-santa-catalina-co88"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO88",
+      "level": 1,
+      "name": {
+        "local": "Archipiélago de San Andrés, Providencia y Santa Catalina",
+        "en": "Archipielago de San Andres, Providencia y Santa Catalina",
+        "slug": "archipielago-de-san-andres-providencia-y-santa-catalina-co88"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.233",
+    "lon": "-77.597"
+  },
+  "metadata": {},
+  "source": {}
+}

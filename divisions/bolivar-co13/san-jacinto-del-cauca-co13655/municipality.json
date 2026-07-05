@@ -1,0 +1,45 @@
+{
+  "id": "CO13655",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Jacinto del Cauca",
+    "en": "San Jacinto del Cauca",
+    "slug": "san-jacinto-del-cauca-co13655"
+  },
+  "code": {
+    "id": "CO13655",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.251",
+    "lon": "-74.642"
+  },
+  "metadata": {},
+  "source": {}
+}

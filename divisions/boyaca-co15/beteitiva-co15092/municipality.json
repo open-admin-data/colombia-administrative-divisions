@@ -1,0 +1,45 @@
+{
+  "id": "CO15092",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Betéitiva",
+    "en": "Beteitiva",
+    "slug": "beteitiva-co15092"
+  },
+  "code": {
+    "id": "CO15092",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.92",
+    "lon": "-72.844"
+  },
+  "metadata": {},
+  "source": {}
+}

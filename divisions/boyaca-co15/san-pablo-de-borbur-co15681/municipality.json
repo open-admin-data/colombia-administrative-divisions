@@ -1,0 +1,45 @@
+{
+  "id": "CO15681",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Pablo de Borbur",
+    "en": "San Pablo de Borbur",
+    "slug": "san-pablo-de-borbur-co15681"
+  },
+  "code": {
+    "id": "CO15681",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.682",
+    "lon": "-74.123"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO97889",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Yavaraté",
+    "en": "Yavarate",
+    "slug": "yavarate-co97889"
+  },
+  "code": {
+    "id": "CO97889",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO97",
+    "level": 1,
+    "name": {
+      "local": "Vaupés",
+      "en": "Vaupes",
+      "slug": "vaupes-co97"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO97",
+      "level": 1,
+      "name": {
+        "local": "Vaupés",
+        "en": "Vaupes",
+        "slug": "vaupes-co97"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.432",
+    "lon": "-70.324"
+  },
+  "metadata": {},
+  "source": {}
+}

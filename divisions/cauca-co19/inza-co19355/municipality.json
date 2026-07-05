@@ -1,0 +1,45 @@
+{
+  "id": "CO19355",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Inzá",
+    "en": "Inza",
+    "slug": "inza-co19355"
+  },
+  "code": {
+    "id": "CO19355",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.507",
+    "lon": "-76.139"
+  },
+  "metadata": {},
+  "source": {}
+}

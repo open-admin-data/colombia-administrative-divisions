@@ -1,0 +1,45 @@
+{
+  "id": "CO54245",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Carmen",
+    "en": "El Carmen",
+    "slug": "el-carmen-co54245"
+  },
+  "code": {
+    "id": "CO54245",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO54",
+    "level": 1,
+    "name": {
+      "local": "Norte de Santander",
+      "en": "Norte de Santander",
+      "slug": "norte-de-santander-co54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.812",
+    "lon": "-76.198"
+  },
+  "metadata": {},
+  "source": {}
+}

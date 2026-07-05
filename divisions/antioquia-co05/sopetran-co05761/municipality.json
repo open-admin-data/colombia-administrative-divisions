@@ -1,0 +1,45 @@
+{
+  "id": "CO05761",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sopetrán",
+    "en": "Sopetran",
+    "slug": "sopetran-co05761"
+  },
+  "code": {
+    "id": "CO05761",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.507",
+    "lon": "-75.752"
+  },
+  "metadata": {},
+  "source": {}
+}

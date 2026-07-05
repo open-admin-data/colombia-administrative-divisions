@@ -1,0 +1,45 @@
+{
+  "id": "CO19698",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santander de Quilichao",
+    "en": "Santander de Quilichao",
+    "slug": "santander-de-quilichao-co19698"
+  },
+  "code": {
+    "id": "CO19698",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.987",
+    "lon": "-76.513"
+  },
+  "metadata": {},
+  "source": {}
+}

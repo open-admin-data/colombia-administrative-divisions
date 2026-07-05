@@ -1,0 +1,45 @@
+{
+  "id": "CO20178",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Chiriguaná",
+    "en": "Chiriguana",
+    "slug": "chiriguana-co20178"
+  },
+  "code": {
+    "id": "CO20178",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.409",
+    "lon": "-73.533"
+  },
+  "metadata": {},
+  "source": {}
+}

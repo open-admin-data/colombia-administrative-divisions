@@ -1,0 +1,45 @@
+{
+  "id": "CO68307",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Girón",
+    "en": "Giron",
+    "slug": "giron-co68307"
+  },
+  "code": {
+    "id": "CO68307",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.093",
+    "lon": "-73.287"
+  },
+  "metadata": {},
+  "source": {}
+}

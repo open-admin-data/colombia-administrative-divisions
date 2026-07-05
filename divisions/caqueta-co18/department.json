@@ -1,0 +1,33 @@
+{
+  "id": "CO18",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Caquetá",
+    "en": "Caqueta",
+    "slug": "caqueta-co18"
+  },
+  "code": {
+    "id": "CO18",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.845",
+    "lon": "-73.774"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/caqueta-co18/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO19693",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Sebastián",
+    "en": "San Sebastian",
+    "slug": "san-sebastian-co19693"
+  },
+  "code": {
+    "id": "CO19693",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.859",
+    "lon": "-76.729"
+  },
+  "metadata": {},
+  "source": {}
+}

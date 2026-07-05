@@ -1,0 +1,45 @@
+{
+  "id": "CO13160",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cantagallo",
+    "en": "Cantagallo",
+    "slug": "cantagallo-co13160"
+  },
+  "code": {
+    "id": "CO13160",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.254",
+    "lon": "-74.148"
+  },
+  "metadata": {},
+  "source": {}
+}

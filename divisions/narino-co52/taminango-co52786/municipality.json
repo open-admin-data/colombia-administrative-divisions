@@ -1,0 +1,45 @@
+{
+  "id": "CO52786",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Taminango",
+    "en": "Taminango",
+    "slug": "taminango-co52786"
+  },
+  "code": {
+    "id": "CO52786",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.598",
+    "lon": "-77.316"
+  },
+  "metadata": {},
+  "source": {}
+}

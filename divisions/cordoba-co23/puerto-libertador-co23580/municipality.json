@@ -1,0 +1,45 @@
+{
+  "id": "CO23580",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Libertador",
+    "en": "Puerto Libertador",
+    "slug": "puerto-libertador-co23580"
+  },
+  "code": {
+    "id": "CO23580",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.782",
+    "lon": "-75.725"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO81065",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Arauquita",
+    "en": "Arauquita",
+    "slug": "arauquita-co81065"
+  },
+  "code": {
+    "id": "CO81065",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO81",
+    "level": 1,
+    "name": {
+      "local": "Arauca",
+      "en": "Arauca",
+      "slug": "arauca-co81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.727",
+    "lon": "-71.162"
+  },
+  "metadata": {},
+  "source": {}
+}

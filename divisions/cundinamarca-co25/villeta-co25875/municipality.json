@@ -1,0 +1,45 @@
+{
+  "id": "CO25875",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Villeta",
+    "en": "Villeta",
+    "slug": "villeta-co25875"
+  },
+  "code": {
+    "id": "CO25875",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO25",
+    "level": 1,
+    "name": {
+      "local": "Cundinamarca",
+      "en": "Cundinamarca",
+      "slug": "cundinamarca-co25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.015",
+    "lon": "-74.483"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "CO23068",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ayapel",
+      "en": "Ayapel",
+      "slug": "ayapel-co23068"
+    },
+    "code": {
+      "id": "CO23068",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.253",
+      "lon": "-75.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23079",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buenavista",
+      "en": "Buenavista",
+      "slug": "buenavista-co23079"
+    },
+    "code": {
+      "id": "CO23079",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.334",
+      "lon": "-74.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23090",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Canalete",
+      "en": "Canalete",
+      "slug": "canalete-co23090"
+    },
+    "code": {
+      "id": "CO23090",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.731",
+      "lon": "-76.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23162",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cereté",
+      "en": "Cerete",
+      "slug": "cerete-co23162"
+    },
+    "code": {
+      "id": "CO23162",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.897",
+      "lon": "-75.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23168",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chimá",
+      "en": "Chima",
+      "slug": "chima-co23168"
+    },
+    "code": {
+      "id": "CO23168",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.38",
+      "lon": "-73.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23182",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chinú",
+      "en": "Chinu",
+      "slug": "chinu-co23182"
+    },
+    "code": {
+      "id": "CO23182",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.018",
+      "lon": "-75.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23189",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciénaga de Oro",
+      "en": "Cienaga de Oro",
+      "slug": "cienaga-de-oro-co23189"
+    },
+    "code": {
+      "id": "CO23189",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.803",
+      "lon": "-75.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23300",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cotorra",
+      "en": "Cotorra",
+      "slug": "cotorra-co23300"
+    },
+    "code": {
+      "id": "CO23300",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.056",
+      "lon": "-75.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23350",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Apartada",
+      "en": "La Apartada",
+      "slug": "la-apartada-co23350"
+    },
+    "code": {
+      "id": "CO23350",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.058",
+      "lon": "-75.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23417",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lorica",
+      "en": "Lorica",
+      "slug": "lorica-co23417"
+    },
+    "code": {
+      "id": "CO23417",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.145",
+      "lon": "-75.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23419",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Los Córdobas",
+      "en": "Los Cordobas",
+      "slug": "los-cordobas-co23419"
+    },
+    "code": {
+      "id": "CO23419",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.825",
+      "lon": "-76.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23464",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Momil",
+      "en": "Momil",
+      "slug": "momil-co23464"
+    },
+    "code": {
+      "id": "CO23464",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.267",
+      "lon": "-75.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23500",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Moñitos",
+      "en": "Monitos",
+      "slug": "monitos-co23500"
+    },
+    "code": {
+      "id": "CO23500",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.171",
+      "lon": "-76.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23466",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Montelíbano",
+      "en": "Montelibano",
+      "slug": "montelibano-co23466"
+    },
+    "code": {
+      "id": "CO23466",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.883",
+      "lon": "-75.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Montería",
+      "en": "Monteria",
+      "slug": "monteria-co23001"
+    },
+    "code": {
+      "id": "CO23001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.638",
+      "lon": "-75.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23555",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Planeta Rica",
+      "en": "Planeta Rica",
+      "slug": "planeta-rica-co23555"
+    },
+    "code": {
+      "id": "CO23555",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.312",
+      "lon": "-75.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23570",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-co23570"
+    },
+    "code": {
+      "id": "CO23570",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.508",
+      "lon": "-75.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23574",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Escondido",
+      "en": "Puerto Escondido",
+      "slug": "puerto-escondido-co23574"
+    },
+    "code": {
+      "id": "CO23574",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.999",
+      "lon": "-76.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23580",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Libertador",
+      "en": "Puerto Libertador",
+      "slug": "puerto-libertador-co23580"
+    },
+    "code": {
+      "id": "CO23580",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.782",
+      "lon": "-75.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23586",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Purísima de la Concepción",
+      "en": "Purisima de la Concepcion",
+      "slug": "purisima-de-la-concepcion-co23586"
+    },
+    "code": {
+      "id": "CO23586",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.63",
+      "lon": "-75.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23660",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sahagún",
+      "en": "Sahagun",
+      "slug": "sahagun-co23660"
+    },
+    "code": {
+      "id": "CO23660",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.78",
+      "lon": "-75.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23670",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Andrés de Sotavento",
+      "en": "San Andres de Sotavento",
+      "slug": "san-andres-de-sotavento-co23670"
+    },
+    "code": {
+      "id": "CO23670",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.132",
+      "lon": "-75.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23672",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Antero",
+      "en": "San Antero",
+      "slug": "san-antero-co23672"
+    },
+    "code": {
+      "id": "CO23672",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.366",
+      "lon": "-75.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23675",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Bernardo del Viento",
+      "en": "San Bernardo del Viento",
+      "slug": "san-bernardo-del-viento-co23675"
+    },
+    "code": {
+      "id": "CO23675",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.32",
+      "lon": "-75.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23678",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Carlos",
+      "en": "San Carlos",
+      "slug": "san-carlos-co23678"
+    },
+    "code": {
+      "id": "CO23678",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.685",
+      "lon": "-75.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23682",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Uré",
+      "en": "San Jose de Ure",
+      "slug": "san-jose-de-ure-co23682"
+    },
+    "code": {
+      "id": "CO23682",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.815",
+      "lon": "-75.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23686",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pelayo",
+      "en": "San Pelayo",
+      "slug": "san-pelayo-co23686"
+    },
+    "code": {
+      "id": "CO23686",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.999",
+      "lon": "-75.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23807",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tierralta",
+      "en": "Tierralta",
+      "slug": "tierralta-co23807"
+    },
+    "code": {
+      "id": "CO23807",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.972",
+      "lon": "-76.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23815",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tuchín",
+      "en": "Tuchin",
+      "slug": "tuchin-co23815"
+    },
+    "code": {
+      "id": "CO23815",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.237",
+      "lon": "-75.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO23855",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valencia",
+      "en": "Valencia",
+      "slug": "valencia-co23855"
+    },
+    "code": {
+      "id": "CO23855",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO23",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-co23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.189",
+      "lon": "-76.218"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

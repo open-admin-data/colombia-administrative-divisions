@@ -1,0 +1,45 @@
+{
+  "id": "CO68502",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Onzaga",
+    "en": "Onzaga",
+    "slug": "onzaga-co68502"
+  },
+  "code": {
+    "id": "CO68502",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.343",
+    "lon": "-72.814"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO73443",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Sebastián de Mariquita",
+    "en": "San Sebastian de Mariquita",
+    "slug": "san-sebastian-de-mariquita-co73443"
+  },
+  "code": {
+    "id": "CO73443",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO73",
+    "level": 1,
+    "name": {
+      "local": "Tolima",
+      "en": "Tolima",
+      "slug": "tolima-co73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.231",
+    "lon": "-74.897"
+  },
+  "metadata": {},
+  "source": {}
+}

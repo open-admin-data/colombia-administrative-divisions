@@ -1,0 +1,45 @@
+{
+  "id": "CO86865",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Valle del Guamuez",
+    "en": "Valle del Guamuez",
+    "slug": "valle-del-guamuez-co86865"
+  },
+  "code": {
+    "id": "CO86865",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO86",
+    "level": 1,
+    "name": {
+      "local": "Putumayo",
+      "en": "Putumayo",
+      "slug": "putumayo-co86"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO86",
+      "level": 1,
+      "name": {
+        "local": "Putumayo",
+        "en": "Putumayo",
+        "slug": "putumayo-co86"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.41",
+    "lon": "-76.935"
+  },
+  "metadata": {},
+  "source": {}
+}

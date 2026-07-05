@@ -1,0 +1,45 @@
+{
+  "id": "CO85430",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Trinidad",
+    "en": "Trinidad",
+    "slug": "trinidad-co85430"
+  },
+  "code": {
+    "id": "CO85430",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO85",
+    "level": 1,
+    "name": {
+      "local": "Casanare",
+      "en": "Casanare",
+      "slug": "casanare-co85"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.423",
+    "lon": "-71.293"
+  },
+  "metadata": {},
+  "source": {}
+}

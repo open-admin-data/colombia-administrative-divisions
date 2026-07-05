@@ -1,0 +1,45 @@
+{
+  "id": "CO68327",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Güepsa",
+    "en": "Guepsa",
+    "slug": "guepsa-co68327"
+  },
+  "code": {
+    "id": "CO68327",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.034",
+    "lon": "-73.584"
+  },
+  "metadata": {},
+  "source": {}
+}

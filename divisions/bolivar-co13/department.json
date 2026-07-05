@@ -1,0 +1,33 @@
+{
+  "id": "CO13",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Bolívar",
+    "en": "Bolivar",
+    "slug": "bolivar-co13"
+  },
+  "code": {
+    "id": "CO13",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 46
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.218",
+    "lon": "-74.886"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/bolivar-co13/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

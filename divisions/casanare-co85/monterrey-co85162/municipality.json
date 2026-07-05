@@ -1,0 +1,45 @@
+{
+  "id": "CO85162",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Monterrey",
+    "en": "Monterrey",
+    "slug": "monterrey-co85162"
+  },
+  "code": {
+    "id": "CO85162",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO85",
+    "level": 1,
+    "name": {
+      "local": "Casanare",
+      "en": "Casanare",
+      "slug": "casanare-co85"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.81",
+    "lon": "-72.824"
+  },
+  "metadata": {},
+  "source": {}
+}

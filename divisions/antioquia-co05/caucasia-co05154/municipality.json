@@ -1,0 +1,45 @@
+{
+  "id": "CO05154",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Caucasia",
+    "en": "Caucasia",
+    "slug": "caucasia-co05154"
+  },
+  "code": {
+    "id": "CO05154",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.823",
+    "lon": "-75.043"
+  },
+  "metadata": {},
+  "source": {}
+}

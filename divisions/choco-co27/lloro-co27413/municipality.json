@@ -1,0 +1,45 @@
+{
+  "id": "CO27413",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Lloró",
+    "en": "Lloro",
+    "slug": "lloro-co27413"
+  },
+  "code": {
+    "id": "CO27413",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO27",
+    "level": 1,
+    "name": {
+      "local": "Chocó",
+      "en": "Choco",
+      "slug": "choco-co27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.557",
+    "lon": "-76.418"
+  },
+  "metadata": {},
+  "source": {}
+}

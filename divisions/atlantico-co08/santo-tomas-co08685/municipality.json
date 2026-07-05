@@ -1,0 +1,45 @@
+{
+  "id": "CO08685",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santo Tomás",
+    "en": "Santo Tomas",
+    "slug": "santo-tomas-co08685"
+  },
+  "code": {
+    "id": "CO08685",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.727",
+    "lon": "-74.808"
+  },
+  "metadata": {},
+  "source": {}
+}

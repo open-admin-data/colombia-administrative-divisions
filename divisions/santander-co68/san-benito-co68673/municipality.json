@@ -1,0 +1,45 @@
+{
+  "id": "CO68673",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Benito",
+    "en": "San Benito",
+    "slug": "san-benito-co68673"
+  },
+  "code": {
+    "id": "CO68673",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.104",
+    "lon": "-73.528"
+  },
+  "metadata": {},
+  "source": {}
+}

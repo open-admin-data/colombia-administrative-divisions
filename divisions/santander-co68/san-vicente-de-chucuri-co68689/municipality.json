@@ -1,0 +1,45 @@
+{
+  "id": "CO68689",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Vicente de Chucurí",
+    "en": "San Vicente de Chucuri",
+    "slug": "san-vicente-de-chucuri-co68689"
+  },
+  "code": {
+    "id": "CO68689",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.86",
+    "lon": "-73.6"
+  },
+  "metadata": {},
+  "source": {}
+}

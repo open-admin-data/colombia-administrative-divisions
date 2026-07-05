@@ -1,0 +1,35 @@
+# Data from Open Admin Data (https://openadmindata.org/co/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/colombia-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.department,children_count.municipality,zip_codes,geo.lat,geo.lon,source_url
+CO05,1,Departamento,Department,Antioquia,Antioquia,antioquia-co05,CO05,,,,,,125,,7.035,-75.885,https://openadmindata.org/co/departments/antioquia-co05/
+CO08,1,Departamento,Department,Atlántico,Atlantico,atlantico-co08,CO08,,,,,,23,,10.716,-75.014,https://openadmindata.org/co/departments/atlantico-co08/
+CO11,1,Departamento,Department,"Bogotá, D.C.","Bogota, D.C.",bogota-d-c-co11,CO11,,,,,,1,,4.711,-74.072,https://openadmindata.org/co/departments/bogota-d-c-co11/
+CO13,1,Departamento,Department,Bolívar,Bolivar,bolivar-co13,CO13,,,,,,46,,9.218,-74.886,https://openadmindata.org/co/departments/bolivar-co13/
+CO15,1,Departamento,Department,Boyacá,Boyaca,boyaca-co15,CO15,,,,,,123,,5.869,-73.237,https://openadmindata.org/co/departments/boyaca-co15/
+CO17,1,Departamento,Department,Caldas,Caldas,caldas-co17,CO17,,,,,,27,,5.339,-75.373,https://openadmindata.org/co/departments/caldas-co17/
+CO18,1,Departamento,Department,Caquetá,Caqueta,caqueta-co18,CO18,,,,,,16,,0.845,-73.774,https://openadmindata.org/co/departments/caqueta-co18/
+CO19,1,Departamento,Department,Cauca,Cauca,cauca-co19,CO19,,,,,,42,,2.329,-76.809,https://openadmindata.org/co/departments/cauca-co19/
+CO20,1,Departamento,Department,Cesar,Cesar,cesar-co20,CO20,,,,,,25,,9.517,-73.516,https://openadmindata.org/co/departments/cesar-co20/
+CO23,1,Departamento,Department,Córdoba,Cordoba,cordoba-co23,CO23,,,,,,30,,8.63,-75.61,https://openadmindata.org/co/departments/cordoba-co23/
+CO25,1,Departamento,Department,Cundinamarca,Cundinamarca,cundinamarca-co25,CO25,,,,,,116,,4.762,-74.165,https://openadmindata.org/co/departments/cundinamarca-co25/
+CO27,1,Departamento,Department,Chocó,Choco,choco-co27,CO27,,,,,,30,,6.215,-77.178,https://openadmindata.org/co/departments/choco-co27/
+CO41,1,Departamento,Department,Huila,Huila,huila-co41,CO41,,,,,,37,,2.786,-75.525,https://openadmindata.org/co/departments/huila-co41/
+CO44,1,Departamento,Department,La Guajira,La Guajira,la-guajira-co44,CO44,,,,,,15,,11.593,-72.384,https://openadmindata.org/co/departments/la-guajira-co44/
+CO47,1,Departamento,Department,Magdalena,Magdalena,magdalena-co47,CO47,,,,,,30,,10.372,-74.072,https://openadmindata.org/co/departments/magdalena-co47/
+CO50,1,Departamento,Department,Meta,Meta,meta-co50,CO50,,,,,,29,,3.231,-73.139,https://openadmindata.org/co/departments/meta-co50/
+CO52,1,Departamento,Department,Nariño,Narino,narino-co52,CO52,,,,,,64,,1.503,-77.98,https://openadmindata.org/co/departments/narino-co52/
+CO54,1,Departamento,Department,Norte de Santander,Norte de Santander,norte-de-santander-co54,CO54,,,,,,40,,8.051,-72.88,https://openadmindata.org/co/departments/norte-de-santander-co54/
+CO63,1,Departamento,Department,Quindio,Quindio,quindio-co63,CO63,,,,,,12,,4.474,-75.693,https://openadmindata.org/co/departments/quindio-co63/
+CO66,1,Departamento,Department,Risaralda,Risaralda,risaralda-co66,CO66,,,,,,14,,5.022,-75.8,https://openadmindata.org/co/departments/risaralda-co66/
+CO68,1,Departamento,Department,Santander,Santander,santander-co68,CO68,,,,,,87,,6.673,-73.386,https://openadmindata.org/co/departments/santander-co68/
+CO70,1,Departamento,Department,Sucre,Sucre,sucre-co70,CO70,,,,,,26,,9.168,-75.164,https://openadmindata.org/co/departments/sucre-co70/
+CO73,1,Departamento,Department,Tolima,Tolima,tolima-co73,CO73,,,,,,47,,4.1,-75.235,https://openadmindata.org/co/departments/tolima-co73/
+CO76,1,Departamento,Department,Valle del Cauca,Valle del Cauca,valle-del-cauca-co76,CO76,,,,,,42,,3.891,-76.734,https://openadmindata.org/co/departments/valle-del-cauca-co76/
+CO81,1,Departamento,Department,Arauca,Arauca,arauca-co81,CO81,,,,,,7,,6.533,-71.084,https://openadmindata.org/co/departments/arauca-co81/
+CO85,1,Departamento,Department,Casanare,Casanare,casanare-co85,CO85,,,,,,19,,5.585,-71.643,https://openadmindata.org/co/departments/casanare-co85/
+CO86,1,Departamento,Department,Putumayo,Putumayo,putumayo-co86,CO86,,,,,,13,,0.478,-75.862,https://openadmindata.org/co/departments/putumayo-co86/
+CO88,1,Departamento,Department,"Archipiélago de San Andrés, Providencia y Santa Catalina","Archipielago de San Andres, Providencia y Santa Catalina",archipielago-de-san-andres-providencia-y-santa-catalina-co88,CO88,,,,,,2,,12.55,-81.714,https://openadmindata.org/co/departments/archipielago-de-san-andres-providencia-y-santa-catalina-co88/
+CO91,1,Departamento,Department,Amazonas,Amazonas,amazonas-co91,CO91,,,,,,11,,-1.35,-71.627,https://openadmindata.org/co/departments/amazonas-co91/
+CO94,1,Departamento,Department,Guainía,Guainia,guainia-co94,CO94,,,,,,9,,2.58,-69.143,https://openadmindata.org/co/departments/guainia-co94/
+CO95,1,Departamento,Department,Guaviare,Guaviare,guaviare-co95,CO95,,,,,,4,,1.961,-71.57,https://openadmindata.org/co/departments/guaviare-co95/
+CO97,1,Departamento,Department,Vaupés,Vaupes,vaupes-co97,CO97,,,,,,6,,0.432,-70.324,https://openadmindata.org/co/departments/vaupes-co97/
+CO99,1,Departamento,Department,Vichada,Vichada,vichada-co99,CO99,,,,,,4,,4.338,-69.243,https://openadmindata.org/co/departments/vichada-co99/

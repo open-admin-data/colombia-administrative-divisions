@@ -1,0 +1,45 @@
+{
+  "id": "CO95025",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Retorno",
+    "en": "El Retorno",
+    "slug": "el-retorno-co95025"
+  },
+  "code": {
+    "id": "CO95025",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO95",
+    "level": 1,
+    "name": {
+      "local": "Guaviare",
+      "en": "Guaviare",
+      "slug": "guaviare-co95"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO95",
+      "level": 1,
+      "name": {
+        "local": "Guaviare",
+        "en": "Guaviare",
+        "slug": "guaviare-co95"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.087",
+    "lon": "-71.274"
+  },
+  "metadata": {},
+  "source": {}
+}

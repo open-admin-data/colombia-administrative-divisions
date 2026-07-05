@@ -1,0 +1,45 @@
+{
+  "id": "CO19573",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Tejada",
+    "en": "Puerto Tejada",
+    "slug": "puerto-tejada-co19573"
+  },
+  "code": {
+    "id": "CO19573",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.259",
+    "lon": "-76.427"
+  },
+  "metadata": {},
+  "source": {}
+}

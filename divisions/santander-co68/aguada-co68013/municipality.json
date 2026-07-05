@@ -1,0 +1,45 @@
+{
+  "id": "CO68013",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Aguada",
+    "en": "Aguada",
+    "slug": "aguada-co68013"
+  },
+  "code": {
+    "id": "CO68013",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.181",
+    "lon": "-73.534"
+  },
+  "metadata": {},
+  "source": {}
+}

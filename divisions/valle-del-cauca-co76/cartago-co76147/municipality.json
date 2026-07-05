@@ -1,0 +1,45 @@
+{
+  "id": "CO76147",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cartago",
+    "en": "Cartago",
+    "slug": "cartago-co76147"
+  },
+  "code": {
+    "id": "CO76147",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO76",
+    "level": 1,
+    "name": {
+      "local": "Valle del Cauca",
+      "en": "Valle del Cauca",
+      "slug": "valle-del-cauca-co76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.725",
+    "lon": "-75.909"
+  },
+  "metadata": {},
+  "source": {}
+}

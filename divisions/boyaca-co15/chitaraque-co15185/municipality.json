@@ -1,0 +1,45 @@
+{
+  "id": "CO15185",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Chitaraque",
+    "en": "Chitaraque",
+    "slug": "chitaraque-co15185"
+  },
+  "code": {
+    "id": "CO15185",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.987",
+    "lon": "-73.41"
+  },
+  "metadata": {},
+  "source": {}
+}

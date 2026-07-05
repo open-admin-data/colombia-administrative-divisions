@@ -1,0 +1,45 @@
+{
+  "id": "CO52381",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Florida",
+    "en": "La Florida",
+    "slug": "la-florida-co52381"
+  },
+  "code": {
+    "id": "CO52381",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.339",
+    "lon": "-77.375"
+  },
+  "metadata": {},
+  "source": {}
+}

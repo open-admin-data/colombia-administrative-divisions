@@ -1,0 +1,45 @@
+{
+  "id": "CO91530",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Alegría",
+    "en": "Puerto Alegria",
+    "slug": "puerto-alegria-co91530"
+  },
+  "code": {
+    "id": "CO91530",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO91",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-co91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.063",
+    "lon": "-73.979"
+  },
+  "metadata": {},
+  "source": {}
+}

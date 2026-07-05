@@ -1,0 +1,45 @@
+{
+  "id": "CO19701",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Rosa",
+    "en": "Santa Rosa",
+    "slug": "santa-rosa-co19701"
+  },
+  "code": {
+    "id": "CO19701",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.479",
+    "lon": "-76.56"
+  },
+  "metadata": {},
+  "source": {}
+}

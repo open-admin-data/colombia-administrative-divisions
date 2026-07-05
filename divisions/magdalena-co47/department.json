@@ -1,0 +1,33 @@
+{
+  "id": "CO47",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Magdalena",
+    "en": "Magdalena",
+    "slug": "magdalena-co47"
+  },
+  "code": {
+    "id": "CO47",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 30
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.372",
+    "lon": "-74.072"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/magdalena-co47/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

@@ -1,0 +1,74 @@
+# Putumayo — Colombia Administrative Divisions
+
+> 13 municipalitys
+> Code: CO86
+> Coordinates: 0.478, -75.862
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Colón (Colon)
+
+Code: CO86219, Coordinates: 1.234, -76.966
+
+
+### Mocoa
+
+Code: CO86001, Coordinates: 1.162, -76.65
+
+
+### Orito
+
+Code: CO86320, Coordinates: 0.679, -76.951
+
+
+### Puerto Asís (Puerto Asis)
+
+Code: CO86568, Coordinates: 0.533, -76.136
+
+
+### Puerto Caicedo
+
+Code: CO86569, Coordinates: 0.765, -76.445
+
+
+### Puerto Guzmán (Puerto Guzman)
+
+Code: CO86571, Coordinates: 0.745, -76.059
+
+
+### Puerto Leguízamo (Puerto Leguizamo)
+
+Code: CO86573, Coordinates: -0.012, -74.989
+
+
+### San Francisco
+
+Code: CO86755, Coordinates: 1.132, -76.845
+
+
+### San Miguel
+
+Code: CO86757, Coordinates: 6.571, -72.648
+
+
+### Santiago
+
+Code: CO86760, Coordinates: 1.071, -76.984
+
+
+### Sibundoy
+
+Code: CO86749, Coordinates: 1.231, -76.919
+
+
+### Valle del Guamuez
+
+Code: CO86865, Coordinates: 0.41, -76.935
+
+
+### Villagarzón (Villagarzon)
+
+Code: CO86885, Coordinates: 0.928, -76.748
+
+

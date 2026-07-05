@@ -1,0 +1,45 @@
+{
+  "id": "CO18756",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Solano",
+    "en": "Solano",
+    "slug": "solano-co18756"
+  },
+  "code": {
+    "id": "CO18756",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO18",
+    "level": 1,
+    "name": {
+      "local": "Caquetá",
+      "en": "Caqueta",
+      "slug": "caqueta-co18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.404",
+    "lon": "-73.428"
+  },
+  "metadata": {},
+  "source": {}
+}

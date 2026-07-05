@@ -1,0 +1,33 @@
+{
+  "id": "CO99",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Vichada",
+    "en": "Vichada",
+    "slug": "vichada-co99"
+  },
+  "code": {
+    "id": "CO99",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.338",
+    "lon": "-69.243"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/vichada-co99/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

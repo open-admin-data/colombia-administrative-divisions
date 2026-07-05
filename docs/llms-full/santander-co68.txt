@@ -1,0 +1,444 @@
+# Santander — Colombia Administrative Divisions
+
+> 87 municipalitys
+> Code: CO68
+> Coordinates: 6.673, -73.386
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Aguada
+
+Code: CO68013, Coordinates: 6.181, -73.534
+
+
+### Albania
+
+Code: CO68020, Coordinates: 5.791, -73.829
+
+
+### Aratoca
+
+Code: CO68051, Coordinates: 6.726, -73.019
+
+
+### Barbosa
+
+Code: CO68077, Coordinates: 6.438, -75.329
+
+
+### Barichara
+
+Code: CO68079, Coordinates: 6.652, -73.208
+
+
+### Barrancabermeja
+
+Code: CO68081, Coordinates: 6.944, -73.852
+
+
+### Betulia
+
+Code: CO68092, Coordinates: 6.995, -73.378
+
+
+### Bolívar (Bolivar)
+
+Code: CO68101, Coordinates: 4.356, -76.32
+
+
+### Bucaramanga
+
+Code: CO68001, Coordinates: 7.156, -73.111
+
+
+### Cabrera
+
+Code: CO68121, Coordinates: 6.568, -73.248
+
+
+### California
+
+Code: CO68132, Coordinates: 7.358, -72.919
+
+
+### Capitanejo
+
+Code: CO68147, Coordinates: 6.523, -72.68
+
+
+### Carcasí (Carcasi)
+
+Code: CO68152, Coordinates: 6.66, -72.573
+
+
+### Cepitá (Cepita)
+
+Code: CO68160, Coordinates: 6.757, -72.933
+
+
+### Cerrito
+
+Code: CO68162, Coordinates: 6.897, -72.648
+
+
+### Charalá (Charala)
+
+Code: CO68167, Coordinates: 6.209, -73.137
+
+
+### Charta
+
+Code: CO68169, Coordinates: 7.25, -72.998
+
+
+### Chima
+
+Code: CO68176, Coordinates: 6.38, -73.413
+
+
+### Chipatá (Chipata)
+
+Code: CO68179, Coordinates: 6.06, -73.621
+
+
+### Cimitarra
+
+Code: CO68190, Coordinates: 6.353, -74.188
+
+
+### Concepción (Concepcion)
+
+Code: CO68207, Coordinates: 6.794, -72.6
+
+
+### Confines
+
+Code: CO68209, Coordinates: 6.354, -73.234
+
+
+### Contratación (Contratacion)
+
+Code: CO68211, Coordinates: 6.305, -73.503
+
+
+### Coromoro
+
+Code: CO68217, Coordinates: 6.231, -72.987
+
+
+### Curití (Curiti)
+
+Code: CO68229, Coordinates: 6.622, -73.009
+
+
+### El Carmen de Chucuri
+
+Code: CO68235, Coordinates: 6.679, -73.619
+
+
+### El Guacamayo
+
+Code: CO68245, Coordinates: 6.256, -73.547
+
+
+### El Peñón (El Penon)
+
+Code: CO68250, Coordinates: 6.1, -73.936
+
+
+### El Playón (El Playon)
+
+Code: CO68255, Coordinates: 7.49, -73.2
+
+
+### Encino
+
+Code: CO68264, Coordinates: 6.079, -73.062
+
+
+### Enciso
+
+Code: CO68266, Coordinates: 6.657, -72.685
+
+
+### Florián (Florian)
+
+Code: CO68271, Coordinates: 5.808, -73.963
+
+
+### Floridablanca
+
+Code: CO68276, Coordinates: 7.077, -73.074
+
+
+### Galán (Galan)
+
+Code: CO68296, Coordinates: 6.671, -73.325
+
+
+### Gámbita (Gambita)
+
+Code: CO68298, Coordinates: 5.928, -73.332
+
+
+### Girón (Giron)
+
+Code: CO68307, Coordinates: 7.093, -73.287
+
+
+### Guaca
+
+Code: CO68318, Coordinates: 6.93, -72.841
+
+
+### Guadalupe
+
+Code: CO68320, Coordinates: 6.863, -75.232
+
+
+### Guapotá (Guapota)
+
+Code: CO68322, Coordinates: 6.319, -73.335
+
+
+### Guavatá (Guavata)
+
+Code: CO68324, Coordinates: 5.944, -73.73
+
+
+### Güepsa (Guepsa)
+
+Code: CO68327, Coordinates: 6.034, -73.584
+
+
+### Hato
+
+Code: CO68344, Coordinates: 6.553, -73.362
+
+
+### Jesús María (Jesus Maria)
+
+Code: CO68368, Coordinates: 5.856, -73.823
+
+
+### Jordán (Jordan)
+
+Code: CO68370, Coordinates: 6.673, -73.386
+
+
+### La Belleza
+
+Code: CO68377, Coordinates: 5.911, -74.049
+
+
+### La Paz
+
+Code: CO68397, Coordinates: 6.235, -73.636
+
+
+### Landázuri (Landazuri)
+
+Code: CO68385, Coordinates: 6.29, -73.858
+
+
+### Lebrija
+
+Code: CO68406, Coordinates: 7.246, -73.325
+
+
+### Los Santos
+
+Code: CO68418, Coordinates: 6.826, -73.106
+
+
+### Macaravita
+
+Code: CO68425, Coordinates: 6.504, -72.588
+
+
+### Málaga (Malaga)
+
+Code: CO68432, Coordinates: 6.719, -72.741
+
+
+### Matanza
+
+Code: CO68444, Coordinates: 7.317, -73.06
+
+
+### Mogotes
+
+Code: CO68464, Coordinates: 6.511, -72.953
+
+
+### Molagavita
+
+Code: CO68468, Coordinates: 6.632, -72.822
+
+
+### Ocamonte
+
+Code: CO68498, Coordinates: 6.346, -73.128
+
+
+### Oiba
+
+Code: CO68500, Coordinates: 6.211, -73.289
+
+
+### Onzaga
+
+Code: CO68502, Coordinates: 6.343, -72.814
+
+
+### Palmar
+
+Code: CO68522, Coordinates: 6.529, -73.292
+
+
+### Palmas del Socorro
+
+Code: CO68524, Coordinates: 6.387, -73.285
+
+
+### Páramo (Paramo)
+
+Code: CO68533, Coordinates: 6.409, -73.175
+
+
+### Piedecuesta
+
+Code: CO68547, Coordinates: 6.951, -73.008
+
+
+### Pinchote
+
+Code: CO68549, Coordinates: 6.516, -73.173
+
+
+### Puente Nacional
+
+Code: CO68572, Coordinates: 5.836, -73.696
+
+
+### Puerto Parra
+
+Code: CO68573, Coordinates: 6.712, -73.969
+
+
+### Puerto Wilches
+
+Code: CO68575, Coordinates: 7.626, -73.754
+
+
+### Rionegro
+
+Code: CO68615, Coordinates: 6.162, -75.403
+
+
+### Sabana de Torres
+
+Code: CO68655, Coordinates: 7.409, -73.565
+
+
+### San Andrés (San Andres)
+
+Code: CO68669, Coordinates: 12.551, -81.713
+
+
+### San Benito
+
+Code: CO68673, Coordinates: 6.104, -73.528
+
+
+### San Gil
+
+Code: CO68679, Coordinates: 6.56, -73.12
+
+
+### San Joaquín (San Joaquin)
+
+Code: CO68682, Coordinates: 6.472, -72.855
+
+
+### San José de Miranda (San Jose de Miranda)
+
+Code: CO68684, Coordinates: 6.631, -72.744
+
+
+### San Miguel
+
+Code: CO68686, Coordinates: 6.571, -72.648
+
+
+### San Vicente de Chucurí (San Vicente de Chucuri)
+
+Code: CO68689, Coordinates: 6.86, -73.6
+
+
+### Santa Bárbara (Santa Barbara)
+
+Code: CO68705, Coordinates: 6.987, -72.895
+
+
+### Santa Helena del Opón (Santa Helena del Opon)
+
+Code: CO68720, Coordinates: 6.4, -73.598
+
+
+### Simacota
+
+Code: CO68745, Coordinates: 6.66, -73.71
+
+
+### Socorro
+
+Code: CO68755, Coordinates: 6.461, -73.24
+
+
+### Suaita
+
+Code: CO68770, Coordinates: 6.113, -73.354
+
+
+### Sucre
+
+Code: CO68773, Coordinates: 8.766, -74.761
+
+
+### Suratá (Surata)
+
+Code: CO68780, Coordinates: 7.444, -72.972
+
+
+### Tona
+
+Code: CO68820, Coordinates: 7.169, -72.939
+
+
+### Valle de San José (Valle de San Jose)
+
+Code: CO68855, Coordinates: 6.438, -73.108
+
+
+### Vélez (Velez)
+
+Code: CO68861, Coordinates: 6.25, -73.703
+
+
+### Vetas
+
+Code: CO68867, Coordinates: 7.325, -72.88
+
+
+### Villanueva
+
+Code: CO68872, Coordinates: 4.487, -72.766
+
+
+### Zapatoca
+
+Code: CO68895, Coordinates: 6.878, -73.31
+
+

@@ -1,0 +1,2117 @@
+[
+  {
+    "id": "CO73024",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Alpujarra",
+      "en": "Alpujarra",
+      "slug": "alpujarra-co73024"
+    },
+    "code": {
+      "id": "CO73024",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.402",
+      "lon": "-74.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73026",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Alvarado",
+      "en": "Alvarado",
+      "slug": "alvarado-co73026"
+    },
+    "code": {
+      "id": "CO73026",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.58",
+      "lon": "-74.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ambalema",
+      "en": "Ambalema",
+      "slug": "ambalema-co73030"
+    },
+    "code": {
+      "id": "CO73030",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.826",
+      "lon": "-74.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73043",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-co73043"
+    },
+    "code": {
+      "id": "CO73043",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.64",
+      "lon": "-75.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73055",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Armero",
+      "en": "Armero",
+      "slug": "armero-co73055"
+    },
+    "code": {
+      "id": "CO73055",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.008",
+      "lon": "-74.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73067",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ataco",
+      "en": "Ataco",
+      "slug": "ataco-co73067"
+    },
+    "code": {
+      "id": "CO73067",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.444",
+      "lon": "-75.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73124",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cajamarca",
+      "en": "Cajamarca",
+      "slug": "cajamarca-co73124"
+    },
+    "code": {
+      "id": "CO73124",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.407",
+      "lon": "-75.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73148",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carmen de Apicalá",
+      "en": "Carmen de Apicala",
+      "slug": "carmen-de-apicala-co73148"
+    },
+    "code": {
+      "id": "CO73148",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.161",
+      "lon": "-74.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73152",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Casabianca",
+      "en": "Casabianca",
+      "slug": "casabianca-co73152"
+    },
+    "code": {
+      "id": "CO73152",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.031",
+      "lon": "-75.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73168",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chaparral",
+      "en": "Chaparral",
+      "slug": "chaparral-co73168"
+    },
+    "code": {
+      "id": "CO73168",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.752",
+      "lon": "-75.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73200",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Coello",
+      "en": "Coello",
+      "slug": "coello-co73200"
+    },
+    "code": {
+      "id": "CO73200",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.36",
+      "lon": "-74.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73217",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Coyaima",
+      "en": "Coyaima",
+      "slug": "coyaima-co73217"
+    },
+    "code": {
+      "id": "CO73217",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.711",
+      "lon": "-75.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73226",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cunday",
+      "en": "Cunday",
+      "slug": "cunday-co73226"
+    },
+    "code": {
+      "id": "CO73226",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.946",
+      "lon": "-74.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73236",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dolores",
+      "en": "Dolores",
+      "slug": "dolores-co73236"
+    },
+    "code": {
+      "id": "CO73236",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.618",
+      "lon": "-74.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73268",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Espinal",
+      "en": "Espinal",
+      "slug": "espinal-co73268"
+    },
+    "code": {
+      "id": "CO73268",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.176",
+      "lon": "-74.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73270",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Falan",
+      "en": "Falan",
+      "slug": "falan-co73270"
+    },
+    "code": {
+      "id": "CO73270",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.077",
+      "lon": "-74.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73275",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Flandes",
+      "en": "Flandes",
+      "slug": "flandes-co73275"
+    },
+    "code": {
+      "id": "CO73275",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.245",
+      "lon": "-74.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73283",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fresno",
+      "en": "Fresno",
+      "slug": "fresno-co73283"
+    },
+    "code": {
+      "id": "CO73283",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.185",
+      "lon": "-75.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73319",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guamo",
+      "en": "Guamo",
+      "slug": "guamo-co73319"
+    },
+    "code": {
+      "id": "CO73319",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.081",
+      "lon": "-74.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73347",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Herveo",
+      "en": "Herveo",
+      "slug": "herveo-co73347"
+    },
+    "code": {
+      "id": "CO73347",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.067",
+      "lon": "-75.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73349",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Honda",
+      "en": "Honda",
+      "slug": "honda-co73349"
+    },
+    "code": {
+      "id": "CO73349",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.2",
+      "lon": "-74.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ibagué",
+      "en": "Ibague",
+      "slug": "ibague-co73001"
+    },
+    "code": {
+      "id": "CO73001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.435",
+      "lon": "-75.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73352",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Icononzo",
+      "en": "Icononzo",
+      "slug": "icononzo-co73352"
+    },
+    "code": {
+      "id": "CO73352",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.128",
+      "lon": "-74.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73408",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lérida",
+      "en": "Lerida",
+      "slug": "lerida-co73408"
+    },
+    "code": {
+      "id": "CO73408",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.862",
+      "lon": "-74.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73411",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Líbano",
+      "en": "Libano",
+      "slug": "libano-co73411"
+    },
+    "code": {
+      "id": "CO73411",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.879",
+      "lon": "-75.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73449",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Melgar",
+      "en": "Melgar",
+      "slug": "melgar-co73449"
+    },
+    "code": {
+      "id": "CO73449",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.195",
+      "lon": "-74.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73461",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Murillo",
+      "en": "Murillo",
+      "slug": "murillo-co73461"
+    },
+    "code": {
+      "id": "CO73461",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.815",
+      "lon": "-75.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73483",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Natagaima",
+      "en": "Natagaima",
+      "slug": "natagaima-co73483"
+    },
+    "code": {
+      "id": "CO73483",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.542",
+      "lon": "-75.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73504",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ortega",
+      "en": "Ortega",
+      "slug": "ortega-co73504"
+    },
+    "code": {
+      "id": "CO73504",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.921",
+      "lon": "-75.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palocabildo",
+      "en": "Palocabildo",
+      "slug": "palocabildo-co73520"
+    },
+    "code": {
+      "id": "CO73520",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.089",
+      "lon": "-75.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73547",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Piedras",
+      "en": "Piedras",
+      "slug": "piedras-co73547"
+    },
+    "code": {
+      "id": "CO73547",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.496",
+      "lon": "-74.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73555",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Planadas",
+      "en": "Planadas",
+      "slug": "planadas-co73555"
+    },
+    "code": {
+      "id": "CO73555",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.119",
+      "lon": "-75.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73563",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Prado",
+      "en": "Prado",
+      "slug": "prado-co73563"
+    },
+    "code": {
+      "id": "CO73563",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.738",
+      "lon": "-74.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73585",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Purificación",
+      "en": "Purificacion",
+      "slug": "purificacion-co73585"
+    },
+    "code": {
+      "id": "CO73585",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.858",
+      "lon": "-74.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73616",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rioblanco",
+      "en": "Rioblanco",
+      "slug": "rioblanco-co73616"
+    },
+    "code": {
+      "id": "CO73616",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.474",
+      "lon": "-75.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73622",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Roncesvalles",
+      "en": "Roncesvalles",
+      "slug": "roncesvalles-co73622"
+    },
+    "code": {
+      "id": "CO73622",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.098",
+      "lon": "-75.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73624",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rovira",
+      "en": "Rovira",
+      "slug": "rovira-co73624"
+    },
+    "code": {
+      "id": "CO73624",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.21",
+      "lon": "-75.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73671",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Saldaña",
+      "en": "Saldana",
+      "slug": "saldana-co73671"
+    },
+    "code": {
+      "id": "CO73671",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.906",
+      "lon": "-75.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73675",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-co73675"
+    },
+    "code": {
+      "id": "CO73675",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.985",
+      "lon": "-75.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73678",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-co73678"
+    },
+    "code": {
+      "id": "CO73678",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.135",
+      "lon": "-75.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73443",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Sebastián de Mariquita",
+      "en": "San Sebastian de Mariquita",
+      "slug": "san-sebastian-de-mariquita-co73443"
+    },
+    "code": {
+      "id": "CO73443",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.231",
+      "lon": "-74.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73686",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Isabel",
+      "en": "Santa Isabel",
+      "slug": "santa-isabel-co73686"
+    },
+    "code": {
+      "id": "CO73686",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.733",
+      "lon": "-75.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73770",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Suárez",
+      "en": "Suarez",
+      "slug": "suarez-co73770"
+    },
+    "code": {
+      "id": "CO73770",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.074",
+      "lon": "-74.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73854",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valle de San Juan",
+      "en": "Valle de San Juan",
+      "slug": "valle-de-san-juan-co73854"
+    },
+    "code": {
+      "id": "CO73854",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.194",
+      "lon": "-75.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73861",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Venadillo",
+      "en": "Venadillo",
+      "slug": "venadillo-co73861"
+    },
+    "code": {
+      "id": "CO73861",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.715",
+      "lon": "-74.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73870",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villahermosa",
+      "en": "Villahermosa",
+      "slug": "villahermosa-co73870"
+    },
+    "code": {
+      "id": "CO73870",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.971",
+      "lon": "-75.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO73873",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villarrica",
+      "en": "Villarrica",
+      "slug": "villarrica-co73873"
+    },
+    "code": {
+      "id": "CO73873",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO73",
+        "level": 1,
+        "name": {
+          "local": "Tolima",
+          "en": "Tolima",
+          "slug": "tolima-co73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.854",
+      "lon": "-74.638"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

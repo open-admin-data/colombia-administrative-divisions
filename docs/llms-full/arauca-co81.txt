@@ -1,0 +1,44 @@
+# Arauca — Colombia Administrative Divisions
+
+> 7 municipalitys
+> Code: CO81
+> Coordinates: 6.533, -71.084
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Arauca
+
+Code: CO81001, Coordinates: 6.753, -70.503
+
+
+### Arauquita
+
+Code: CO81065, Coordinates: 6.727, -71.162
+
+
+### Cravo Norte
+
+Code: CO81220, Coordinates: 6.403, -70.119
+
+
+### Fortul
+
+Code: CO81300, Coordinates: 6.646, -71.788
+
+
+### Puerto Rondón (Puerto Rondon)
+
+Code: CO81591, Coordinates: 6.479, -70.999
+
+
+### Saravena
+
+Code: CO81736, Coordinates: 6.933, -71.925
+
+
+### Tame
+
+Code: CO81794, Coordinates: 6.38, -71.779
+
+

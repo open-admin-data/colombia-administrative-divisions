@@ -1,0 +1,45 @@
+{
+  "id": "CO15835",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Turmequé",
+    "en": "Turmeque",
+    "slug": "turmeque-co15835"
+  },
+  "code": {
+    "id": "CO15835",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.305",
+    "lon": "-73.508"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO05004",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Abriaquí",
+    "en": "Abriaqui",
+    "slug": "abriaqui-co05004"
+  },
+  "code": {
+    "id": "CO05004",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO05",
+    "level": 1,
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-co05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO05",
+      "level": 1,
+      "name": {
+        "local": "Antioquia",
+        "en": "Antioquia",
+        "slug": "antioquia-co05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.646",
+    "lon": "-76.085"
+  },
+  "metadata": {},
+  "source": {}
+}

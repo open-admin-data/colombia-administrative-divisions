@@ -1,0 +1,45 @@
+{
+  "id": "CO13650",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Fernando",
+    "en": "San Fernando",
+    "slug": "san-fernando-co13650"
+  },
+  "code": {
+    "id": "CO13650",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.092",
+    "lon": "-74.361"
+  },
+  "metadata": {},
+  "source": {}
+}

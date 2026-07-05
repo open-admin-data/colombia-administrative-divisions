@@ -1,0 +1,45 @@
+{
+  "id": "CO47798",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tenerife",
+    "en": "Tenerife",
+    "slug": "tenerife-co47798"
+  },
+  "code": {
+    "id": "CO47798",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO47",
+    "level": 1,
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-co47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.919",
+    "lon": "-74.694"
+  },
+  "metadata": {},
+  "source": {}
+}

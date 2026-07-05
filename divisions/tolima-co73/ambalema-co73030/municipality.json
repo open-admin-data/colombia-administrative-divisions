@@ -1,0 +1,45 @@
+{
+  "id": "CO73030",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ambalema",
+    "en": "Ambalema",
+    "slug": "ambalema-co73030"
+  },
+  "code": {
+    "id": "CO73030",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO73",
+    "level": 1,
+    "name": {
+      "local": "Tolima",
+      "en": "Tolima",
+      "slug": "tolima-co73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.826",
+    "lon": "-74.817"
+  },
+  "metadata": {},
+  "source": {}
+}

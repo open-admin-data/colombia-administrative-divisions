@@ -1,0 +1,45 @@
+{
+  "id": "CO19130",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cajibío",
+    "en": "Cajibio",
+    "slug": "cajibio-co19130"
+  },
+  "code": {
+    "id": "CO19130",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.632",
+    "lon": "-76.666"
+  },
+  "metadata": {},
+  "source": {}
+}

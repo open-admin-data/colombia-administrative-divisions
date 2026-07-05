@@ -1,0 +1,134 @@
+# Cesar — Colombia Administrative Divisions
+
+> 25 municipalitys
+> Code: CO20
+> Coordinates: 9.517, -73.516
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Aguachica
+
+Code: CO20011, Coordinates: 8.24, -73.625
+
+
+### Agustín Codazzi (Agustin Codazzi)
+
+Code: CO20013, Coordinates: 9.926, -73.31
+
+
+### Astrea
+
+Code: CO20032, Coordinates: 9.523, -73.918
+
+
+### Becerril
+
+Code: CO20045, Coordinates: 9.517, -73.516
+
+
+### Bosconia
+
+Code: CO20060, Coordinates: 9.913, -73.904
+
+
+### Chimichagua
+
+Code: CO20175, Coordinates: 9.226, -73.716
+
+
+### Chiriguaná (Chiriguana)
+
+Code: CO20178, Coordinates: 9.409, -73.533
+
+
+### Curumaní (Curumani)
+
+Code: CO20228, Coordinates: 9.244, -73.516
+
+
+### El Copey
+
+Code: CO20238, Coordinates: 10.228, -73.917
+
+
+### El Paso
+
+Code: CO20250, Coordinates: 9.684, -73.685
+
+
+### Gamarra
+
+Code: CO20295, Coordinates: 8.333, -73.708
+
+
+### González (Gonzalez)
+
+Code: CO20310, Coordinates: 8.395, -73.38
+
+
+### La Gloria
+
+Code: CO20383, Coordinates: 8.667, -73.623
+
+
+### La Jagua de Ibirico
+
+Code: CO20400, Coordinates: 9.573, -73.361
+
+
+### La Paz
+
+Code: CO20621, Coordinates: 6.235, -73.636
+
+
+### Manaure Balcón del Cesar (Manaure Balcon del Cesar)
+
+Code: CO20443, Coordinates: 10.394, -72.999
+
+
+### Pailitas
+
+Code: CO20517, Coordinates: 8.92, -73.563
+
+
+### Pelaya
+
+Code: CO20550, Coordinates: 8.77, -73.61
+
+
+### Pueblo Bello
+
+Code: CO20570, Coordinates: 10.463, -73.611
+
+
+### Río de Oro (Rio de Oro)
+
+Code: CO20614, Coordinates: 8.191, -73.485
+
+
+### San Alberto
+
+Code: CO20710, Coordinates: 7.818, -73.471
+
+
+### San Diego
+
+Code: CO20750, Coordinates: 10.103, -73.405
+
+
+### San Martín (San Martin)
+
+Code: CO20770, Coordinates: 3.523, -72.92
+
+
+### Tamalameque
+
+Code: CO20787, Coordinates: 8.898, -73.768
+
+
+### Valledupar
+
+Code: CO20001, Coordinates: 10.313, -73.446
+
+

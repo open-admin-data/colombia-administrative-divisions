@@ -1,0 +1,45 @@
+{
+  "id": "CO94887",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pana Pana",
+    "en": "Pana Pana",
+    "slug": "pana-pana-co94887"
+  },
+  "code": {
+    "id": "CO94887",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO94",
+    "level": 1,
+    "name": {
+      "local": "Guainía",
+      "en": "Guainia",
+      "slug": "guainia-co94"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO94",
+      "level": 1,
+      "name": {
+        "local": "Guainía",
+        "en": "Guainia",
+        "slug": "guainia-co94"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.58",
+    "lon": "-69.143"
+  },
+  "metadata": {},
+  "source": {}
+}

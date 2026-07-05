@@ -1,0 +1,33 @@
+{
+  "id": "CO15",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Boyacá",
+    "en": "Boyaca",
+    "slug": "boyaca-co15"
+  },
+  "code": {
+    "id": "CO15",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 123
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.869",
+    "lon": "-73.237"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/boyaca-co15/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

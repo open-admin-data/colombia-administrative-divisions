@@ -1,0 +1,33 @@
+{
+  "id": "CO66",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Risaralda",
+    "en": "Risaralda",
+    "slug": "risaralda-co66"
+  },
+  "code": {
+    "id": "CO66",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.022",
+    "lon": "-75.8"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/risaralda-co66/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

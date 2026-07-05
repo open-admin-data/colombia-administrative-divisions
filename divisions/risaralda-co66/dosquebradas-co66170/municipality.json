@@ -1,0 +1,45 @@
+{
+  "id": "CO66170",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Dosquebradas",
+    "en": "Dosquebradas",
+    "slug": "dosquebradas-co66170"
+  },
+  "code": {
+    "id": "CO66170",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO66",
+    "level": 1,
+    "name": {
+      "local": "Risaralda",
+      "en": "Risaralda",
+      "slug": "risaralda-co66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.843",
+    "lon": "-75.668"
+  },
+  "metadata": {},
+  "source": {}
+}

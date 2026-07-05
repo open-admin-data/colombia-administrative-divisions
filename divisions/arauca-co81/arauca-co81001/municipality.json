@@ -1,0 +1,45 @@
+{
+  "id": "CO81001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Arauca",
+    "en": "Arauca",
+    "slug": "arauca-co81001"
+  },
+  "code": {
+    "id": "CO81001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO81",
+    "level": 1,
+    "name": {
+      "local": "Arauca",
+      "en": "Arauca",
+      "slug": "arauca-co81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.753",
+    "lon": "-70.503"
+  },
+  "metadata": {},
+  "source": {}
+}

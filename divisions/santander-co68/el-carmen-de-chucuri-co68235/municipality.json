@@ -1,0 +1,45 @@
+{
+  "id": "CO68235",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Carmen de Chucuri",
+    "en": "El Carmen de Chucuri",
+    "slug": "el-carmen-de-chucuri-co68235"
+  },
+  "code": {
+    "id": "CO68235",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.679",
+    "lon": "-73.619"
+  },
+  "metadata": {},
+  "source": {}
+}

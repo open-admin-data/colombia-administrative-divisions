@@ -1,0 +1,45 @@
+{
+  "id": "CO52683",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sandoná",
+    "en": "Sandona",
+    "slug": "sandona-co52683"
+  },
+  "code": {
+    "id": "CO52683",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.289",
+    "lon": "-77.454"
+  },
+  "metadata": {},
+  "source": {}
+}

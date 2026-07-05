@@ -1,0 +1,45 @@
+{
+  "id": "CO08638",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sabanalarga",
+    "en": "Sabanalarga",
+    "slug": "sabanalarga-co08638"
+  },
+  "code": {
+    "id": "CO08638",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.826",
+    "lon": "-72.988"
+  },
+  "metadata": {},
+  "source": {}
+}

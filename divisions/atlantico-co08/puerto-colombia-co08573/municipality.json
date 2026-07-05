@@ -1,0 +1,45 @@
+{
+  "id": "CO08573",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Colombia",
+    "en": "Puerto Colombia",
+    "slug": "puerto-colombia-co08573"
+  },
+  "code": {
+    "id": "CO08573",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.483",
+    "lon": "-68.311"
+  },
+  "metadata": {},
+  "source": {}
+}

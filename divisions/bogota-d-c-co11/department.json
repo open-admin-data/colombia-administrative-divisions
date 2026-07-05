@@ -1,0 +1,33 @@
+{
+  "id": "CO11",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Bogotá, D.C.",
+    "en": "Bogota, D.C.",
+    "slug": "bogota-d-c-co11"
+  },
+  "code": {
+    "id": "CO11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.711",
+    "lon": "-74.072"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/bogota-d-c-co11/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

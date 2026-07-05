@@ -1,0 +1,159 @@
+# Choco — Colombia Administrative Divisions
+
+> 30 municipalitys
+> Code: CO27
+> Coordinates: 6.215, -77.178
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Acandí (Acandi)
+
+Code: CO27006, Coordinates: 8.471, -77.291
+
+
+### Alto Baudó (Alto Baudo)
+
+Code: CO27025, Coordinates: 6.215, -77.178
+
+
+### Atrato
+
+Code: CO27050, Coordinates: 6.215, -77.178
+
+
+### Bagadó (Bagado)
+
+Code: CO27073, Coordinates: 5.491, -76.222
+
+
+### Bahía Solano (Bahia Solano)
+
+Code: CO27075, Coordinates: 6.215, -77.178
+
+
+### Bajo Baudó (Bajo Baudo)
+
+Code: CO27077, Coordinates: 6.215, -77.178
+
+
+### Bojayá (Bojaya)
+
+Code: CO27099, Coordinates: 6.215, -77.178
+
+
+### Carmen del Darién (Carmen del Darien)
+
+Code: CO27150, Coordinates: 6.215, -77.178
+
+
+### Cértegui (Certegui)
+
+Code: CO27160, Coordinates: 5.404, -76.522
+
+
+### Condoto
+
+Code: CO27205, Coordinates: 5.082, -76.522
+
+
+### El Cantón del San Pablo (El Canton del San Pablo)
+
+Code: CO27135, Coordinates: 6.215, -77.178
+
+
+### El Carmen de Atrato
+
+Code: CO27245, Coordinates: 6.215, -77.178
+
+
+### El Litoral del San Juan
+
+Code: CO27250, Coordinates: 6.215, -77.178
+
+
+### Istmina
+
+Code: CO27361, Coordinates: 4.773, -76.832
+
+
+### Juradó (Jurado)
+
+Code: CO27372, Coordinates: 6.977, -77.624
+
+
+### Lloró (Lloro)
+
+Code: CO27413, Coordinates: 5.557, -76.418
+
+
+### Medio Atrato
+
+Code: CO27425, Coordinates: 6.215, -77.178
+
+
+### Medio Baudó (Medio Baudo)
+
+Code: CO27430, Coordinates: 6.215, -77.178
+
+
+### Medio San Juan
+
+Code: CO27450, Coordinates: 6.215, -77.178
+
+
+### Nóvita (Novita)
+
+Code: CO27491, Coordinates: 4.853, -76.649
+
+
+### Nuquí (Nuqui)
+
+Code: CO27495, Coordinates: 5.719, -77.311
+
+
+### Quibdó (Quibdo)
+
+Code: CO27001, Coordinates: 5.967, -76.749
+
+
+### Río Iró (Rio Iro)
+
+Code: CO27580, Coordinates: 6.215, -77.178
+
+
+### Río Quito (Rio Quito)
+
+Code: CO27600, Coordinates: 6.215, -77.178
+
+
+### Riosucio
+
+Code: CO27615, Coordinates: 7.337, -77.276
+
+
+### San José del Palmar (San Jose del Palmar)
+
+Code: CO27660, Coordinates: 4.97, -76.281
+
+
+### Sipí (Sipi)
+
+Code: CO27745, Coordinates: 4.589, -76.58
+
+
+### Tadó (Tado)
+
+Code: CO27787, Coordinates: 5.262, -76.403
+
+
+### Unguía (Unguia)
+
+Code: CO27800, Coordinates: 8.107, -77.137
+
+
+### Unión Panamericana (Union Panamericana)
+
+Code: CO27810, Coordinates: 6.215, -77.178
+
+

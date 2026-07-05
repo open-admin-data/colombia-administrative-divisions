@@ -1,0 +1,45 @@
+{
+  "id": "CO85136",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Salina",
+    "en": "La Salina",
+    "slug": "la-salina-co85136"
+  },
+  "code": {
+    "id": "CO85136",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO85",
+    "level": 1,
+    "name": {
+      "local": "Casanare",
+      "en": "Casanare",
+      "slug": "casanare-co85"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.206",
+    "lon": "-72.351"
+  },
+  "metadata": {},
+  "source": {}
+}

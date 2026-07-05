@@ -1,0 +1,45 @@
+{
+  "id": "CO97161",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Carurú",
+    "en": "Caruru",
+    "slug": "caruru-co97161"
+  },
+  "code": {
+    "id": "CO97161",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO97",
+    "level": 1,
+    "name": {
+      "local": "Vaupés",
+      "en": "Vaupes",
+      "slug": "vaupes-co97"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO97",
+      "level": 1,
+      "name": {
+        "local": "Vaupés",
+        "en": "Vaupes",
+        "slug": "vaupes-co97"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.032",
+    "lon": "-71.417"
+  },
+  "metadata": {},
+  "source": {}
+}

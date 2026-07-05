@@ -1,0 +1,45 @@
+{
+  "id": "CO68720",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Helena del Opón",
+    "en": "Santa Helena del Opon",
+    "slug": "santa-helena-del-opon-co68720"
+  },
+  "code": {
+    "id": "CO68720",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.4",
+    "lon": "-73.598"
+  },
+  "metadata": {},
+  "source": {}
+}

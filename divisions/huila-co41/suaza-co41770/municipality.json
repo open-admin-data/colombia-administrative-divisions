@@ -1,0 +1,45 @@
+{
+  "id": "CO41770",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Suaza",
+    "en": "Suaza",
+    "slug": "suaza-co41770"
+  },
+  "code": {
+    "id": "CO41770",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO41",
+    "level": 1,
+    "name": {
+      "local": "Huila",
+      "en": "Huila",
+      "slug": "huila-co41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.878",
+    "lon": "-75.82"
+  },
+  "metadata": {},
+  "source": {}
+}

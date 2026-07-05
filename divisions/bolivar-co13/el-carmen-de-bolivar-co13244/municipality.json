@@ -1,0 +1,45 @@
+{
+  "id": "CO13244",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Carmen de Bolívar",
+    "en": "El Carmen de Bolivar",
+    "slug": "el-carmen-de-bolivar-co13244"
+  },
+  "code": {
+    "id": "CO13244",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.706",
+    "lon": "-75.179"
+  },
+  "metadata": {},
+  "source": {}
+}

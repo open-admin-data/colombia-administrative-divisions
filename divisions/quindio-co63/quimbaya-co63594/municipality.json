@@ -1,0 +1,45 @@
+{
+  "id": "CO63594",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Quimbaya",
+    "en": "Quimbaya",
+    "slug": "quimbaya-co63594"
+  },
+  "code": {
+    "id": "CO63594",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO63",
+    "level": 1,
+    "name": {
+      "local": "Quindio",
+      "en": "Quindio",
+      "slug": "quindio-co63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.597",
+    "lon": "-75.775"
+  },
+  "metadata": {},
+  "source": {}
+}

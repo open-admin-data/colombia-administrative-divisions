@@ -1,0 +1,33 @@
+{
+  "id": "CO19",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Cauca",
+    "en": "Cauca",
+    "slug": "cauca-co19"
+  },
+  "code": {
+    "id": "CO19",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.329",
+    "lon": "-76.809"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/cauca-co19/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO68522",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Palmar",
+    "en": "Palmar",
+    "slug": "palmar-co68522"
+  },
+  "code": {
+    "id": "CO68522",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.529",
+    "lon": "-73.292"
+  },
+  "metadata": {},
+  "source": {}
+}

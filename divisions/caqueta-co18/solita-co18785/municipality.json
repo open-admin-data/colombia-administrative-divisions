@@ -1,0 +1,45 @@
+{
+  "id": "CO18785",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Solita",
+    "en": "Solita",
+    "slug": "solita-co18785"
+  },
+  "code": {
+    "id": "CO18785",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO18",
+    "level": 1,
+    "name": {
+      "local": "Caquetá",
+      "en": "Caqueta",
+      "slug": "caqueta-co18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.892",
+    "lon": "-75.621"
+  },
+  "metadata": {},
+  "source": {}
+}

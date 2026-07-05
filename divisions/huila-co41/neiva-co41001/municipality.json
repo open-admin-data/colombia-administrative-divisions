@@ -1,0 +1,45 @@
+{
+  "id": "CO41001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Neiva",
+    "en": "Neiva",
+    "slug": "neiva-co41001"
+  },
+  "code": {
+    "id": "CO41001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO41",
+    "level": 1,
+    "name": {
+      "local": "Huila",
+      "en": "Huila",
+      "slug": "huila-co41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.026",
+    "lon": "-75.294"
+  },
+  "metadata": {},
+  "source": {}
+}

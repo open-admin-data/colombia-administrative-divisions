@@ -1,0 +1,45 @@
+{
+  "id": "CO19548",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Piendamó - Tunía",
+    "en": "Piendamo - Tunia",
+    "slug": "piendamo-tunia-co19548"
+  },
+  "code": {
+    "id": "CO19548",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.329",
+    "lon": "-76.809"
+  },
+  "metadata": {},
+  "source": {}
+}

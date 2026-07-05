@@ -1,0 +1,45 @@
+{
+  "id": "CO25662",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Juan de Rioseco",
+    "en": "San Juan de Rioseco",
+    "slug": "san-juan-de-rioseco-co25662"
+  },
+  "code": {
+    "id": "CO25662",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO25",
+    "level": 1,
+    "name": {
+      "local": "Cundinamarca",
+      "en": "Cundinamarca",
+      "slug": "cundinamarca-co25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.851",
+    "lon": "-74.677"
+  },
+  "metadata": {},
+  "source": {}
+}

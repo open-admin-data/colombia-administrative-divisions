@@ -1,0 +1,45 @@
+{
+  "id": "CO50226",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cumaral",
+    "en": "Cumaral",
+    "slug": "cumaral-co50226"
+  },
+  "code": {
+    "id": "CO50226",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO50",
+    "level": 1,
+    "name": {
+      "local": "Meta",
+      "en": "Meta",
+      "slug": "meta-co50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.22",
+    "lon": "-73.284"
+  },
+  "metadata": {},
+  "source": {}
+}

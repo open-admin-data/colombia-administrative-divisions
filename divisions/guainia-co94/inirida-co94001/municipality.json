@@ -1,0 +1,45 @@
+{
+  "id": "CO94001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Inírida",
+    "en": "Inirida",
+    "slug": "inirida-co94001"
+  },
+  "code": {
+    "id": "CO94001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO94",
+    "level": 1,
+    "name": {
+      "local": "Guainía",
+      "en": "Guainia",
+      "slug": "guainia-co94"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO94",
+      "level": 1,
+      "name": {
+        "local": "Guainía",
+        "en": "Guainia",
+        "slug": "guainia-co94"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.271",
+    "lon": "-68.547"
+  },
+  "metadata": {},
+  "source": {}
+}

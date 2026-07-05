@@ -1,0 +1,677 @@
+[
+  {
+    "id": "CO44035",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Albania",
+      "en": "Albania",
+      "slug": "albania-co44035"
+    },
+    "code": {
+      "id": "CO44035",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.791",
+      "lon": "-73.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44078",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Barrancas",
+      "en": "Barrancas",
+      "slug": "barrancas-co44078"
+    },
+    "code": {
+      "id": "CO44078",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.995",
+      "lon": "-72.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44090",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dibulla",
+      "en": "Dibulla",
+      "slug": "dibulla-co44090"
+    },
+    "code": {
+      "id": "CO44090",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.107",
+      "lon": "-73.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44098",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Distracción",
+      "en": "Distraccion",
+      "slug": "distraccion-co44098"
+    },
+    "code": {
+      "id": "CO44098",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.921",
+      "lon": "-72.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44110",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Molino",
+      "en": "El Molino",
+      "slug": "el-molino-co44110"
+    },
+    "code": {
+      "id": "CO44110",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.645",
+      "lon": "-72.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44279",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fonseca",
+      "en": "Fonseca",
+      "slug": "fonseca-co44279"
+    },
+    "code": {
+      "id": "CO44279",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.851",
+      "lon": "-72.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44378",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Hatonuevo",
+      "en": "Hatonuevo",
+      "slug": "hatonuevo-co44378"
+    },
+    "code": {
+      "id": "CO44378",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.088",
+      "lon": "-72.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44420",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Jagua del Pilar",
+      "en": "La Jagua del Pilar",
+      "slug": "la-jagua-del-pilar-co44420"
+    },
+    "code": {
+      "id": "CO44420",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.443",
+      "lon": "-73.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44430",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Maicao",
+      "en": "Maicao",
+      "slug": "maicao-co44430"
+    },
+    "code": {
+      "id": "CO44430",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.323",
+      "lon": "-72.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44560",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Manaure",
+      "en": "Manaure",
+      "slug": "manaure-co44560"
+    },
+    "code": {
+      "id": "CO44560",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.559",
+      "lon": "-72.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Riohacha",
+      "en": "Riohacha",
+      "slug": "riohacha-co44001"
+    },
+    "code": {
+      "id": "CO44001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.26",
+      "lon": "-72.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44650",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan del Cesar",
+      "en": "San Juan del Cesar",
+      "slug": "san-juan-del-cesar-co44650"
+    },
+    "code": {
+      "id": "CO44650",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.804",
+      "lon": "-73.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44847",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Uribia",
+      "en": "Uribia",
+      "slug": "uribia-co44847"
+    },
+    "code": {
+      "id": "CO44847",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.134",
+      "lon": "-71.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44855",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Urumita",
+      "en": "Urumita",
+      "slug": "urumita-co44855"
+    },
+    "code": {
+      "id": "CO44855",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.515",
+      "lon": "-73.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO44874",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villanueva",
+      "en": "Villanueva",
+      "slug": "villanueva-co44874"
+    },
+    "code": {
+      "id": "CO44874",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO44",
+        "level": 1,
+        "name": {
+          "local": "La Guajira",
+          "en": "La Guajira",
+          "slug": "la-guajira-co44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.487",
+      "lon": "-72.766"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

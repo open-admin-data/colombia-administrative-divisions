@@ -1,0 +1,45 @@
+{
+  "id": "CO70473",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Morroa",
+    "en": "Morroa",
+    "slug": "morroa-co70473"
+  },
+  "code": {
+    "id": "CO70473",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO70",
+    "level": 1,
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-co70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.39",
+    "lon": "-75.325"
+  },
+  "metadata": {},
+  "source": {}
+}

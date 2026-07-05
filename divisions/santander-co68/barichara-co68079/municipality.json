@@ -1,0 +1,45 @@
+{
+  "id": "CO68079",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Barichara",
+    "en": "Barichara",
+    "slug": "barichara-co68079"
+  },
+  "code": {
+    "id": "CO68079",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.652",
+    "lon": "-73.208"
+  },
+  "metadata": {},
+  "source": {}
+}

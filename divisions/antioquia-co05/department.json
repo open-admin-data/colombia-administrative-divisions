@@ -1,0 +1,33 @@
+{
+  "id": "CO05",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Antioquia",
+    "en": "Antioquia",
+    "slug": "antioquia-co05"
+  },
+  "code": {
+    "id": "CO05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 125
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.035",
+    "lon": "-75.885"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/antioquia-co05/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

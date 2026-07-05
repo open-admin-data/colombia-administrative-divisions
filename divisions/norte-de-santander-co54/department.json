@@ -1,0 +1,33 @@
+{
+  "id": "CO54",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Norte de Santander",
+    "en": "Norte de Santander",
+    "slug": "norte-de-santander-co54"
+  },
+  "code": {
+    "id": "CO54",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 40
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.051",
+    "lon": "-72.88"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/norte-de-santander-co54/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

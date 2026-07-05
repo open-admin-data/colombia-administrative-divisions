@@ -1,0 +1,45 @@
+{
+  "id": "CO41378",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Argentina",
+    "en": "La Argentina",
+    "slug": "la-argentina-co41378"
+  },
+  "code": {
+    "id": "CO41378",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO41",
+    "level": 1,
+    "name": {
+      "local": "Huila",
+      "en": "Huila",
+      "slug": "huila-co41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.195",
+    "lon": "-76.097"
+  },
+  "metadata": {},
+  "source": {}
+}

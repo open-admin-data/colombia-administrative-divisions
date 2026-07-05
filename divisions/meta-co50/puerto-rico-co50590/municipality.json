@@ -1,0 +1,45 @@
+{
+  "id": "CO50590",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Rico",
+    "en": "Puerto Rico",
+    "slug": "puerto-rico-co50590"
+  },
+  "code": {
+    "id": "CO50590",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO50",
+    "level": 1,
+    "name": {
+      "local": "Meta",
+      "en": "Meta",
+      "slug": "meta-co50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.715",
+    "lon": "-73.214"
+  },
+  "metadata": {},
+  "source": {}
+}

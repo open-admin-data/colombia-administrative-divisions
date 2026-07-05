@@ -1,0 +1,33 @@
+{
+  "id": "CO63",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Quindio",
+    "en": "Quindio",
+    "slug": "quindio-co63"
+  },
+  "code": {
+    "id": "CO63",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.474",
+    "lon": "-75.693"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/quindio-co63/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

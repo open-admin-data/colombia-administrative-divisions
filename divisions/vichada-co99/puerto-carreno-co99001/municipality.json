@@ -1,0 +1,45 @@
+{
+  "id": "CO99001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Carreño",
+    "en": "Puerto Carreno",
+    "slug": "puerto-carreno-co99001"
+  },
+  "code": {
+    "id": "CO99001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO99",
+    "level": 1,
+    "name": {
+      "local": "Vichada",
+      "en": "Vichada",
+      "slug": "vichada-co99"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO99",
+      "level": 1,
+      "name": {
+        "local": "Vichada",
+        "en": "Vichada",
+        "slug": "vichada-co99"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.695",
+    "lon": "-68.188"
+  },
+  "metadata": {},
+  "source": {}
+}

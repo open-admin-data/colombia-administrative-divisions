@@ -1,0 +1,45 @@
+{
+  "id": "CO68179",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Chipatá",
+    "en": "Chipata",
+    "slug": "chipata-co68179"
+  },
+  "code": {
+    "id": "CO68179",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.06",
+    "lon": "-73.621"
+  },
+  "metadata": {},
+  "source": {}
+}

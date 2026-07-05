@@ -1,0 +1,45 @@
+{
+  "id": "CO52835",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Andrés de Tumaco",
+    "en": "San Andres de Tumaco",
+    "slug": "san-andres-de-tumaco-co52835"
+  },
+  "code": {
+    "id": "CO52835",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.503",
+    "lon": "-77.98"
+  },
+  "metadata": {},
+  "source": {}
+}

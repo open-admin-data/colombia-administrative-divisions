@@ -1,0 +1,219 @@
+# Cauca — Colombia Administrative Divisions
+
+> 42 municipalitys
+> Code: CO19
+> Coordinates: 2.329, -76.809
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Almaguer
+
+Code: CO19022, Coordinates: 1.912, -76.82
+
+
+### Argelia
+
+Code: CO19050, Coordinates: 4.709, -76.147
+
+
+### Balboa
+
+Code: CO19075, Coordinates: 4.915, -75.921
+
+
+### Bolívar (Bolivar)
+
+Code: CO19100, Coordinates: 4.356, -76.32
+
+
+### Buenos Aires
+
+Code: CO19110, Coordinates: 3.057, -76.659
+
+
+### Cajibío (Cajibio)
+
+Code: CO19130, Coordinates: 2.632, -76.666
+
+
+### Caldono
+
+Code: CO19137, Coordinates: 2.83, -76.493
+
+
+### Caloto
+
+Code: CO19142, Coordinates: 3.093, -76.386
+
+
+### Corinto
+
+Code: CO19212, Coordinates: 3.141, -76.19
+
+
+### El Tambo
+
+Code: CO19256, Coordinates: 1.433, -77.392
+
+
+### Florencia
+
+Code: CO19290, Coordinates: 1.696, -77.092
+
+
+### Guachené (Guachene)
+
+Code: CO19300, Coordinates: 3.145, -76.394
+
+
+### Guapi
+
+Code: CO19318, Coordinates: 2.434, -77.648
+
+
+### Inzá (Inza)
+
+Code: CO19355, Coordinates: 2.507, -76.139
+
+
+### Jambaló (Jambalo)
+
+Code: CO19364, Coordinates: 2.859, -76.305
+
+
+### La Sierra
+
+Code: CO19392, Coordinates: 2.196, -76.818
+
+
+### La Vega
+
+Code: CO19397, Coordinates: 2.063, -76.749
+
+
+### López de Micay (Lopez de Micay)
+
+Code: CO19418, Coordinates: 2.329, -76.809
+
+
+### Mercaderes
+
+Code: CO19450, Coordinates: 1.778, -77.185
+
+
+### Miranda
+
+Code: CO19455, Coordinates: 3.229, -76.22
+
+
+### Morales
+
+Code: CO19473, Coordinates: 2.822, -76.747
+
+
+### Padilla
+
+Code: CO19513, Coordinates: 3.201, -76.34
+
+
+### Páez (Paez)
+
+Code: CO19517, Coordinates: 2.695, -75.985
+
+
+### Patía (Patia)
+
+Code: CO19532, Coordinates: 2.118, -77.057
+
+
+### Piamonte
+
+Code: CO19533, Coordinates: 1.203, -76.266
+
+
+### Piendamó - Tunía (Piendamo - Tunia)
+
+Code: CO19548, Coordinates: 2.329, -76.809
+
+
+### Popayán (Popayan)
+
+Code: CO19001, Coordinates: 2.466, -76.597
+
+
+### Puerto Tejada
+
+Code: CO19573, Coordinates: 3.259, -76.427
+
+
+### Puracé (Purace)
+
+Code: CO19585, Coordinates: 2.329, -76.809
+
+
+### Rosas
+
+Code: CO19622, Coordinates: 2.254, -76.755
+
+
+### San Sebastián (San Sebastian)
+
+Code: CO19693, Coordinates: 1.859, -76.729
+
+
+### Santa Rosa
+
+Code: CO19701, Coordinates: 1.479, -76.56
+
+
+### Santander de Quilichao
+
+Code: CO19698, Coordinates: 2.987, -76.513
+
+
+### Silvia
+
+Code: CO19743, Coordinates: 2.677, -76.343
+
+
+### Sotará - Paispamba (Sotara - Paispamba)
+
+Code: CO19760, Coordinates: 2.247, -76.618
+
+
+### Suárez (Suarez)
+
+Code: CO19780, Coordinates: 4.074, -74.816
+
+
+### Sucre
+
+Code: CO19785, Coordinates: 8.766, -74.761
+
+
+### Timbío (Timbio)
+
+Code: CO19807, Coordinates: 2.375, -76.713
+
+
+### Timbiquí (Timbiqui)
+
+Code: CO19809, Coordinates: 2.72, -77.512
+
+
+### Toribío (Toribio)
+
+Code: CO19821, Coordinates: 2.979, -76.196
+
+
+### Totoró (Totoro)
+
+Code: CO19824, Coordinates: 2.522, -76.423
+
+
+### Villa Rica
+
+Code: CO19845, Coordinates: 3.2, -76.464
+
+

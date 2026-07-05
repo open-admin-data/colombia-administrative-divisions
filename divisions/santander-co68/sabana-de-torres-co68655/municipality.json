@@ -1,0 +1,45 @@
+{
+  "id": "CO68655",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sabana de Torres",
+    "en": "Sabana de Torres",
+    "slug": "sabana-de-torres-co68655"
+  },
+  "code": {
+    "id": "CO68655",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.409",
+    "lon": "-73.565"
+  },
+  "metadata": {},
+  "source": {}
+}

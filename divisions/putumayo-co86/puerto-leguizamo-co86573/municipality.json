@@ -1,0 +1,45 @@
+{
+  "id": "CO86573",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Leguízamo",
+    "en": "Puerto Leguizamo",
+    "slug": "puerto-leguizamo-co86573"
+  },
+  "code": {
+    "id": "CO86573",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO86",
+    "level": 1,
+    "name": {
+      "local": "Putumayo",
+      "en": "Putumayo",
+      "slug": "putumayo-co86"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO86",
+      "level": 1,
+      "name": {
+        "local": "Putumayo",
+        "en": "Putumayo",
+        "slug": "putumayo-co86"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.012",
+    "lon": "-74.989"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO13458",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Montecristo",
+    "en": "Montecristo",
+    "slug": "montecristo-co13458"
+  },
+  "code": {
+    "id": "CO13458",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.954",
+    "lon": "-74.489"
+  },
+  "metadata": {},
+  "source": {}
+}

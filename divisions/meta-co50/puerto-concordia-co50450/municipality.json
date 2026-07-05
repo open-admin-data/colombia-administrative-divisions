@@ -1,0 +1,45 @@
+{
+  "id": "CO50450",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Concordia",
+    "en": "Puerto Concordia",
+    "slug": "puerto-concordia-co50450"
+  },
+  "code": {
+    "id": "CO50450",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO50",
+    "level": 1,
+    "name": {
+      "local": "Meta",
+      "en": "Meta",
+      "slug": "meta-co50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.802",
+    "lon": "-72.686"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,589 @@
+# Cundinamarca — Colombia Administrative Divisions
+
+> 116 municipalitys
+> Code: CO25
+> Coordinates: 4.762, -74.165
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Agua de Dios
+
+Code: CO25001, Coordinates: 4.382, -74.667
+
+
+### Albán (Alban)
+
+Code: CO25019, Coordinates: 4.893, -74.45
+
+
+### Anapoima
+
+Code: CO25035, Coordinates: 4.558, -74.531
+
+
+### Anolaima
+
+Code: CO25040, Coordinates: 4.788, -74.463
+
+
+### Apulo
+
+Code: CO25599, Coordinates: 4.513, -74.562
+
+
+### Arbeláez (Arbelaez)
+
+Code: CO25053, Coordinates: 4.229, -74.391
+
+
+### Beltrán (Beltran)
+
+Code: CO25086, Coordinates: 4.731, -74.75
+
+
+### Bituima
+
+Code: CO25095, Coordinates: 4.865, -74.523
+
+
+### Bojacá (Bojaca)
+
+Code: CO25099, Coordinates: 4.689, -74.339
+
+
+### Cabrera
+
+Code: CO25120, Coordinates: 6.568, -73.248
+
+
+### Cachipay
+
+Code: CO25123, Coordinates: 4.719, -74.47
+
+
+### Cajicá (Cajica)
+
+Code: CO25126, Coordinates: 4.932, -74.02
+
+
+### Caparrapí (Caparrapi)
+
+Code: CO25148, Coordinates: 5.374, -74.513
+
+
+### Cáqueza (Caqueza)
+
+Code: CO25151, Coordinates: 4.393, -73.932
+
+
+### Carmen de Carupa
+
+Code: CO25154, Coordinates: 5.341, -73.931
+
+
+### Chaguaní (Chaguani)
+
+Code: CO25168, Coordinates: 4.965, -74.655
+
+
+### Chía (Chia)
+
+Code: CO25175, Coordinates: 4.872, -74.034
+
+
+### Chipaque
+
+Code: CO25178, Coordinates: 4.407, -74.057
+
+
+### Choachí (Choachi)
+
+Code: CO25181, Coordinates: 4.587, -73.915
+
+
+### Chocontá (Choconta)
+
+Code: CO25183, Coordinates: 5.114, -73.667
+
+
+### Cogua
+
+Code: CO25200, Coordinates: 5.112, -73.986
+
+
+### Cota
+
+Code: CO25214, Coordinates: 4.774, -74.118
+
+
+### Cucunubá (Cucunuba)
+
+Code: CO25224, Coordinates: 5.23, -73.769
+
+
+### El Colegio
+
+Code: CO25245, Coordinates: 4.552, -74.433
+
+
+### El Peñón (El Penon)
+
+Code: CO25258, Coordinates: 6.1, -73.936
+
+
+### El Rosal
+
+Code: CO25260, Coordinates: 4.876, -74.233
+
+
+### Facatativá (Facatativa)
+
+Code: CO25269, Coordinates: 4.832, -74.328
+
+
+### Fómeque (Fomeque)
+
+Code: CO25279, Coordinates: 4.519, -73.806
+
+
+### Fosca
+
+Code: CO25281, Coordinates: 4.316, -73.962
+
+
+### Funza
+
+Code: CO25286, Coordinates: 4.733, -74.207
+
+
+### Fúquene (Fuquene)
+
+Code: CO25288, Coordinates: 5.418, -73.769
+
+
+### Fusagasugá (Fusagasuga)
+
+Code: CO25290, Coordinates: 4.324, -74.399
+
+
+### Gachalá (Gachala)
+
+Code: CO25293, Coordinates: 4.684, -73.491
+
+
+### Gachancipá (Gachancipa)
+
+Code: CO25295, Coordinates: 5.008, -73.88
+
+
+### Gachetá (Gacheta)
+
+Code: CO25297, Coordinates: 4.857, -73.629
+
+
+### Gama
+
+Code: CO25299, Coordinates: 4.725, -73.596
+
+
+### Girardot
+
+Code: CO25307, Coordinates: 4.339, -74.799
+
+
+### Granada
+
+Code: CO25312, Coordinates: 3.492, -73.752
+
+
+### Guachetá (Guacheta)
+
+Code: CO25317, Coordinates: 5.389, -73.694
+
+
+### Guaduas
+
+Code: CO25320, Coordinates: 5.176, -74.632
+
+
+### Guasca
+
+Code: CO25322, Coordinates: 4.793, -73.85
+
+
+### Guataquí (Guataqui)
+
+Code: CO25324, Coordinates: 4.517, -74.779
+
+
+### Guatavita
+
+Code: CO25326, Coordinates: 4.903, -73.775
+
+
+### Guayabal de Síquima (Guayabal de Siquima)
+
+Code: CO25328, Coordinates: 4.884, -74.477
+
+
+### Guayabetal
+
+Code: CO25335, Coordinates: 4.235, -73.84
+
+
+### Gutiérrez (Gutierrez)
+
+Code: CO25339, Coordinates: 4.154, -74.037
+
+
+### Jerusalén (Jerusalen)
+
+Code: CO25368, Coordinates: 4.582, -74.683
+
+
+### Junín (Junin)
+
+Code: CO25372, Coordinates: 4.717, -73.696
+
+
+### La Calera
+
+Code: CO25377, Coordinates: 4.701, -73.931
+
+
+### La Mesa
+
+Code: CO25386, Coordinates: 4.657, -74.476
+
+
+### La Palma
+
+Code: CO25394, Coordinates: 5.329, -74.41
+
+
+### La Peña (La Pena)
+
+Code: CO25398, Coordinates: 5.207, -74.411
+
+
+### La Vega
+
+Code: CO25402, Coordinates: 2.063, -76.749
+
+
+### Lenguazaque
+
+Code: CO25407, Coordinates: 5.307, -73.682
+
+
+### Machetá (Macheta)
+
+Code: CO25426, Coordinates: 5.037, -73.619
+
+
+### Madrid
+
+Code: CO25430, Coordinates: 4.781, -74.253
+
+
+### Manta
+
+Code: CO25436, Coordinates: 4.992, -73.554
+
+
+### Medina
+
+Code: CO25438, Coordinates: 4.496, -73.392
+
+
+### Mosquera
+
+Code: CO25473, Coordinates: 2.404, -78.474
+
+
+### Nariño (Narino)
+
+Code: CO25483, Coordinates: 1.279, -77.353
+
+
+### Nemocón (Nemocon)
+
+Code: CO25486, Coordinates: 5.102, -73.88
+
+
+### Nilo
+
+Code: CO25488, Coordinates: 4.281, -74.638
+
+
+### Nimaima
+
+Code: CO25489, Coordinates: 5.133, -74.402
+
+
+### Nocaima
+
+Code: CO25491, Coordinates: 5.061, -74.383
+
+
+### Pacho
+
+Code: CO25513, Coordinates: 5.181, -74.179
+
+
+### Paime
+
+Code: CO25518, Coordinates: 5.4, -74.169
+
+
+### Pandi
+
+Code: CO25524, Coordinates: 4.177, -74.469
+
+
+### Paratebueno
+
+Code: CO25530, Coordinates: 4.454, -73.222
+
+
+### Pasca
+
+Code: CO25535, Coordinates: 4.291, -74.276
+
+
+### Puerto Salgar
+
+Code: CO25572, Coordinates: 5.631, -74.572
+
+
+### Pulí (Puli)
+
+Code: CO25580, Coordinates: 4.691, -74.678
+
+
+### Quebradanegra
+
+Code: CO25592, Coordinates: 5.106, -74.489
+
+
+### Quetame
+
+Code: CO25594, Coordinates: 4.338, -73.859
+
+
+### Quipile
+
+Code: CO25596, Coordinates: 4.703, -74.545
+
+
+### Ricaurte
+
+Code: CO25612, Coordinates: 1.256, -78.021
+
+
+### San Antonio del Tequendama
+
+Code: CO25645, Coordinates: 4.597, -74.338
+
+
+### San Bernardo
+
+Code: CO25649, Coordinates: 1.526, -77.01
+
+
+### San Cayetano
+
+Code: CO25653, Coordinates: 7.851, -72.595
+
+
+### San Francisco
+
+Code: CO25658, Coordinates: 1.132, -76.845
+
+
+### San Juan de Rioseco
+
+Code: CO25662, Coordinates: 4.851, -74.677
+
+
+### Sasaima
+
+Code: CO25718, Coordinates: 4.953, -74.411
+
+
+### Sesquilé (Sesquile)
+
+Code: CO25736, Coordinates: 5.013, -73.778
+
+
+### Sibaté (Sibate)
+
+Code: CO25740, Coordinates: 4.468, -74.266
+
+
+### Silvania
+
+Code: CO25743, Coordinates: 4.428, -74.367
+
+
+### Simijaca
+
+Code: CO25745, Coordinates: 5.506, -73.861
+
+
+### Soacha
+
+Code: CO25754, Coordinates: 4.564, -74.207
+
+
+### Sopó (Sopo)
+
+Code: CO25758, Coordinates: 4.901, -73.976
+
+
+### Subachoque
+
+Code: CO25769, Coordinates: 4.965, -74.159
+
+
+### Suesca
+
+Code: CO25772, Coordinates: 5.127, -73.789
+
+
+### Supatá (Supata)
+
+Code: CO25777, Coordinates: 5.059, -74.231
+
+
+### Susa
+
+Code: CO25779, Coordinates: 5.444, -73.831
+
+
+### Sutatausa
+
+Code: CO25781, Coordinates: 5.242, -73.856
+
+
+### Tabio
+
+Code: CO25785, Coordinates: 4.954, -74.082
+
+
+### Tausa
+
+Code: CO25793, Coordinates: 5.193, -73.956
+
+
+### Tena
+
+Code: CO25797, Coordinates: 4.651, -74.394
+
+
+### Tenjo
+
+Code: CO25799, Coordinates: 4.826, -74.157
+
+
+### Tibacuy
+
+Code: CO25805, Coordinates: 4.32, -74.486
+
+
+### Tibirita
+
+Code: CO25807, Coordinates: 5.085, -73.518
+
+
+### Tocaima
+
+Code: CO25815, Coordinates: 4.451, -74.641
+
+
+### Tocancipá (Tocancipa)
+
+Code: CO25817, Coordinates: 4.976, -73.944
+
+
+### Topaipí (Topaipi)
+
+Code: CO25823, Coordinates: 5.354, -74.283
+
+
+### Ubalá (Ubala)
+
+Code: CO25839, Coordinates: 4.7, -73.315
+
+
+### Ubaque
+
+Code: CO25841, Coordinates: 4.495, -73.965
+
+
+### Une
+
+Code: CO25845, Coordinates: 4.302, -74.064
+
+
+### Útica (Utica)
+
+Code: CO25851, Coordinates: 5.193, -74.476
+
+
+### Venecia
+
+Code: CO25506, Coordinates: 4.06, -74.459
+
+
+### Vergara
+
+Code: CO25862, Coordinates: 5.124, -74.305
+
+
+### Vianí (Viani)
+
+Code: CO25867, Coordinates: 4.889, -74.549
+
+
+### Villa de San Diego de Ubaté (Villa de San Diego de Ubate)
+
+Code: CO25843, Coordinates: 4.762, -74.165
+
+
+### Villagómez (Villagomez)
+
+Code: CO25871, Coordinates: 5.271, -74.191
+
+
+### Villapinzón (Villapinzon)
+
+Code: CO25873, Coordinates: 5.232, -73.579
+
+
+### Villeta
+
+Code: CO25875, Coordinates: 5.015, -74.483
+
+
+### Viotá (Viota)
+
+Code: CO25878, Coordinates: 4.442, -74.504
+
+
+### Yacopí (Yacopi)
+
+Code: CO25885, Coordinates: 5.61, -74.352
+
+
+### Zipacón (Zipacon)
+
+Code: CO25898, Coordinates: 4.756, -74.385
+
+
+### Zipaquirá (Zipaquira)
+
+Code: CO25899, Coordinates: 5.039, -74.011
+
+

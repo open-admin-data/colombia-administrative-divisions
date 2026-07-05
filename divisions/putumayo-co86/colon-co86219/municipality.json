@@ -1,0 +1,45 @@
+{
+  "id": "CO86219",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Colón",
+    "en": "Colon",
+    "slug": "colon-co86219"
+  },
+  "code": {
+    "id": "CO86219",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO86",
+    "level": 1,
+    "name": {
+      "local": "Putumayo",
+      "en": "Putumayo",
+      "slug": "putumayo-co86"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO86",
+      "level": 1,
+      "name": {
+        "local": "Putumayo",
+        "en": "Putumayo",
+        "slug": "putumayo-co86"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.234",
+    "lon": "-76.966"
+  },
+  "metadata": {},
+  "source": {}
+}

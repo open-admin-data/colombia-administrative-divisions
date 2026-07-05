@@ -1,0 +1,45 @@
+{
+  "id": "CO13688",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Rosa del Sur",
+    "en": "Santa Rosa del Sur",
+    "slug": "santa-rosa-del-sur-co13688"
+  },
+  "code": {
+    "id": "CO13688",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.736",
+    "lon": "-74.265"
+  },
+  "metadata": {},
+  "source": {}
+}

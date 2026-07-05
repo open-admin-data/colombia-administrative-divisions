@@ -1,0 +1,45 @@
+{
+  "id": "CO17442",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Marmato",
+    "en": "Marmato",
+    "slug": "marmato-co17442"
+  },
+  "code": {
+    "id": "CO17442",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO17",
+    "level": 1,
+    "name": {
+      "local": "Caldas",
+      "en": "Caldas",
+      "slug": "caldas-co17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.495",
+    "lon": "-75.608"
+  },
+  "metadata": {},
+  "source": {}
+}

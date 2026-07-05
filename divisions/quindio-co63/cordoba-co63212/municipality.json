@@ -1,0 +1,45 @@
+{
+  "id": "CO63212",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Córdoba",
+    "en": "Cordoba",
+    "slug": "cordoba-co63212"
+  },
+  "code": {
+    "id": "CO63212",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO63",
+    "level": 1,
+    "name": {
+      "local": "Quindio",
+      "en": "Quindio",
+      "slug": "quindio-co63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.793",
+    "lon": "-77.4"
+  },
+  "metadata": {},
+  "source": {}
+}

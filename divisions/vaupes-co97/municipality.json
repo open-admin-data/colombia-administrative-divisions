@@ -1,0 +1,272 @@
+[
+  {
+    "id": "CO97161",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carurú",
+      "en": "Caruru",
+      "slug": "caruru-co97161"
+    },
+    "code": {
+      "id": "CO97161",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO97",
+      "level": 1,
+      "name": {
+        "local": "Vaupés",
+        "en": "Vaupes",
+        "slug": "vaupes-co97"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO97",
+        "level": 1,
+        "name": {
+          "local": "Vaupés",
+          "en": "Vaupes",
+          "slug": "vaupes-co97"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.032",
+      "lon": "-71.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO97001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mitú",
+      "en": "Mitu",
+      "slug": "mitu-co97001"
+    },
+    "code": {
+      "id": "CO97001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO97",
+      "level": 1,
+      "name": {
+        "local": "Vaupés",
+        "en": "Vaupes",
+        "slug": "vaupes-co97"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO97",
+        "level": 1,
+        "name": {
+          "local": "Vaupés",
+          "en": "Vaupes",
+          "slug": "vaupes-co97"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.961",
+      "lon": "-70.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO97511",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pacoa",
+      "en": "Pacoa",
+      "slug": "pacoa-co97511"
+    },
+    "code": {
+      "id": "CO97511",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO97",
+      "level": 1,
+      "name": {
+        "local": "Vaupés",
+        "en": "Vaupes",
+        "slug": "vaupes-co97"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO97",
+        "level": 1,
+        "name": {
+          "local": "Vaupés",
+          "en": "Vaupes",
+          "slug": "vaupes-co97"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.432",
+      "lon": "-70.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO97777",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Papunahua",
+      "en": "Papunahua",
+      "slug": "papunahua-co97777"
+    },
+    "code": {
+      "id": "CO97777",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO97",
+      "level": 1,
+      "name": {
+        "local": "Vaupés",
+        "en": "Vaupes",
+        "slug": "vaupes-co97"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO97",
+        "level": 1,
+        "name": {
+          "local": "Vaupés",
+          "en": "Vaupes",
+          "slug": "vaupes-co97"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.432",
+      "lon": "-70.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO97666",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Taraira",
+      "en": "Taraira",
+      "slug": "taraira-co97666"
+    },
+    "code": {
+      "id": "CO97666",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO97",
+      "level": 1,
+      "name": {
+        "local": "Vaupés",
+        "en": "Vaupes",
+        "slug": "vaupes-co97"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO97",
+        "level": 1,
+        "name": {
+          "local": "Vaupés",
+          "en": "Vaupes",
+          "slug": "vaupes-co97"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.676",
+      "lon": "-69.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO97889",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yavaraté",
+      "en": "Yavarate",
+      "slug": "yavarate-co97889"
+    },
+    "code": {
+      "id": "CO97889",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO97",
+      "level": 1,
+      "name": {
+        "local": "Vaupés",
+        "en": "Vaupes",
+        "slug": "vaupes-co97"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO97",
+        "level": 1,
+        "name": {
+          "local": "Vaupés",
+          "en": "Vaupes",
+          "slug": "vaupes-co97"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.432",
+      "lon": "-70.324"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

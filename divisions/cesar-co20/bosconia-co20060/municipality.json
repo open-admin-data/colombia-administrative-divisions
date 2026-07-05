@@ -1,0 +1,45 @@
+{
+  "id": "CO20060",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bosconia",
+    "en": "Bosconia",
+    "slug": "bosconia-co20060"
+  },
+  "code": {
+    "id": "CO20060",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.913",
+    "lon": "-73.904"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO81300",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Fortul",
+    "en": "Fortul",
+    "slug": "fortul-co81300"
+  },
+  "code": {
+    "id": "CO81300",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO81",
+    "level": 1,
+    "name": {
+      "local": "Arauca",
+      "en": "Arauca",
+      "slug": "arauca-co81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.646",
+    "lon": "-71.788"
+  },
+  "metadata": {},
+  "source": {}
+}

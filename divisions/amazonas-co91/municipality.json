@@ -1,0 +1,497 @@
+[
+  {
+    "id": "CO91263",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Encanto",
+      "en": "El Encanto",
+      "slug": "el-encanto-co91263"
+    },
+    "code": {
+      "id": "CO91263",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.006",
+      "lon": "-72.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91405",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Chorrera",
+      "en": "La Chorrera",
+      "slug": "la-chorrera-co91405"
+    },
+    "code": {
+      "id": "CO91405",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.471",
+      "lon": "-72.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91407",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Pedrera",
+      "en": "La Pedrera",
+      "slug": "la-pedrera-co91407"
+    },
+    "code": {
+      "id": "CO91407",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.937",
+      "lon": "-69.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91430",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Victoria",
+      "en": "La Victoria",
+      "slug": "la-victoria-co91430"
+    },
+    "code": {
+      "id": "CO91430",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.465",
+      "lon": "-75.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Leticia",
+      "en": "Leticia",
+      "slug": "leticia-co91001"
+    },
+    "code": {
+      "id": "CO91001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.4",
+      "lon": "-70.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91460",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mirití - Paraná",
+      "en": "Miriti - Parana",
+      "slug": "miriti-parana-co91460"
+    },
+    "code": {
+      "id": "CO91460",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.35",
+      "lon": "-71.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Alegría",
+      "en": "Puerto Alegria",
+      "slug": "puerto-alegria-co91530"
+    },
+    "code": {
+      "id": "CO91530",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.063",
+      "lon": "-73.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91536",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Arica",
+      "en": "Puerto Arica",
+      "slug": "puerto-arica-co91536"
+    },
+    "code": {
+      "id": "CO91536",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.812",
+      "lon": "-71.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Nariño",
+      "en": "Puerto Narino",
+      "slug": "puerto-narino-co91540"
+    },
+    "code": {
+      "id": "CO91540",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.76",
+      "lon": "-70.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91669",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Santander",
+      "en": "Puerto Santander",
+      "slug": "puerto-santander-co91669"
+    },
+    "code": {
+      "id": "CO91669",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.324",
+      "lon": "-72.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO91798",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tarapacá",
+      "en": "Tarapaca",
+      "slug": "tarapaca-co91798"
+    },
+    "code": {
+      "id": "CO91798",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO91",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-co91"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.945",
+      "lon": "-70.176"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

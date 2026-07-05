@@ -1,0 +1,45 @@
+{
+  "id": "CO17513",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pácora",
+    "en": "Pacora",
+    "slug": "pacora-co17513"
+  },
+  "code": {
+    "id": "CO17513",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO17",
+    "level": 1,
+    "name": {
+      "local": "Caldas",
+      "en": "Caldas",
+      "slug": "caldas-co17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.497",
+    "lon": "-75.477"
+  },
+  "metadata": {},
+  "source": {}
+}

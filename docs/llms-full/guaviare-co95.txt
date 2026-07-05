@@ -1,0 +1,29 @@
+# Guaviare — Colombia Administrative Divisions
+
+> 4 municipalitys
+> Code: CO95
+> Coordinates: 1.961, -71.57
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Calamar
+
+Code: CO95015, Coordinates: 1.472, -72.91
+
+
+### El Retorno
+
+Code: CO95025, Coordinates: 2.087, -71.274
+
+
+### Miraflores
+
+Code: CO95200, Coordinates: 1.435, -72.033
+
+
+### San José del Guaviare (San Jose del Guaviare)
+
+Code: CO95001, Coordinates: 2.438, -71.82
+
+

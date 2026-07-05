@@ -1,0 +1,45 @@
+{
+  "id": "CO44560",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Manaure",
+    "en": "Manaure",
+    "slug": "manaure-co44560"
+  },
+  "code": {
+    "id": "CO44560",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO44",
+    "level": 1,
+    "name": {
+      "local": "La Guajira",
+      "en": "La Guajira",
+      "slug": "la-guajira-co44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.559",
+    "lon": "-72.649"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO76364",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Jamundí",
+    "en": "Jamundi",
+    "slug": "jamundi-co76364"
+  },
+  "code": {
+    "id": "CO76364",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO76",
+    "level": 1,
+    "name": {
+      "local": "Valle del Cauca",
+      "en": "Valle del Cauca",
+      "slug": "valle-del-cauca-co76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.201",
+    "lon": "-76.596"
+  },
+  "metadata": {},
+  "source": {}
+}

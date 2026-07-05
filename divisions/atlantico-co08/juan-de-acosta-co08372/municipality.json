@@ -1,0 +1,45 @@
+{
+  "id": "CO08372",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Juan de Acosta",
+    "en": "Juan de Acosta",
+    "slug": "juan-de-acosta-co08372"
+  },
+  "code": {
+    "id": "CO08372",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.821",
+    "lon": "-75.07"
+  },
+  "metadata": {},
+  "source": {}
+}

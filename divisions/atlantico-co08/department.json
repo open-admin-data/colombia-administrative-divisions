@@ -1,0 +1,33 @@
+{
+  "id": "CO08",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Atlántico",
+    "en": "Atlantico",
+    "slug": "atlantico-co08"
+  },
+  "code": {
+    "id": "CO08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 23
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.716",
+    "lon": "-75.014"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/atlantico-co08/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

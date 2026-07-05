@@ -1,0 +1,45 @@
+{
+  "id": "CO20750",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Diego",
+    "en": "San Diego",
+    "slug": "san-diego-co20750"
+  },
+  "code": {
+    "id": "CO20750",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.103",
+    "lon": "-73.405"
+  },
+  "metadata": {},
+  "source": {}
+}

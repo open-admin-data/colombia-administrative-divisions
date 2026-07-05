@@ -1,0 +1,45 @@
+{
+  "id": "CO70820",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santiago de Tolú",
+    "en": "Santiago de Tolu",
+    "slug": "santiago-de-tolu-co70820"
+  },
+  "code": {
+    "id": "CO70820",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO70",
+    "level": 1,
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-co70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.521",
+    "lon": "-75.534"
+  },
+  "metadata": {},
+  "source": {}
+}

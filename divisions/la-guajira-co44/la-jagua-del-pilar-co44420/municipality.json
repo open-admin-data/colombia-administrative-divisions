@@ -1,0 +1,45 @@
+{
+  "id": "CO44420",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Jagua del Pilar",
+    "en": "La Jagua del Pilar",
+    "slug": "la-jagua-del-pilar-co44420"
+  },
+  "code": {
+    "id": "CO44420",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO44",
+    "level": 1,
+    "name": {
+      "local": "La Guajira",
+      "en": "La Guajira",
+      "slug": "la-guajira-co44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.443",
+    "lon": "-73.074"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "CO76",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Valle del Cauca",
+    "en": "Valle del Cauca",
+    "slug": "valle-del-cauca-co76"
+  },
+  "code": {
+    "id": "CO76",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.891",
+    "lon": "-76.734"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/valle-del-cauca-co76/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

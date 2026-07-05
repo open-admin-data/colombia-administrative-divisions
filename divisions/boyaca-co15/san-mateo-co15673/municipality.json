@@ -1,0 +1,45 @@
+{
+  "id": "CO15673",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Mateo",
+    "en": "San Mateo",
+    "slug": "san-mateo-co15673"
+  },
+  "code": {
+    "id": "CO15673",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.411",
+    "lon": "-72.558"
+  },
+  "metadata": {},
+  "source": {}
+}

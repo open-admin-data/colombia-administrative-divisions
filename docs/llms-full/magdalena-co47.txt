@@ -1,0 +1,159 @@
+# Magdalena — Colombia Administrative Divisions
+
+> 30 municipalitys
+> Code: CO47
+> Coordinates: 10.372, -74.072
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Algarrobo
+
+Code: CO47030, Coordinates: 10.199, -74.09
+
+
+### Aracataca
+
+Code: CO47053, Coordinates: 10.623, -73.938
+
+
+### Ariguaní (Ariguani)
+
+Code: CO47058, Coordinates: 9.83, -74.031
+
+
+### Cerro de San Antonio
+
+Code: CO47161, Coordinates: 10.288, -74.796
+
+
+### Chivolo
+
+Code: CO47170, Coordinates: 10.098, -74.541
+
+
+### Ciénaga (Cienaga)
+
+Code: CO47189, Coordinates: 10.855, -74.083
+
+
+### Concordia
+
+Code: CO47205, Coordinates: 10.231, -74.781
+
+
+### El Banco
+
+Code: CO47245, Coordinates: 9.115, -73.985
+
+
+### El Piñón (El Pinon)
+
+Code: CO47258, Coordinates: 10.33, -74.672
+
+
+### El Retén (El Reten)
+
+Code: CO47268, Coordinates: 10.64, -74.301
+
+
+### Fundación (Fundacion)
+
+Code: CO47288, Coordinates: 10.465, -73.891
+
+
+### Guamal
+
+Code: CO47318, Coordinates: 3.951, -73.934
+
+
+### Nueva Granada
+
+Code: CO47460, Coordinates: 9.732, -74.321
+
+
+### Pedraza
+
+Code: CO47541, Coordinates: 10.149, -74.787
+
+
+### Pijiño del Carmen (Pijino del Carmen)
+
+Code: CO47545, Coordinates: 9.532, -74.125
+
+
+### Pivijay
+
+Code: CO47551, Coordinates: 10.45, -74.413
+
+
+### Plato
+
+Code: CO47555, Coordinates: 9.759, -74.595
+
+
+### Puebloviejo
+
+Code: CO47570, Coordinates: 10.807, -74.301
+
+
+### Remolino
+
+Code: CO47605, Coordinates: 10.625, -74.569
+
+
+### Sabanas de San Ángel (Sabanas de San Angel)
+
+Code: CO47660, Coordinates: 10.111, -74.244
+
+
+### Salamina
+
+Code: CO47675, Coordinates: 10.517, -74.725
+
+
+### San Sebastián de Buenavista (San Sebastian de Buenavista)
+
+Code: CO47692, Coordinates: 9.363, -74.159
+
+
+### San Zenón (San Zenon)
+
+Code: CO47703, Coordinates: 9.346, -74.356
+
+
+### Santa Ana
+
+Code: CO47707, Coordinates: 9.586, -74.194
+
+
+### Santa Bárbara de Pinto (Santa Barbara de Pinto)
+
+Code: CO47720, Coordinates: 9.543, -74.636
+
+
+### Santa Marta
+
+Code: CO47001, Coordinates: 11.157, -73.943
+
+
+### Sitionuevo
+
+Code: CO47745, Coordinates: 10.836, -74.639
+
+
+### Tenerife
+
+Code: CO47798, Coordinates: 9.919, -74.694
+
+
+### Zapayán (Zapayan)
+
+Code: CO47960, Coordinates: 10.123, -74.694
+
+
+### Zona Bananera
+
+Code: CO47980, Coordinates: 10.804, -74.166
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "CO52224",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cuaspud Carlosama",
+    "en": "Cuaspud Carlosama",
+    "slug": "cuaspud-carlosama-co52224"
+  },
+  "code": {
+    "id": "CO52224",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.503",
+    "lon": "-77.98"
+  },
+  "metadata": {},
+  "source": {}
+}

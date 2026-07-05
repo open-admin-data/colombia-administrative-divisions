@@ -1,0 +1,45 @@
+{
+  "id": "CO68573",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Parra",
+    "en": "Puerto Parra",
+    "slug": "puerto-parra-co68573"
+  },
+  "code": {
+    "id": "CO68573",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.712",
+    "lon": "-73.969"
+  },
+  "metadata": {},
+  "source": {}
+}

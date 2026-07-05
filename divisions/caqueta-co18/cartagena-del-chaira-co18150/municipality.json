@@ -1,0 +1,45 @@
+{
+  "id": "CO18150",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cartagena del Chairá",
+    "en": "Cartagena del Chaira",
+    "slug": "cartagena-del-chaira-co18150"
+  },
+  "code": {
+    "id": "CO18150",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO18",
+    "level": 1,
+    "name": {
+      "local": "Caquetá",
+      "en": "Caqueta",
+      "slug": "caqueta-co18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.684",
+    "lon": "-74.226"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO52227",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cumbal",
+    "en": "Cumbal",
+    "slug": "cumbal-co52227"
+  },
+  "code": {
+    "id": "CO52227",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.911",
+    "lon": "-77.951"
+  },
+  "metadata": {},
+  "source": {}
+}

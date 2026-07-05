@@ -1,0 +1,45 @@
+{
+  "id": "CO76111",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Guadalajara de Buga",
+    "en": "Guadalajara de Buga",
+    "slug": "guadalajara-de-buga-co76111"
+  },
+  "code": {
+    "id": "CO76111",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO76",
+    "level": 1,
+    "name": {
+      "local": "Valle del Cauca",
+      "en": "Valle del Cauca",
+      "slug": "valle-del-cauca-co76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO76",
+      "level": 1,
+      "name": {
+        "local": "Valle del Cauca",
+        "en": "Valle del Cauca",
+        "slug": "valle-del-cauca-co76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.891",
+    "lon": "-76.734"
+  },
+  "metadata": {},
+  "source": {}
+}

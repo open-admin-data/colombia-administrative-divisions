@@ -1,0 +1,45 @@
+{
+  "id": "CO94886",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cacahual",
+    "en": "Cacahual",
+    "slug": "cacahual-co94886"
+  },
+  "code": {
+    "id": "CO94886",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO94",
+    "level": 1,
+    "name": {
+      "local": "Guainía",
+      "en": "Guainia",
+      "slug": "guainia-co94"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO94",
+      "level": 1,
+      "name": {
+        "local": "Guainía",
+        "en": "Guainia",
+        "slug": "guainia-co94"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.4",
+    "lon": "-67.625"
+  },
+  "metadata": {},
+  "source": {}
+}

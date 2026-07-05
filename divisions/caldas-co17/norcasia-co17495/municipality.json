@@ -1,0 +1,45 @@
+{
+  "id": "CO17495",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Norcasia",
+    "en": "Norcasia",
+    "slug": "norcasia-co17495"
+  },
+  "code": {
+    "id": "CO17495",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO17",
+    "level": 1,
+    "name": {
+      "local": "Caldas",
+      "en": "Caldas",
+      "slug": "caldas-co17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.636",
+    "lon": "-74.864"
+  },
+  "metadata": {},
+  "source": {}
+}

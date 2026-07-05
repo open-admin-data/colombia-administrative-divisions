@@ -1,0 +1,144 @@
+# Caldas — Colombia Administrative Divisions
+
+> 27 municipalitys
+> Code: CO17
+> Coordinates: 5.339, -75.373
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Aguadas
+
+Code: CO17013, Coordinates: 5.588, -75.444
+
+
+### Anserma
+
+Code: CO17042, Coordinates: 5.19, -75.756
+
+
+### Aranzazu
+
+Code: CO17050, Coordinates: 5.268, -75.479
+
+
+### Belalcázar (Belalcazar)
+
+Code: CO17088, Coordinates: 4.996, -75.817
+
+
+### Chinchiná (Chinchina)
+
+Code: CO17174, Coordinates: 4.988, -75.658
+
+
+### Filadelfia
+
+Code: CO17272, Coordinates: 5.283, -75.588
+
+
+### La Dorada
+
+Code: CO17380, Coordinates: 5.517, -74.731
+
+
+### La Merced
+
+Code: CO17388, Coordinates: 5.388, -75.552
+
+
+### Manizales
+
+Code: CO17001, Coordinates: 5.086, -75.523
+
+
+### Manzanares
+
+Code: CO17433, Coordinates: 5.233, -75.149
+
+
+### Marmato
+
+Code: CO17442, Coordinates: 5.495, -75.608
+
+
+### Marquetalia
+
+Code: CO17444, Coordinates: 5.309, -75.044
+
+
+### Marulanda
+
+Code: CO17446, Coordinates: 5.198, -75.276
+
+
+### Neira
+
+Code: CO17486, Coordinates: 5.176, -75.522
+
+
+### Norcasia
+
+Code: CO17495, Coordinates: 5.636, -74.864
+
+
+### Pácora (Pacora)
+
+Code: CO17513, Coordinates: 5.497, -75.477
+
+
+### Palestina
+
+Code: CO17524, Coordinates: 1.685, -76.144
+
+
+### Pensilvania
+
+Code: CO17541, Coordinates: 5.405, -75.187
+
+
+### Riosucio
+
+Code: CO17614, Coordinates: 7.337, -77.276
+
+
+### Risaralda
+
+Code: CO17616, Coordinates: 5.11, -75.782
+
+
+### Salamina
+
+Code: CO17653, Coordinates: 10.517, -74.725
+
+
+### Samaná (Samana)
+
+Code: CO17662, Coordinates: 5.544, -74.99
+
+
+### San José (San Jose)
+
+Code: CO17665, Coordinates: 5.078, -75.811
+
+
+### Supía (Supia)
+
+Code: CO17777, Coordinates: 5.466, -75.646
+
+
+### Victoria
+
+Code: CO17867, Coordinates: 5.444, -74.814
+
+
+### Villamaría (Villamaria)
+
+Code: CO17873, Coordinates: 4.954, -75.459
+
+
+### Viterbo
+
+Code: CO17877, Coordinates: 5.037, -75.873
+
+

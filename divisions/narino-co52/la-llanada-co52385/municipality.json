@@ -1,0 +1,45 @@
+{
+  "id": "CO52385",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Llanada",
+    "en": "La Llanada",
+    "slug": "la-llanada-co52385"
+  },
+  "code": {
+    "id": "CO52385",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.565",
+    "lon": "-77.738"
+  },
+  "metadata": {},
+  "source": {}
+}

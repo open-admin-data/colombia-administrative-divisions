@@ -1,0 +1,45 @@
+{
+  "id": "CO73616",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Rioblanco",
+    "en": "Rioblanco",
+    "slug": "rioblanco-co73616"
+  },
+  "code": {
+    "id": "CO73616",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO73",
+    "level": 1,
+    "name": {
+      "local": "Tolima",
+      "en": "Tolima",
+      "slug": "tolima-co73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.474",
+    "lon": "-75.833"
+  },
+  "metadata": {},
+  "source": {}
+}

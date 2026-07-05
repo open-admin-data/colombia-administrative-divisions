@@ -1,0 +1,33 @@
+{
+  "id": "CO94",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Guainía",
+    "en": "Guainia",
+    "slug": "guainia-co94"
+  },
+  "code": {
+    "id": "CO94",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.58",
+    "lon": "-69.143"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/guainia-co94/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

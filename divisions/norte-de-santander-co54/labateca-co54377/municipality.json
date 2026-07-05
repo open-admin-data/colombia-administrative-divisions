@@ -1,0 +1,45 @@
+{
+  "id": "CO54377",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Labateca",
+    "en": "Labateca",
+    "slug": "labateca-co54377"
+  },
+  "code": {
+    "id": "CO54377",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO54",
+    "level": 1,
+    "name": {
+      "local": "Norte de Santander",
+      "en": "Norte de Santander",
+      "slug": "norte-de-santander-co54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.261",
+    "lon": "-72.524"
+  },
+  "metadata": {},
+  "source": {}
+}

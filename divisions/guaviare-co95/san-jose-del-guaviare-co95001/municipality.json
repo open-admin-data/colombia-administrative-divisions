@@ -1,0 +1,45 @@
+{
+  "id": "CO95001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San José del Guaviare",
+    "en": "San Jose del Guaviare",
+    "slug": "san-jose-del-guaviare-co95001"
+  },
+  "code": {
+    "id": "CO95001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO95",
+    "level": 1,
+    "name": {
+      "local": "Guaviare",
+      "en": "Guaviare",
+      "slug": "guaviare-co95"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO95",
+      "level": 1,
+      "name": {
+        "local": "Guaviare",
+        "en": "Guaviare",
+        "slug": "guaviare-co95"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.438",
+    "lon": "-71.82"
+  },
+  "metadata": {},
+  "source": {}
+}

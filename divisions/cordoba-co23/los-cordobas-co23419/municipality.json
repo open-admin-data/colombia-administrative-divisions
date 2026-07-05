@@ -1,0 +1,45 @@
+{
+  "id": "CO23419",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Los Córdobas",
+    "en": "Los Cordobas",
+    "slug": "los-cordobas-co23419"
+  },
+  "code": {
+    "id": "CO23419",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.825",
+    "lon": "-76.248"
+  },
+  "metadata": {},
+  "source": {}
+}

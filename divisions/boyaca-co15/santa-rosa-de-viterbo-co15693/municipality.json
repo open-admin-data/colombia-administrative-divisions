@@ -1,0 +1,45 @@
+{
+  "id": "CO15693",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Rosa de Viterbo",
+    "en": "Santa Rosa de Viterbo",
+    "slug": "santa-rosa-de-viterbo-co15693"
+  },
+  "code": {
+    "id": "CO15693",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.892",
+    "lon": "-72.989"
+  },
+  "metadata": {},
+  "source": {}
+}

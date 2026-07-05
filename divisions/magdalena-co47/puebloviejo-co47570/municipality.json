@@ -1,0 +1,45 @@
+{
+  "id": "CO47570",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puebloviejo",
+    "en": "Puebloviejo",
+    "slug": "puebloviejo-co47570"
+  },
+  "code": {
+    "id": "CO47570",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO47",
+    "level": 1,
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-co47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.807",
+    "lon": "-74.301"
+  },
+  "metadata": {},
+  "source": {}
+}

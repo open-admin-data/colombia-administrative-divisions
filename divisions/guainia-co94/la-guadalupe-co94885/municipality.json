@@ -1,0 +1,45 @@
+{
+  "id": "CO94885",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Guadalupe",
+    "en": "La Guadalupe",
+    "slug": "la-guadalupe-co94885"
+  },
+  "code": {
+    "id": "CO94885",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO94",
+    "level": 1,
+    "name": {
+      "local": "Guainía",
+      "en": "Guainia",
+      "slug": "guainia-co94"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO94",
+      "level": 1,
+      "name": {
+        "local": "Guainía",
+        "en": "Guainia",
+        "slug": "guainia-co94"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.429",
+    "lon": "-67.058"
+  },
+  "metadata": {},
+  "source": {}
+}

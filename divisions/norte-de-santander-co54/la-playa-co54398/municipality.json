@@ -1,0 +1,45 @@
+{
+  "id": "CO54398",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Playa",
+    "en": "La Playa",
+    "slug": "la-playa-co54398"
+  },
+  "code": {
+    "id": "CO54398",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO54",
+    "level": 1,
+    "name": {
+      "local": "Norte de Santander",
+      "en": "Norte de Santander",
+      "slug": "norte-de-santander-co54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO54",
+      "level": 1,
+      "name": {
+        "local": "Norte de Santander",
+        "en": "Norte de Santander",
+        "slug": "norte-de-santander-co54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.264",
+    "lon": "-73.178"
+  },
+  "metadata": {},
+  "source": {}
+}

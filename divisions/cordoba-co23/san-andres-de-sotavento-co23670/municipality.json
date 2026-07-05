@@ -1,0 +1,45 @@
+{
+  "id": "CO23670",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Andrés de Sotavento",
+    "en": "San Andres de Sotavento",
+    "slug": "san-andres-de-sotavento-co23670"
+  },
+  "code": {
+    "id": "CO23670",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.132",
+    "lon": "-75.519"
+  },
+  "metadata": {},
+  "source": {}
+}

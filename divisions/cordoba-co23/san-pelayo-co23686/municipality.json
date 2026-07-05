@@ -1,0 +1,45 @@
+{
+  "id": "CO23686",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Pelayo",
+    "en": "San Pelayo",
+    "slug": "san-pelayo-co23686"
+  },
+  "code": {
+    "id": "CO23686",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.999",
+    "lon": "-75.92"
+  },
+  "metadata": {},
+  "source": {}
+}

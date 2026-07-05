@@ -1,0 +1,45 @@
+{
+  "id": "CO63001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Armenia",
+    "en": "Armenia",
+    "slug": "armenia-co63001"
+  },
+  "code": {
+    "id": "CO63001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO63",
+    "level": 1,
+    "name": {
+      "local": "Quindio",
+      "en": "Quindio",
+      "slug": "quindio-co63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.501",
+    "lon": "-75.724"
+  },
+  "metadata": {},
+  "source": {}
+}

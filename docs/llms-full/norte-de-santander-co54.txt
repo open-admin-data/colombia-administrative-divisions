@@ -1,0 +1,209 @@
+# Norte de Santander — Colombia Administrative Divisions
+
+> 40 municipalitys
+> Code: CO54
+> Coordinates: 8.051, -72.88
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Ábrego (Abrego)
+
+Code: CO54003, Coordinates: 8.033, -73.162
+
+
+### Arboledas
+
+Code: CO54051, Coordinates: 7.63, -72.834
+
+
+### Bochalema
+
+Code: CO54099, Coordinates: 7.646, -72.653
+
+
+### Bucarasica
+
+Code: CO54109, Coordinates: 8.086, -72.928
+
+
+### Cáchira (Cachira)
+
+Code: CO54128, Coordinates: 7.679, -73.175
+
+
+### Cácota (Cacota)
+
+Code: CO54125, Coordinates: 7.266, -72.655
+
+
+### Chinácota (Chinacota)
+
+Code: CO54172, Coordinates: 7.59, -72.584
+
+
+### Chitagá (Chitaga)
+
+Code: CO54174, Coordinates: 7.062, -72.549
+
+
+### Convención (Convencion)
+
+Code: CO54206, Coordinates: 8.87, -73.195
+
+
+### Cucutilla
+
+Code: CO54223, Coordinates: 7.501, -72.793
+
+
+### Durania
+
+Code: CO54239, Coordinates: 7.76, -72.675
+
+
+### El Carmen
+
+Code: CO54245, Coordinates: 5.812, -76.198
+
+
+### El Tarra
+
+Code: CO54250, Coordinates: 8.687, -73.021
+
+
+### El Zulia
+
+Code: CO54261, Coordinates: 8.104, -72.619
+
+
+### Gramalote
+
+Code: CO54313, Coordinates: 7.906, -72.813
+
+
+### Hacarí (Hacari)
+
+Code: CO54344, Coordinates: 8.365, -73.085
+
+
+### Herrán (Herran)
+
+Code: CO54347, Coordinates: 7.492, -72.487
+
+
+### La Esperanza
+
+Code: CO54385, Coordinates: 7.699, -73.389
+
+
+### La Playa
+
+Code: CO54398, Coordinates: 8.264, -73.178
+
+
+### Labateca
+
+Code: CO54377, Coordinates: 7.261, -72.524
+
+
+### Los Patios
+
+Code: CO54405, Coordinates: 7.761, -72.519
+
+
+### Lourdes
+
+Code: CO54418, Coordinates: 7.975, -72.848
+
+
+### Mutiscua
+
+Code: CO54480, Coordinates: 7.319, -72.769
+
+
+### Ocaña (Ocana)
+
+Code: CO54498, Coordinates: 8.234, -73.324
+
+
+### Pamplona
+
+Code: CO54518, Coordinates: 7.373, -72.666
+
+
+### Pamplonita
+
+Code: CO54520, Coordinates: 7.472, -72.626
+
+
+### Puerto Santander
+
+Code: CO54553, Coordinates: 8.324, -72.409
+
+
+### Ragonvalia
+
+Code: CO54599, Coordinates: 7.6, -72.499
+
+
+### Salazar
+
+Code: CO54660, Coordinates: 7.788, -72.856
+
+
+### San Calixto
+
+Code: CO54670, Coordinates: 8.443, -73.16
+
+
+### San Cayetano
+
+Code: CO54673, Coordinates: 7.851, -72.595
+
+
+### San José de Cúcuta (San Jose de Cucuta)
+
+Code: CO54001, Coordinates: 8.051, -72.88
+
+
+### Santiago
+
+Code: CO54680, Coordinates: 1.071, -76.984
+
+
+### Sardinata
+
+Code: CO54720, Coordinates: 8.278, -72.764
+
+
+### Silos
+
+Code: CO54743, Coordinates: 7.185, -72.795
+
+
+### Teorama
+
+Code: CO54800, Coordinates: 8.759, -73.149
+
+
+### Tibú (Tibu)
+
+Code: CO54810, Coordinates: 8.603, -72.785
+
+
+### Toledo
+
+Code: CO54820, Coordinates: 7.247, -72.35
+
+
+### Villa Caro
+
+Code: CO54871, Coordinates: 7.945, -72.983
+
+
+### Villa del Rosario
+
+Code: CO54874, Coordinates: 7.789, -72.475
+
+

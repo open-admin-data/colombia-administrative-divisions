@@ -1,0 +1,45 @@
+{
+  "id": "CO23586",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Purísima de la Concepción",
+    "en": "Purisima de la Concepcion",
+    "slug": "purisima-de-la-concepcion-co23586"
+  },
+  "code": {
+    "id": "CO23586",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.63",
+    "lon": "-75.61"
+  },
+  "metadata": {},
+  "source": {}
+}

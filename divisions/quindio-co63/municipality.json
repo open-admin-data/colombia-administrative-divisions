@@ -1,0 +1,542 @@
+[
+  {
+    "id": "CO63001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Armenia",
+      "en": "Armenia",
+      "slug": "armenia-co63001"
+    },
+    "code": {
+      "id": "CO63001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.501",
+      "lon": "-75.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63111",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buenavista",
+      "en": "Buenavista",
+      "slug": "buenavista-co63111"
+    },
+    "code": {
+      "id": "CO63111",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.334",
+      "lon": "-74.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63130",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Calarcá",
+      "en": "Calarca",
+      "slug": "calarca-co63130"
+    },
+    "code": {
+      "id": "CO63130",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.454",
+      "lon": "-75.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63190",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Circasia",
+      "en": "Circasia",
+      "slug": "circasia-co63190"
+    },
+    "code": {
+      "id": "CO63190",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.587",
+      "lon": "-75.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63212",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co63212"
+    },
+    "code": {
+      "id": "CO63212",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.793",
+      "lon": "-77.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63272",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Filandia",
+      "en": "Filandia",
+      "slug": "filandia-co63272"
+    },
+    "code": {
+      "id": "CO63272",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.667",
+      "lon": "-75.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63302",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Génova",
+      "en": "Genova",
+      "slug": "genova-co63302"
+    },
+    "code": {
+      "id": "CO63302",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.187",
+      "lon": "-75.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63401",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Tebaida",
+      "en": "La Tebaida",
+      "slug": "la-tebaida-co63401"
+    },
+    "code": {
+      "id": "CO63401",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.437",
+      "lon": "-75.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63470",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Montenegro",
+      "en": "Montenegro",
+      "slug": "montenegro-co63470"
+    },
+    "code": {
+      "id": "CO63470",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.536",
+      "lon": "-75.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63548",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pijao",
+      "en": "Pijao",
+      "slug": "pijao-co63548"
+    },
+    "code": {
+      "id": "CO63548",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.308",
+      "lon": "-75.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63594",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quimbaya",
+      "en": "Quimbaya",
+      "slug": "quimbaya-co63594"
+    },
+    "code": {
+      "id": "CO63594",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.597",
+      "lon": "-75.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO63690",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Salento",
+      "en": "Salento",
+      "slug": "salento-co63690"
+    },
+    "code": {
+      "id": "CO63690",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO63",
+      "level": 1,
+      "name": {
+        "local": "Quindio",
+        "en": "Quindio",
+        "slug": "quindio-co63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO63",
+        "level": 1,
+        "name": {
+          "local": "Quindio",
+          "en": "Quindio",
+          "slug": "quindio-co63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.616",
+      "lon": "-75.525"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,116 @@
+# Colombia Administrative Divisions
+
+> Open dataset of Colombia's administrative hierarchy:
+> 33 departments, 1,122 municipalitys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total departments: 33
+- Total municipalitys: 1,122
+- Coordinates: included (all levels)
+- Last updated: 2026-07-05
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All departments (JSON)](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/data/all-department.json)
+- [All municipalitys (JSON)](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/data/all-municipality.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/data/schema.json)
+
+## Browse by Department
+
+- [Amazonas](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/amazonas-co91/) — 11 municipalitys
+- [Antioquia](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/antioquia-co05/) — 125 municipalitys
+- [Arauca](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/arauca-co81/) — 7 municipalitys
+- [Archipielago de San Andres, Providencia y Santa Catalina](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/archipielago-de-san-andres-providencia-y-santa-catalina-co88/) — 2 municipalitys
+- [Atlantico](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/atlantico-co08/) — 23 municipalitys
+- [Bogota, D.C.](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/bogota-d-c-co11/) — 1 municipalitys
+- [Bolivar](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/bolivar-co13/) — 46 municipalitys
+- [Boyaca](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/boyaca-co15/) — 123 municipalitys
+- [Caldas](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/caldas-co17/) — 27 municipalitys
+- [Caqueta](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/caqueta-co18/) — 16 municipalitys
+- [Casanare](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/casanare-co85/) — 19 municipalitys
+- [Cauca](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/cauca-co19/) — 42 municipalitys
+- [Cesar](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/cesar-co20/) — 25 municipalitys
+- [Choco](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/choco-co27/) — 30 municipalitys
+- [Cordoba](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/cordoba-co23/) — 30 municipalitys
+- [Cundinamarca](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/cundinamarca-co25/) — 116 municipalitys
+- [Guainia](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/guainia-co94/) — 9 municipalitys
+- [Guaviare](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/guaviare-co95/) — 4 municipalitys
+- [Huila](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/huila-co41/) — 37 municipalitys
+- [La Guajira](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/la-guajira-co44/) — 15 municipalitys
+- [Magdalena](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/magdalena-co47/) — 30 municipalitys
+- [Meta](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/meta-co50/) — 29 municipalitys
+- [Narino](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/narino-co52/) — 64 municipalitys
+- [Norte de Santander](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/norte-de-santander-co54/) — 40 municipalitys
+- [Putumayo](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/putumayo-co86/) — 13 municipalitys
+- [Quindio](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/quindio-co63/) — 12 municipalitys
+- [Risaralda](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/risaralda-co66/) — 14 municipalitys
+- [Santander](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/santander-co68/) — 87 municipalitys
+- [Sucre](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/sucre-co70/) — 26 municipalitys
+- [Tolima](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/tolima-co73/) — 47 municipalitys
+- [Valle del Cauca](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/valle-del-cauca-co76/) — 42 municipalitys
+- [Vaupes](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/vaupes-co97/) — 6 municipalitys
+- [Vichada](https://github.com/open-admin-data/colombia-administrative-divisions/tree/main/divisions/vichada-co99/) — 4 municipalitys
+
+## Per-Department Full Data
+
+- [Amazonas](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/amazonas-co91.txt)
+- [Antioquia](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/antioquia-co05.txt)
+- [Arauca](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/arauca-co81.txt)
+- [Archipielago de San Andres, Providencia y Santa Catalina](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/archipielago-de-san-andres-providencia-y-santa-catalina-co88.txt)
+- [Atlantico](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/atlantico-co08.txt)
+- [Bogota, D.C.](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/bogota-d-c-co11.txt)
+- [Bolivar](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/bolivar-co13.txt)
+- [Boyaca](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/boyaca-co15.txt)
+- [Caldas](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/caldas-co17.txt)
+- [Caqueta](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/caqueta-co18.txt)
+- [Casanare](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/casanare-co85.txt)
+- [Cauca](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/cauca-co19.txt)
+- [Cesar](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/cesar-co20.txt)
+- [Choco](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/choco-co27.txt)
+- [Cordoba](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/cordoba-co23.txt)
+- [Cundinamarca](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/cundinamarca-co25.txt)
+- [Guainia](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/guainia-co94.txt)
+- [Guaviare](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/guaviare-co95.txt)
+- [Huila](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/huila-co41.txt)
+- [La Guajira](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/la-guajira-co44.txt)
+- [Magdalena](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/magdalena-co47.txt)
+- [Meta](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/meta-co50.txt)
+- [Narino](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/narino-co52.txt)
+- [Norte de Santander](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/norte-de-santander-co54.txt)
+- [Putumayo](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/putumayo-co86.txt)
+- [Quindio](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/quindio-co63.txt)
+- [Risaralda](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/risaralda-co66.txt)
+- [Santander](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/santander-co68.txt)
+- [Sucre](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/sucre-co70.txt)
+- [Tolima](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/tolima-co73.txt)
+- [Valle del Cauca](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/valle-del-cauca-co76.txt)
+- [Vaupes](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/vaupes-co97.txt)
+- [Vichada](https://raw.githubusercontent.com/open-admin-data/colombia-administrative-divisions/main/docs/llms-full/vichada-co99.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (department), 2 (municipality)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Colombia Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/colombia-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

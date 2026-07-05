@@ -1,0 +1,45 @@
+{
+  "id": "CO18860",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Valparaíso",
+    "en": "Valparaiso",
+    "slug": "valparaiso-co18860"
+  },
+  "code": {
+    "id": "CO18860",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO18",
+    "level": 1,
+    "name": {
+      "local": "Caquetá",
+      "en": "Caqueta",
+      "slug": "caqueta-co18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.136",
+    "lon": "-75.701"
+  },
+  "metadata": {},
+  "source": {}
+}

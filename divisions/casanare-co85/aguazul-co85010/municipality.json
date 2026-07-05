@@ -1,0 +1,45 @@
+{
+  "id": "CO85010",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Aguazul",
+    "en": "Aguazul",
+    "slug": "aguazul-co85010"
+  },
+  "code": {
+    "id": "CO85010",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO85",
+    "level": 1,
+    "name": {
+      "local": "Casanare",
+      "en": "Casanare",
+      "slug": "casanare-co85"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.095",
+    "lon": "-72.494"
+  },
+  "metadata": {},
+  "source": {}
+}

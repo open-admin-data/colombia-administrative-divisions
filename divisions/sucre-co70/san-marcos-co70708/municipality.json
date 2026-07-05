@@ -1,0 +1,45 @@
+{
+  "id": "CO70708",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Marcos",
+    "en": "San Marcos",
+    "slug": "san-marcos-co70708"
+  },
+  "code": {
+    "id": "CO70708",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO70",
+    "level": 1,
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-co70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO70",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-co70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.598",
+    "lon": "-75.197"
+  },
+  "metadata": {},
+  "source": {}
+}

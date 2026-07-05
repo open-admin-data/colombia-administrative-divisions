@@ -1,0 +1,45 @@
+{
+  "id": "CO68271",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Florián",
+    "en": "Florian",
+    "slug": "florian-co68271"
+  },
+  "code": {
+    "id": "CO68271",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.808",
+    "lon": "-73.963"
+  },
+  "metadata": {},
+  "source": {}
+}

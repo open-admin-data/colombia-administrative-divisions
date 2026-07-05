@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "CO20011",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aguachica",
+      "en": "Aguachica",
+      "slug": "aguachica-co20011"
+    },
+    "code": {
+      "id": "CO20011",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.24",
+      "lon": "-73.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20013",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agustín Codazzi",
+      "en": "Agustin Codazzi",
+      "slug": "agustin-codazzi-co20013"
+    },
+    "code": {
+      "id": "CO20013",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.926",
+      "lon": "-73.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20032",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Astrea",
+      "en": "Astrea",
+      "slug": "astrea-co20032"
+    },
+    "code": {
+      "id": "CO20032",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.523",
+      "lon": "-73.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20045",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Becerril",
+      "en": "Becerril",
+      "slug": "becerril-co20045"
+    },
+    "code": {
+      "id": "CO20045",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.517",
+      "lon": "-73.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20060",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bosconia",
+      "en": "Bosconia",
+      "slug": "bosconia-co20060"
+    },
+    "code": {
+      "id": "CO20060",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.913",
+      "lon": "-73.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20175",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chimichagua",
+      "en": "Chimichagua",
+      "slug": "chimichagua-co20175"
+    },
+    "code": {
+      "id": "CO20175",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.226",
+      "lon": "-73.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20178",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chiriguaná",
+      "en": "Chiriguana",
+      "slug": "chiriguana-co20178"
+    },
+    "code": {
+      "id": "CO20178",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.409",
+      "lon": "-73.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20228",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Curumaní",
+      "en": "Curumani",
+      "slug": "curumani-co20228"
+    },
+    "code": {
+      "id": "CO20228",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.244",
+      "lon": "-73.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20238",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Copey",
+      "en": "El Copey",
+      "slug": "el-copey-co20238"
+    },
+    "code": {
+      "id": "CO20238",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.228",
+      "lon": "-73.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20250",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Paso",
+      "en": "El Paso",
+      "slug": "el-paso-co20250"
+    },
+    "code": {
+      "id": "CO20250",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "-73.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20295",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gamarra",
+      "en": "Gamarra",
+      "slug": "gamarra-co20295"
+    },
+    "code": {
+      "id": "CO20295",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.333",
+      "lon": "-73.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20310",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "González",
+      "en": "Gonzalez",
+      "slug": "gonzalez-co20310"
+    },
+    "code": {
+      "id": "CO20310",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.395",
+      "lon": "-73.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20383",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Gloria",
+      "en": "La Gloria",
+      "slug": "la-gloria-co20383"
+    },
+    "code": {
+      "id": "CO20383",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.667",
+      "lon": "-73.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20400",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Jagua de Ibirico",
+      "en": "La Jagua de Ibirico",
+      "slug": "la-jagua-de-ibirico-co20400"
+    },
+    "code": {
+      "id": "CO20400",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.573",
+      "lon": "-73.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20621",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Paz",
+      "en": "La Paz",
+      "slug": "la-paz-co20621"
+    },
+    "code": {
+      "id": "CO20621",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.235",
+      "lon": "-73.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20443",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Manaure Balcón del Cesar",
+      "en": "Manaure Balcon del Cesar",
+      "slug": "manaure-balcon-del-cesar-co20443"
+    },
+    "code": {
+      "id": "CO20443",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.394",
+      "lon": "-72.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20517",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pailitas",
+      "en": "Pailitas",
+      "slug": "pailitas-co20517"
+    },
+    "code": {
+      "id": "CO20517",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.92",
+      "lon": "-73.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20550",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pelaya",
+      "en": "Pelaya",
+      "slug": "pelaya-co20550"
+    },
+    "code": {
+      "id": "CO20550",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.77",
+      "lon": "-73.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20570",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pueblo Bello",
+      "en": "Pueblo Bello",
+      "slug": "pueblo-bello-co20570"
+    },
+    "code": {
+      "id": "CO20570",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.463",
+      "lon": "-73.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20614",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Río de Oro",
+      "en": "Rio de Oro",
+      "slug": "rio-de-oro-co20614"
+    },
+    "code": {
+      "id": "CO20614",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.191",
+      "lon": "-73.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20710",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Alberto",
+      "en": "San Alberto",
+      "slug": "san-alberto-co20710"
+    },
+    "code": {
+      "id": "CO20710",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.818",
+      "lon": "-73.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20750",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Diego",
+      "en": "San Diego",
+      "slug": "san-diego-co20750"
+    },
+    "code": {
+      "id": "CO20750",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.103",
+      "lon": "-73.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20770",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Martín",
+      "en": "San Martin",
+      "slug": "san-martin-co20770"
+    },
+    "code": {
+      "id": "CO20770",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.523",
+      "lon": "-72.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20787",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tamalameque",
+      "en": "Tamalameque",
+      "slug": "tamalameque-co20787"
+    },
+    "code": {
+      "id": "CO20787",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.898",
+      "lon": "-73.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO20001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valledupar",
+      "en": "Valledupar",
+      "slug": "valledupar-co20001"
+    },
+    "code": {
+      "id": "CO20001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO20",
+        "level": 1,
+        "name": {
+          "local": "Cesar",
+          "en": "Cesar",
+          "slug": "cesar-co20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.313",
+      "lon": "-73.446"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

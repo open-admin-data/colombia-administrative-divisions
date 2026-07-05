@@ -1,0 +1,45 @@
+{
+  "id": "CO17867",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Victoria",
+    "en": "Victoria",
+    "slug": "victoria-co17867"
+  },
+  "code": {
+    "id": "CO17867",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO17",
+    "level": 1,
+    "name": {
+      "local": "Caldas",
+      "en": "Caldas",
+      "slug": "caldas-co17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.444",
+    "lon": "-74.814"
+  },
+  "metadata": {},
+  "source": {}
+}

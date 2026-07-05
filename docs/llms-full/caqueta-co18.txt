@@ -1,0 +1,89 @@
+# Caqueta — Colombia Administrative Divisions
+
+> 16 municipalitys
+> Code: CO18
+> Coordinates: 0.845, -73.774
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Albania
+
+Code: CO18029, Coordinates: 5.791, -73.829
+
+
+### Belén de los Andaquíes (Belen de los Andaquies)
+
+Code: CO18094, Coordinates: 1.459, -75.847
+
+
+### Cartagena del Chairá (Cartagena del Chaira)
+
+Code: CO18150, Coordinates: 0.684, -74.226
+
+
+### Curillo
+
+Code: CO18205, Coordinates: 1.046, -75.948
+
+
+### El Doncello
+
+Code: CO18247, Coordinates: 1.721, -75.159
+
+
+### El Paujíl (El Paujil)
+
+Code: CO18256, Coordinates: 1.63, -75.222
+
+
+### Florencia
+
+Code: CO18001, Coordinates: 1.696, -77.092
+
+
+### La Montañita (La Montanita)
+
+Code: CO18410, Coordinates: 1.309, -75.219
+
+
+### Milán (Milan)
+
+Code: CO18460, Coordinates: 1.119, -75.288
+
+
+### Morelia
+
+Code: CO18479, Coordinates: 1.407, -75.687
+
+
+### Puerto Rico
+
+Code: CO18592, Coordinates: 2.715, -73.214
+
+
+### San José del Fragua (San Jose del Fragua)
+
+Code: CO18610, Coordinates: 1.305, -76.125
+
+
+### San Vicente del Caguán (San Vicente del Caguan)
+
+Code: CO18753, Coordinates: 1.474, -74.152
+
+
+### Solano
+
+Code: CO18756, Coordinates: 0.404, -73.428
+
+
+### Solita
+
+Code: CO18785, Coordinates: 0.892, -75.621
+
+
+### Valparaíso (Valparaiso)
+
+Code: CO18860, Coordinates: 1.136, -75.701
+
+

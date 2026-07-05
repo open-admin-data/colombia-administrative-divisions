@@ -1,0 +1,45 @@
+{
+  "id": "CO08421",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Luruaco",
+    "en": "Luruaco",
+    "slug": "luruaco-co08421"
+  },
+  "code": {
+    "id": "CO08421",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.638",
+    "lon": "-75.148"
+  },
+  "metadata": {},
+  "source": {}
+}

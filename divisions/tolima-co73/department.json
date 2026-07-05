@@ -1,0 +1,33 @@
+{
+  "id": "CO73",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tolima",
+    "en": "Tolima",
+    "slug": "tolima-co73"
+  },
+  "code": {
+    "id": "CO73",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 47
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.1",
+    "lon": "-75.235"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/tolima-co73/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

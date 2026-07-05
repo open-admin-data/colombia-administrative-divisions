@@ -1,0 +1,45 @@
+{
+  "id": "CO25001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Agua de Dios",
+    "en": "Agua de Dios",
+    "slug": "agua-de-dios-co25001"
+  },
+  "code": {
+    "id": "CO25001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO25",
+    "level": 1,
+    "name": {
+      "local": "Cundinamarca",
+      "en": "Cundinamarca",
+      "slug": "cundinamarca-co25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO25",
+      "level": 1,
+      "name": {
+        "local": "Cundinamarca",
+        "en": "Cundinamarca",
+        "slug": "cundinamarca-co25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.382",
+    "lon": "-74.667"
+  },
+  "metadata": {},
+  "source": {}
+}

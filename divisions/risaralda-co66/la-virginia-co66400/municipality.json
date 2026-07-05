@@ -1,0 +1,45 @@
+{
+  "id": "CO66400",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Virginia",
+    "en": "La Virginia",
+    "slug": "la-virginia-co66400"
+  },
+  "code": {
+    "id": "CO66400",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO66",
+    "level": 1,
+    "name": {
+      "local": "Risaralda",
+      "en": "Risaralda",
+      "slug": "risaralda-co66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO66",
+      "level": 1,
+      "name": {
+        "local": "Risaralda",
+        "en": "Risaralda",
+        "slug": "risaralda-co66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.907",
+    "lon": "-75.872"
+  },
+  "metadata": {},
+  "source": {}
+}

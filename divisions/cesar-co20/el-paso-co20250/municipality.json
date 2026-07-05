@@ -1,0 +1,45 @@
+{
+  "id": "CO20250",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Paso",
+    "en": "El Paso",
+    "slug": "el-paso-co20250"
+  },
+  "code": {
+    "id": "CO20250",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.684",
+    "lon": "-73.685"
+  },
+  "metadata": {},
+  "source": {}
+}

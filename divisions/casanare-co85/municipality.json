@@ -1,0 +1,857 @@
+[
+  {
+    "id": "CO85010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aguazul",
+      "en": "Aguazul",
+      "slug": "aguazul-co85010"
+    },
+    "code": {
+      "id": "CO85010",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.095",
+      "lon": "-72.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chámeza",
+      "en": "Chameza",
+      "slug": "chameza-co85015"
+    },
+    "code": {
+      "id": "CO85015",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.225",
+      "lon": "-72.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85125",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Hato Corozal",
+      "en": "Hato Corozal",
+      "slug": "hato-corozal-co85125"
+    },
+    "code": {
+      "id": "CO85125",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.084",
+      "lon": "-70.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85136",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Salina",
+      "en": "La Salina",
+      "slug": "la-salina-co85136"
+    },
+    "code": {
+      "id": "CO85136",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.206",
+      "lon": "-72.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85139",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Maní",
+      "en": "Mani",
+      "slug": "mani-co85139"
+    },
+    "code": {
+      "id": "CO85139",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.722",
+      "lon": "-72.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85162",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Monterrey",
+      "en": "Monterrey",
+      "slug": "monterrey-co85162"
+    },
+    "code": {
+      "id": "CO85162",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.81",
+      "lon": "-72.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85225",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nunchía",
+      "en": "Nunchia",
+      "slug": "nunchia-co85225"
+    },
+    "code": {
+      "id": "CO85225",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.491",
+      "lon": "-72.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85230",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Orocué",
+      "en": "Orocue",
+      "slug": "orocue-co85230"
+    },
+    "code": {
+      "id": "CO85230",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.976",
+      "lon": "-71.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85250",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paz de Ariporo",
+      "en": "Paz de Ariporo",
+      "slug": "paz-de-ariporo-co85250"
+    },
+    "code": {
+      "id": "CO85250",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.786",
+      "lon": "-71.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85263",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pore",
+      "en": "Pore",
+      "slug": "pore-co85263"
+    },
+    "code": {
+      "id": "CO85263",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.646",
+      "lon": "-71.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85279",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Recetor",
+      "en": "Recetor",
+      "slug": "recetor-co85279"
+    },
+    "code": {
+      "id": "CO85279",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.271",
+      "lon": "-72.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85300",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sabanalarga",
+      "en": "Sabanalarga",
+      "slug": "sabanalarga-co85300"
+    },
+    "code": {
+      "id": "CO85300",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.826",
+      "lon": "-72.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85315",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sácama",
+      "en": "Sacama",
+      "slug": "sacama-co85315"
+    },
+    "code": {
+      "id": "CO85315",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.048",
+      "lon": "-72.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85325",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Luis de Palenque",
+      "en": "San Luis de Palenque",
+      "slug": "san-luis-de-palenque-co85325"
+    },
+    "code": {
+      "id": "CO85325",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.244",
+      "lon": "-71.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85400",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Támara",
+      "en": "Tamara",
+      "slug": "tamara-co85400"
+    },
+    "code": {
+      "id": "CO85400",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.887",
+      "lon": "-72.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85410",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tauramena",
+      "en": "Tauramena",
+      "slug": "tauramena-co85410"
+    },
+    "code": {
+      "id": "CO85410",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.645",
+      "lon": "-72.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85430",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Trinidad",
+      "en": "Trinidad",
+      "slug": "trinidad-co85430"
+    },
+    "code": {
+      "id": "CO85430",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.423",
+      "lon": "-71.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85440",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villanueva",
+      "en": "Villanueva",
+      "slug": "villanueva-co85440"
+    },
+    "code": {
+      "id": "CO85440",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.487",
+      "lon": "-72.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO85001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yopal",
+      "en": "Yopal",
+      "slug": "yopal-co85001"
+    },
+    "code": {
+      "id": "CO85001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO85",
+      "level": 1,
+      "name": {
+        "local": "Casanare",
+        "en": "Casanare",
+        "slug": "casanare-co85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO85",
+        "level": 1,
+        "name": {
+          "local": "Casanare",
+          "en": "Casanare",
+          "slug": "casanare-co85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.216",
+      "lon": "-72.26"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

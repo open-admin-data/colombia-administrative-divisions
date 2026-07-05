@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "CO27006",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Acandí",
+      "en": "Acandi",
+      "slug": "acandi-co27006"
+    },
+    "code": {
+      "id": "CO27006",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.471",
+      "lon": "-77.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Alto Baudó",
+      "en": "Alto Baudo",
+      "slug": "alto-baudo-co27025"
+    },
+    "code": {
+      "id": "CO27025",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27050",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Atrato",
+      "en": "Atrato",
+      "slug": "atrato-co27050"
+    },
+    "code": {
+      "id": "CO27050",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27073",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bagadó",
+      "en": "Bagado",
+      "slug": "bagado-co27073"
+    },
+    "code": {
+      "id": "CO27073",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.491",
+      "lon": "-76.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27075",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bahía Solano",
+      "en": "Bahia Solano",
+      "slug": "bahia-solano-co27075"
+    },
+    "code": {
+      "id": "CO27075",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27077",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bajo Baudó",
+      "en": "Bajo Baudo",
+      "slug": "bajo-baudo-co27077"
+    },
+    "code": {
+      "id": "CO27077",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27099",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bojayá",
+      "en": "Bojaya",
+      "slug": "bojaya-co27099"
+    },
+    "code": {
+      "id": "CO27099",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27150",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carmen del Darién",
+      "en": "Carmen del Darien",
+      "slug": "carmen-del-darien-co27150"
+    },
+    "code": {
+      "id": "CO27150",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27160",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cértegui",
+      "en": "Certegui",
+      "slug": "certegui-co27160"
+    },
+    "code": {
+      "id": "CO27160",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.404",
+      "lon": "-76.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27205",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Condoto",
+      "en": "Condoto",
+      "slug": "condoto-co27205"
+    },
+    "code": {
+      "id": "CO27205",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.082",
+      "lon": "-76.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27135",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Cantón del San Pablo",
+      "en": "El Canton del San Pablo",
+      "slug": "el-canton-del-san-pablo-co27135"
+    },
+    "code": {
+      "id": "CO27135",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27245",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Carmen de Atrato",
+      "en": "El Carmen de Atrato",
+      "slug": "el-carmen-de-atrato-co27245"
+    },
+    "code": {
+      "id": "CO27245",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27250",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Litoral del San Juan",
+      "en": "El Litoral del San Juan",
+      "slug": "el-litoral-del-san-juan-co27250"
+    },
+    "code": {
+      "id": "CO27250",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27361",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Istmina",
+      "en": "Istmina",
+      "slug": "istmina-co27361"
+    },
+    "code": {
+      "id": "CO27361",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.773",
+      "lon": "-76.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27372",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Juradó",
+      "en": "Jurado",
+      "slug": "jurado-co27372"
+    },
+    "code": {
+      "id": "CO27372",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.977",
+      "lon": "-77.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27413",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lloró",
+      "en": "Lloro",
+      "slug": "lloro-co27413"
+    },
+    "code": {
+      "id": "CO27413",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.557",
+      "lon": "-76.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27425",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Medio Atrato",
+      "en": "Medio Atrato",
+      "slug": "medio-atrato-co27425"
+    },
+    "code": {
+      "id": "CO27425",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27430",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Medio Baudó",
+      "en": "Medio Baudo",
+      "slug": "medio-baudo-co27430"
+    },
+    "code": {
+      "id": "CO27430",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27450",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Medio San Juan",
+      "en": "Medio San Juan",
+      "slug": "medio-san-juan-co27450"
+    },
+    "code": {
+      "id": "CO27450",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27491",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nóvita",
+      "en": "Novita",
+      "slug": "novita-co27491"
+    },
+    "code": {
+      "id": "CO27491",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.853",
+      "lon": "-76.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27495",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nuquí",
+      "en": "Nuqui",
+      "slug": "nuqui-co27495"
+    },
+    "code": {
+      "id": "CO27495",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.719",
+      "lon": "-77.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quibdó",
+      "en": "Quibdo",
+      "slug": "quibdo-co27001"
+    },
+    "code": {
+      "id": "CO27001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.967",
+      "lon": "-76.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27580",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Río Iró",
+      "en": "Rio Iro",
+      "slug": "rio-iro-co27580"
+    },
+    "code": {
+      "id": "CO27580",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27600",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Río Quito",
+      "en": "Rio Quito",
+      "slug": "rio-quito-co27600"
+    },
+    "code": {
+      "id": "CO27600",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27615",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Riosucio",
+      "en": "Riosucio",
+      "slug": "riosucio-co27615"
+    },
+    "code": {
+      "id": "CO27615",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.337",
+      "lon": "-77.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27660",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José del Palmar",
+      "en": "San Jose del Palmar",
+      "slug": "san-jose-del-palmar-co27660"
+    },
+    "code": {
+      "id": "CO27660",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.97",
+      "lon": "-76.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27745",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sipí",
+      "en": "Sipi",
+      "slug": "sipi-co27745"
+    },
+    "code": {
+      "id": "CO27745",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.589",
+      "lon": "-76.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27787",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tadó",
+      "en": "Tado",
+      "slug": "tado-co27787"
+    },
+    "code": {
+      "id": "CO27787",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.262",
+      "lon": "-76.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27800",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Unguía",
+      "en": "Unguia",
+      "slug": "unguia-co27800"
+    },
+    "code": {
+      "id": "CO27800",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.107",
+      "lon": "-77.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO27810",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Unión Panamericana",
+      "en": "Union Panamericana",
+      "slug": "union-panamericana-co27810"
+    },
+    "code": {
+      "id": "CO27810",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO27",
+        "level": 1,
+        "name": {
+          "local": "Chocó",
+          "en": "Choco",
+          "slug": "choco-co27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.215",
+      "lon": "-77.178"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

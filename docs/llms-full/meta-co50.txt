@@ -1,0 +1,154 @@
+# Meta — Colombia Administrative Divisions
+
+> 29 municipalitys
+> Code: CO50
+> Coordinates: 3.231, -73.139
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Acacías (Acacias)
+
+Code: CO50006, Coordinates: 3.988, -73.717
+
+
+### Barranca de Upía (Barranca de Upia)
+
+Code: CO50110, Coordinates: 4.461, -72.978
+
+
+### Cabuyaro
+
+Code: CO50124, Coordinates: 4.333, -72.941
+
+
+### Castilla la Nueva
+
+Code: CO50150, Coordinates: 3.822, -73.545
+
+
+### Cubarral
+
+Code: CO50223, Coordinates: 3.814, -74.106
+
+
+### Cumaral
+
+Code: CO50226, Coordinates: 4.22, -73.284
+
+
+### El Calvario
+
+Code: CO50245, Coordinates: 4.354, -73.707
+
+
+### El Castillo
+
+Code: CO50251, Coordinates: 3.602, -73.9
+
+
+### El Dorado
+
+Code: CO50270, Coordinates: 3.707, -73.844
+
+
+### Fuente de Oro
+
+Code: CO50287, Coordinates: 3.383, -73.58
+
+
+### Granada
+
+Code: CO50313, Coordinates: 3.492, -73.752
+
+
+### Guamal
+
+Code: CO50318, Coordinates: 3.951, -73.934
+
+
+### La Macarena
+
+Code: CO50350, Coordinates: 2.323, -74.102
+
+
+### Lejanías (Lejanias)
+
+Code: CO50400, Coordinates: 3.583, -74.064
+
+
+### Mapiripán (Mapiripan)
+
+Code: CO50325, Coordinates: 3.178, -72.159
+
+
+### Mesetas
+
+Code: CO50330, Coordinates: 3.059, -74.091
+
+
+### Puerto Concordia
+
+Code: CO50450, Coordinates: 2.802, -72.686
+
+
+### Puerto Gaitán (Puerto Gaitan)
+
+Code: CO50568, Coordinates: 3.691, -71.89
+
+
+### Puerto Lleras
+
+Code: CO50577, Coordinates: 3.221, -73.161
+
+
+### Puerto López (Puerto Lopez)
+
+Code: CO50573, Coordinates: 3.966, -72.6
+
+
+### Puerto Rico
+
+Code: CO50590, Coordinates: 2.715, -73.214
+
+
+### Restrepo
+
+Code: CO50606, Coordinates: 3.79, -76.547
+
+
+### San Carlos de Guaroa
+
+Code: CO50680, Coordinates: 3.844, -73.254
+
+
+### San Juan de Arama
+
+Code: CO50683, Coordinates: 3.274, -73.786
+
+
+### San Juanito
+
+Code: CO50686, Coordinates: 4.463, -73.66
+
+
+### San Martín (San Martin)
+
+Code: CO50689, Coordinates: 3.523, -72.92
+
+
+### Uribe
+
+Code: CO50370, Coordinates: 2.996, -74.359
+
+
+### Villavicencio
+
+Code: CO50001, Coordinates: 4.13, -73.538
+
+
+### Vistahermosa
+
+Code: CO50711, Coordinates: 2.721, -73.541
+
+

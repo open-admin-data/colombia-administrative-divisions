@@ -1,0 +1,54 @@
+# Guainia — Colombia Administrative Divisions
+
+> 9 municipalitys
+> Code: CO94
+> Coordinates: 2.58, -69.143
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Barrancominas
+
+Code: CO94343, Coordinates: 2.58, -69.143
+
+
+### Cacahual
+
+Code: CO94886, Coordinates: 3.4, -67.625
+
+
+### Inírida (Inirida)
+
+Code: CO94001, Coordinates: 3.271, -68.547
+
+
+### La Guadalupe
+
+Code: CO94885, Coordinates: 1.429, -67.058
+
+
+### Mapiripana
+
+Code: CO94663, Coordinates: 2.698, -70.377
+
+
+### Morichal
+
+Code: CO94888, Coordinates: 2.58, -69.143
+
+
+### Pana Pana
+
+Code: CO94887, Coordinates: 2.58, -69.143
+
+
+### Puerto Colombia
+
+Code: CO94884, Coordinates: 2.483, -68.311
+
+
+### San Felipe
+
+Code: CO94883, Coordinates: 2.098, -67.383
+
+

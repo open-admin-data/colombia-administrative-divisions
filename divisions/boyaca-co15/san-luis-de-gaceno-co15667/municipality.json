@@ -1,0 +1,45 @@
+{
+  "id": "CO15667",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Luis de Gaceno",
+    "en": "San Luis de Gaceno",
+    "slug": "san-luis-de-gaceno-co15667"
+  },
+  "code": {
+    "id": "CO15667",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.82",
+    "lon": "-73.126"
+  },
+  "metadata": {},
+  "source": {}
+}

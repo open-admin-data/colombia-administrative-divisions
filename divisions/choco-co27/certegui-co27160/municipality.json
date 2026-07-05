@@ -1,0 +1,45 @@
+{
+  "id": "CO27160",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cértegui",
+    "en": "Certegui",
+    "slug": "certegui-co27160"
+  },
+  "code": {
+    "id": "CO27160",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO27",
+    "level": 1,
+    "name": {
+      "local": "Chocó",
+      "en": "Choco",
+      "slug": "choco-co27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO27",
+      "level": 1,
+      "name": {
+        "local": "Chocó",
+        "en": "Choco",
+        "slug": "choco-co27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.404",
+    "lon": "-76.522"
+  },
+  "metadata": {},
+  "source": {}
+}

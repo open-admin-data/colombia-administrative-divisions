@@ -1,0 +1,45 @@
+{
+  "id": "CO50568",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Gaitán",
+    "en": "Puerto Gaitan",
+    "slug": "puerto-gaitan-co50568"
+  },
+  "code": {
+    "id": "CO50568",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO50",
+    "level": 1,
+    "name": {
+      "local": "Meta",
+      "en": "Meta",
+      "slug": "meta-co50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.691",
+    "lon": "-71.89"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "CO52",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Nariño",
+    "en": "Narino",
+    "slug": "narino-co52"
+  },
+  "code": {
+    "id": "CO52",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 64
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.503",
+    "lon": "-77.98"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/narino-co52/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

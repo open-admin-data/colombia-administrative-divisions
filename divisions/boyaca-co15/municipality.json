@@ -1,0 +1,5537 @@
+[
+  {
+    "id": "CO15022",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Almeida",
+      "en": "Almeida",
+      "slug": "almeida-co15022"
+    },
+    "code": {
+      "id": "CO15022",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.961",
+      "lon": "-73.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15047",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aquitania",
+      "en": "Aquitania",
+      "slug": "aquitania-co15047"
+    },
+    "code": {
+      "id": "CO15047",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.438",
+      "lon": "-72.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15051",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arcabuco",
+      "en": "Arcabuco",
+      "slug": "arcabuco-co15051"
+    },
+    "code": {
+      "id": "CO15051",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.751",
+      "lon": "-73.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15087",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Belén",
+      "en": "Belen",
+      "slug": "belen-co15087"
+    },
+    "code": {
+      "id": "CO15087",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.597",
+      "lon": "-77.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15090",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Berbeo",
+      "en": "Berbeo",
+      "slug": "berbeo-co15090"
+    },
+    "code": {
+      "id": "CO15090",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.22",
+      "lon": "-73.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15092",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Betéitiva",
+      "en": "Beteitiva",
+      "slug": "beteitiva-co15092"
+    },
+    "code": {
+      "id": "CO15092",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.92",
+      "lon": "-72.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15097",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Boavita",
+      "en": "Boavita",
+      "slug": "boavita-co15097"
+    },
+    "code": {
+      "id": "CO15097",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.338",
+      "lon": "-72.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15104",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15104"
+    },
+    "code": {
+      "id": "CO15104",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.438",
+      "lon": "-73.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15106",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Briceño",
+      "en": "Briceno",
+      "slug": "briceno-co15106"
+    },
+    "code": {
+      "id": "CO15106",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.099",
+      "lon": "-75.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15109",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buenavista",
+      "en": "Buenavista",
+      "slug": "buenavista-co15109"
+    },
+    "code": {
+      "id": "CO15109",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.334",
+      "lon": "-74.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15114",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Busbanzá",
+      "en": "Busbanza",
+      "slug": "busbanza-co15114"
+    },
+    "code": {
+      "id": "CO15114",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.844",
+      "lon": "-72.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15131",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caldas",
+      "en": "Caldas",
+      "slug": "caldas-co15131"
+    },
+    "code": {
+      "id": "CO15131",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.057",
+      "lon": "-75.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15135",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Campohermoso",
+      "en": "Campohermoso",
+      "slug": "campohermoso-co15135"
+    },
+    "code": {
+      "id": "CO15135",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.003",
+      "lon": "-73.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15162",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cerinza",
+      "en": "Cerinza",
+      "slug": "cerinza-co15162"
+    },
+    "code": {
+      "id": "CO15162",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.963",
+      "lon": "-72.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15172",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chinavita",
+      "en": "Chinavita",
+      "slug": "chinavita-co15172"
+    },
+    "code": {
+      "id": "CO15172",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.204",
+      "lon": "-73.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15176",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chiquinquirá",
+      "en": "Chiquinquira",
+      "slug": "chiquinquira-co15176"
+    },
+    "code": {
+      "id": "CO15176",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.626",
+      "lon": "-73.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15232",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chíquiza",
+      "en": "Chiquiza",
+      "slug": "chiquiza-co15232"
+    },
+    "code": {
+      "id": "CO15232",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.642",
+      "lon": "-73.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15180",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chiscas",
+      "en": "Chiscas",
+      "slug": "chiscas-co15180"
+    },
+    "code": {
+      "id": "CO15180",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.673",
+      "lon": "-72.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15183",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chita",
+      "en": "Chita",
+      "slug": "chita-co15183"
+    },
+    "code": {
+      "id": "CO15183",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.093",
+      "lon": "-72.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15185",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chitaraque",
+      "en": "Chitaraque",
+      "slug": "chitaraque-co15185"
+    },
+    "code": {
+      "id": "CO15185",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.987",
+      "lon": "-73.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15187",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chivatá",
+      "en": "Chivata",
+      "slug": "chivata-co15187"
+    },
+    "code": {
+      "id": "CO15187",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.577",
+      "lon": "-73.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15236",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chivor",
+      "en": "Chivor",
+      "slug": "chivor-co15236"
+    },
+    "code": {
+      "id": "CO15236",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.872",
+      "lon": "-73.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15189",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ciénega",
+      "en": "Cienega",
+      "slug": "cienega-co15189"
+    },
+    "code": {
+      "id": "CO15189",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.402",
+      "lon": "-73.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15204",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cómbita",
+      "en": "Combita",
+      "slug": "combita-co15204"
+    },
+    "code": {
+      "id": "CO15204",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.692",
+      "lon": "-73.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15212",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Coper",
+      "en": "Coper",
+      "slug": "coper-co15212"
+    },
+    "code": {
+      "id": "CO15212",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.452",
+      "lon": "-74.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15215",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Corrales",
+      "en": "Corrales",
+      "slug": "corrales-co15215"
+    },
+    "code": {
+      "id": "CO15215",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.826",
+      "lon": "-72.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15218",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Covarachía",
+      "en": "Covarachia",
+      "slug": "covarachia-co15218"
+    },
+    "code": {
+      "id": "CO15218",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.523",
+      "lon": "-72.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15223",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cubará",
+      "en": "Cubara",
+      "slug": "cubara-co15223"
+    },
+    "code": {
+      "id": "CO15223",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.877",
+      "lon": "-72.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15224",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cucaita",
+      "en": "Cucaita",
+      "slug": "cucaita-co15224"
+    },
+    "code": {
+      "id": "CO15224",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.533",
+      "lon": "-73.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15226",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cuítiva",
+      "en": "Cuitiva",
+      "slug": "cuitiva-co15226"
+    },
+    "code": {
+      "id": "CO15226",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.593",
+      "lon": "-72.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15238",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Duitama",
+      "en": "Duitama",
+      "slug": "duitama-co15238"
+    },
+    "code": {
+      "id": "CO15238",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.885",
+      "lon": "-73.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15244",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Cocuy",
+      "en": "El Cocuy",
+      "slug": "el-cocuy-co15244"
+    },
+    "code": {
+      "id": "CO15244",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.353",
+      "lon": "-72.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15248",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Espino",
+      "en": "El Espino",
+      "slug": "el-espino-co15248"
+    },
+    "code": {
+      "id": "CO15248",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.508",
+      "lon": "-72.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15272",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Firavitoba",
+      "en": "Firavitoba",
+      "slug": "firavitoba-co15272"
+    },
+    "code": {
+      "id": "CO15272",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.668",
+      "lon": "-73.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15276",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Floresta",
+      "en": "Floresta",
+      "slug": "floresta-co15276"
+    },
+    "code": {
+      "id": "CO15276",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.858",
+      "lon": "-72.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15293",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gachantivá",
+      "en": "Gachantiva",
+      "slug": "gachantiva-co15293"
+    },
+    "code": {
+      "id": "CO15293",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.744",
+      "lon": "-73.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15296",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gámeza",
+      "en": "Gameza",
+      "slug": "gameza-co15296"
+    },
+    "code": {
+      "id": "CO15296",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.805",
+      "lon": "-72.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15299",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Garagoa",
+      "en": "Garagoa",
+      "slug": "garagoa-co15299"
+    },
+    "code": {
+      "id": "CO15299",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.075",
+      "lon": "-73.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15317",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guacamayas",
+      "en": "Guacamayas",
+      "slug": "guacamayas-co15317"
+    },
+    "code": {
+      "id": "CO15317",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.446",
+      "lon": "-72.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15322",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guateque",
+      "en": "Guateque",
+      "slug": "guateque-co15322"
+    },
+    "code": {
+      "id": "CO15322",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.017",
+      "lon": "-73.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15325",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guayatá",
+      "en": "Guayata",
+      "slug": "guayata-co15325"
+    },
+    "code": {
+      "id": "CO15325",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.939",
+      "lon": "-73.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15332",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Güicán de la Sierra",
+      "en": "Guican de la Sierra",
+      "slug": "guican-de-la-sierra-co15332"
+    },
+    "code": {
+      "id": "CO15332",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.869",
+      "lon": "-73.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15362",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Iza",
+      "en": "Iza",
+      "slug": "iza-co15362"
+    },
+    "code": {
+      "id": "CO15362",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.623",
+      "lon": "-72.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15367",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jenesano",
+      "en": "Jenesano",
+      "slug": "jenesano-co15367"
+    },
+    "code": {
+      "id": "CO15367",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.371",
+      "lon": "-73.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15368",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jericó",
+      "en": "Jerico",
+      "slug": "jerico-co15368"
+    },
+    "code": {
+      "id": "CO15368",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.758",
+      "lon": "-75.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15380",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Capilla",
+      "en": "La Capilla",
+      "slug": "la-capilla-co15380"
+    },
+    "code": {
+      "id": "CO15380",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.109",
+      "lon": "-73.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15403",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Uvita",
+      "en": "La Uvita",
+      "slug": "la-uvita-co15403"
+    },
+    "code": {
+      "id": "CO15403",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.276",
+      "lon": "-72.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15401",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Victoria",
+      "en": "La Victoria",
+      "slug": "la-victoria-co15401"
+    },
+    "code": {
+      "id": "CO15401",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.465",
+      "lon": "-75.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15377",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Labranzagrande",
+      "en": "Labranzagrande",
+      "slug": "labranzagrande-co15377"
+    },
+    "code": {
+      "id": "CO15377",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.557",
+      "lon": "-72.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15425",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Macanal",
+      "en": "Macanal",
+      "slug": "macanal-co15425"
+    },
+    "code": {
+      "id": "CO15425",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.984",
+      "lon": "-73.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15442",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Maripí",
+      "en": "Maripi",
+      "slug": "maripi-co15442"
+    },
+    "code": {
+      "id": "CO15442",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.576",
+      "lon": "-74.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15455",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Miraflores",
+      "en": "Miraflores",
+      "slug": "miraflores-co15455"
+    },
+    "code": {
+      "id": "CO15455",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.435",
+      "lon": "-72.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15464",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mongua",
+      "en": "Mongua",
+      "slug": "mongua-co15464"
+    },
+    "code": {
+      "id": "CO15464",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.701",
+      "lon": "-72.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15466",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Monguí",
+      "en": "Mongui",
+      "slug": "mongui-co15466"
+    },
+    "code": {
+      "id": "CO15466",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.7",
+      "lon": "-72.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15469",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Moniquirá",
+      "en": "Moniquira",
+      "slug": "moniquira-co15469"
+    },
+    "code": {
+      "id": "CO15469",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.859",
+      "lon": "-73.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15476",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Motavita",
+      "en": "Motavita",
+      "slug": "motavita-co15476"
+    },
+    "code": {
+      "id": "CO15476",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.607",
+      "lon": "-73.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15480",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Muzo",
+      "en": "Muzo",
+      "slug": "muzo-co15480"
+    },
+    "code": {
+      "id": "CO15480",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.533",
+      "lon": "-74.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15491",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nobsa",
+      "en": "Nobsa",
+      "slug": "nobsa-co15491"
+    },
+    "code": {
+      "id": "CO15491",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.771",
+      "lon": "-72.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15494",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nuevo Colón",
+      "en": "Nuevo Colon",
+      "slug": "nuevo-colon-co15494"
+    },
+    "code": {
+      "id": "CO15494",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.352",
+      "lon": "-73.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15500",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Oicatá",
+      "en": "Oicata",
+      "slug": "oicata-co15500"
+    },
+    "code": {
+      "id": "CO15500",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.612",
+      "lon": "-73.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15507",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Otanche",
+      "en": "Otanche",
+      "slug": "otanche-co15507"
+    },
+    "code": {
+      "id": "CO15507",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.734",
+      "lon": "-74.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15511",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pachavita",
+      "en": "Pachavita",
+      "slug": "pachavita-co15511"
+    },
+    "code": {
+      "id": "CO15511",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.154",
+      "lon": "-73.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15514",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Páez",
+      "en": "Paez",
+      "slug": "paez-co15514"
+    },
+    "code": {
+      "id": "CO15514",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.695",
+      "lon": "-75.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15516",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paipa",
+      "en": "Paipa",
+      "slug": "paipa-co15516"
+    },
+    "code": {
+      "id": "CO15516",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.823",
+      "lon": "-73.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15518",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pajarito",
+      "en": "Pajarito",
+      "slug": "pajarito-co15518"
+    },
+    "code": {
+      "id": "CO15518",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.381",
+      "lon": "-72.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15522",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Panqueba",
+      "en": "Panqueba",
+      "slug": "panqueba-co15522"
+    },
+    "code": {
+      "id": "CO15522",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.437",
+      "lon": "-72.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15531",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pauna",
+      "en": "Pauna",
+      "slug": "pauna-co15531"
+    },
+    "code": {
+      "id": "CO15531",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.675",
+      "lon": "-74.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15533",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paya",
+      "en": "Paya",
+      "slug": "paya-co15533"
+    },
+    "code": {
+      "id": "CO15533",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.634",
+      "lon": "-72.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15537",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paz de Río",
+      "en": "Paz de Rio",
+      "slug": "paz-de-rio-co15537"
+    },
+    "code": {
+      "id": "CO15537",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.017",
+      "lon": "-72.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15542",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pesca",
+      "en": "Pesca",
+      "slug": "pesca-co15542"
+    },
+    "code": {
+      "id": "CO15542",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.493",
+      "lon": "-73.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15550",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pisba",
+      "en": "Pisba",
+      "slug": "pisba-co15550"
+    },
+    "code": {
+      "id": "CO15550",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.733",
+      "lon": "-72.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15572",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Boyacá",
+      "en": "Puerto Boyaca",
+      "slug": "puerto-boyaca-co15572"
+    },
+    "code": {
+      "id": "CO15572",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.949",
+      "lon": "-74.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15580",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Quípama",
+      "en": "Quipama",
+      "slug": "quipama-co15580"
+    },
+    "code": {
+      "id": "CO15580",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.563",
+      "lon": "-74.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15599",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ramiriquí",
+      "en": "Ramiriqui",
+      "slug": "ramiriqui-co15599"
+    },
+    "code": {
+      "id": "CO15599",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.327",
+      "lon": "-73.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15600",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ráquira",
+      "en": "Raquira",
+      "slug": "raquira-co15600"
+    },
+    "code": {
+      "id": "CO15600",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.493",
+      "lon": "-73.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15621",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rondón",
+      "en": "Rondon",
+      "slug": "rondon-co15621"
+    },
+    "code": {
+      "id": "CO15621",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.382",
+      "lon": "-73.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15632",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Saboyá",
+      "en": "Saboya",
+      "slug": "saboya-co15632"
+    },
+    "code": {
+      "id": "CO15632",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.699",
+      "lon": "-73.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15638",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sáchica",
+      "en": "Sachica",
+      "slug": "sachica-co15638"
+    },
+    "code": {
+      "id": "CO15638",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.583",
+      "lon": "-73.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15646",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Samacá",
+      "en": "Samaca",
+      "slug": "samaca-co15646"
+    },
+    "code": {
+      "id": "CO15646",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.472",
+      "lon": "-73.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15660",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Eduardo",
+      "en": "San Eduardo",
+      "slug": "san-eduardo-co15660"
+    },
+    "code": {
+      "id": "CO15660",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.234",
+      "lon": "-73.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15664",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Pare",
+      "en": "San Jose de Pare",
+      "slug": "san-jose-de-pare-co15664"
+    },
+    "code": {
+      "id": "CO15664",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.993",
+      "lon": "-73.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15667",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Luis de Gaceno",
+      "en": "San Luis de Gaceno",
+      "slug": "san-luis-de-gaceno-co15667"
+    },
+    "code": {
+      "id": "CO15667",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.82",
+      "lon": "-73.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15673",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Mateo",
+      "en": "San Mateo",
+      "slug": "san-mateo-co15673"
+    },
+    "code": {
+      "id": "CO15673",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.411",
+      "lon": "-72.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15676",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Miguel de Sema",
+      "en": "San Miguel de Sema",
+      "slug": "san-miguel-de-sema-co15676"
+    },
+    "code": {
+      "id": "CO15676",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.542",
+      "lon": "-73.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15681",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pablo de Borbur",
+      "en": "San Pablo de Borbur",
+      "slug": "san-pablo-de-borbur-co15681"
+    },
+    "code": {
+      "id": "CO15681",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.682",
+      "lon": "-74.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15690",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa María",
+      "en": "Santa Maria",
+      "slug": "santa-maria-co15690"
+    },
+    "code": {
+      "id": "CO15690",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.926",
+      "lon": "-75.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15693",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rosa de Viterbo",
+      "en": "Santa Rosa de Viterbo",
+      "slug": "santa-rosa-de-viterbo-co15693"
+    },
+    "code": {
+      "id": "CO15693",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.892",
+      "lon": "-72.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15696",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Sofía",
+      "en": "Santa Sofia",
+      "slug": "santa-sofia-co15696"
+    },
+    "code": {
+      "id": "CO15696",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.736",
+      "lon": "-73.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15686",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santana",
+      "en": "Santana",
+      "slug": "santana-co15686"
+    },
+    "code": {
+      "id": "CO15686",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.061",
+      "lon": "-73.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15720",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sativanorte",
+      "en": "Sativanorte",
+      "slug": "sativanorte-co15720"
+    },
+    "code": {
+      "id": "CO15720",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.13",
+      "lon": "-72.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15723",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sativasur",
+      "en": "Sativasur",
+      "slug": "sativasur-co15723"
+    },
+    "code": {
+      "id": "CO15723",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.073",
+      "lon": "-72.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15740",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Siachoque",
+      "en": "Siachoque",
+      "slug": "siachoque-co15740"
+    },
+    "code": {
+      "id": "CO15740",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.503",
+      "lon": "-73.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15753",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Soatá",
+      "en": "Soata",
+      "slug": "soata-co15753"
+    },
+    "code": {
+      "id": "CO15753",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.322",
+      "lon": "-72.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15757",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Socha",
+      "en": "Socha",
+      "slug": "socha-co15757"
+    },
+    "code": {
+      "id": "CO15757",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.976",
+      "lon": "-72.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15755",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Socotá",
+      "en": "Socota",
+      "slug": "socota-co15755"
+    },
+    "code": {
+      "id": "CO15755",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.946",
+      "lon": "-72.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15759",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sogamoso",
+      "en": "Sogamoso",
+      "slug": "sogamoso-co15759"
+    },
+    "code": {
+      "id": "CO15759",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.681",
+      "lon": "-72.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15761",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Somondoco",
+      "en": "Somondoco",
+      "slug": "somondoco-co15761"
+    },
+    "code": {
+      "id": "CO15761",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.973",
+      "lon": "-73.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15762",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sora",
+      "en": "Sora",
+      "slug": "sora-co15762"
+    },
+    "code": {
+      "id": "CO15762",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.579",
+      "lon": "-73.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15764",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Soracá",
+      "en": "Soraca",
+      "slug": "soraca-co15764"
+    },
+    "code": {
+      "id": "CO15764",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.488",
+      "lon": "-73.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15763",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sotaquirá",
+      "en": "Sotaquira",
+      "slug": "sotaquira-co15763"
+    },
+    "code": {
+      "id": "CO15763",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.778",
+      "lon": "-73.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15774",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Susacón",
+      "en": "Susacon",
+      "slug": "susacon-co15774"
+    },
+    "code": {
+      "id": "CO15774",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.218",
+      "lon": "-72.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15776",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sutamarchán",
+      "en": "Sutamarchan",
+      "slug": "sutamarchan-co15776"
+    },
+    "code": {
+      "id": "CO15776",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.635",
+      "lon": "-73.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15778",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sutatenza",
+      "en": "Sutatenza",
+      "slug": "sutatenza-co15778"
+    },
+    "code": {
+      "id": "CO15778",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.026",
+      "lon": "-73.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15790",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tasco",
+      "en": "Tasco",
+      "slug": "tasco-co15790"
+    },
+    "code": {
+      "id": "CO15790",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.907",
+      "lon": "-72.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15798",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tenza",
+      "en": "Tenza",
+      "slug": "tenza-co15798"
+    },
+    "code": {
+      "id": "CO15798",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.073",
+      "lon": "-73.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15804",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tibaná",
+      "en": "Tibana",
+      "slug": "tibana-co15804"
+    },
+    "code": {
+      "id": "CO15804",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.305",
+      "lon": "-73.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15806",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tibasosa",
+      "en": "Tibasosa",
+      "slug": "tibasosa-co15806"
+    },
+    "code": {
+      "id": "CO15806",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.757",
+      "lon": "-73.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15808",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tinjacá",
+      "en": "Tinjaca",
+      "slug": "tinjaca-co15808"
+    },
+    "code": {
+      "id": "CO15808",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.579",
+      "lon": "-73.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15810",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tipacoque",
+      "en": "Tipacoque",
+      "slug": "tipacoque-co15810"
+    },
+    "code": {
+      "id": "CO15810",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.418",
+      "lon": "-72.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15814",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Toca",
+      "en": "Toca",
+      "slug": "toca-co15814"
+    },
+    "code": {
+      "id": "CO15814",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.587",
+      "lon": "-73.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15816",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Togüí",
+      "en": "Togui",
+      "slug": "togui-co15816"
+    },
+    "code": {
+      "id": "CO15816",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.919",
+      "lon": "-73.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15820",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tópaga",
+      "en": "Topaga",
+      "slug": "topaga-co15820"
+    },
+    "code": {
+      "id": "CO15820",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.766",
+      "lon": "-72.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15822",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tota",
+      "en": "Tota",
+      "slug": "tota-co15822"
+    },
+    "code": {
+      "id": "CO15822",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.467",
+      "lon": "-73.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tunja",
+      "en": "Tunja",
+      "slug": "tunja-co15001"
+    },
+    "code": {
+      "id": "CO15001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.524",
+      "lon": "-73.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15832",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tununguá",
+      "en": "Tunungua",
+      "slug": "tunungua-co15832"
+    },
+    "code": {
+      "id": "CO15832",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.717",
+      "lon": "-73.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15835",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Turmequé",
+      "en": "Turmeque",
+      "slug": "turmeque-co15835"
+    },
+    "code": {
+      "id": "CO15835",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.305",
+      "lon": "-73.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15837",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tuta",
+      "en": "Tuta",
+      "slug": "tuta-co15837"
+    },
+    "code": {
+      "id": "CO15837",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.664",
+      "lon": "-73.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15839",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tutazá",
+      "en": "Tutaza",
+      "slug": "tutaza-co15839"
+    },
+    "code": {
+      "id": "CO15839",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.084",
+      "lon": "-72.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15842",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Úmbita",
+      "en": "Umbita",
+      "slug": "umbita-co15842"
+    },
+    "code": {
+      "id": "CO15842",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.229",
+      "lon": "-73.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15861",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ventaquemada",
+      "en": "Ventaquemada",
+      "slug": "ventaquemada-co15861"
+    },
+    "code": {
+      "id": "CO15861",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.39",
+      "lon": "-73.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15407",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villa de Leyva",
+      "en": "Villa de Leyva",
+      "slug": "villa-de-leyva-co15407"
+    },
+    "code": {
+      "id": "CO15407",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.67",
+      "lon": "-73.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15879",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Viracachá",
+      "en": "Viracacha",
+      "slug": "viracacha-co15879"
+    },
+    "code": {
+      "id": "CO15879",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.439",
+      "lon": "-73.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO15897",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zetaquira",
+      "en": "Zetaquira",
+      "slug": "zetaquira-co15897"
+    },
+    "code": {
+      "id": "CO15897",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO15",
+        "level": 1,
+        "name": {
+          "local": "Boyacá",
+          "en": "Boyaca",
+          "slug": "boyaca-co15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.281",
+      "lon": "-73.178"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

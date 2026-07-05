@@ -1,0 +1,45 @@
+{
+  "id": "CO20710",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Alberto",
+    "en": "San Alberto",
+    "slug": "san-alberto-co20710"
+  },
+  "code": {
+    "id": "CO20710",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.818",
+    "lon": "-73.471"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO50110",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Barranca de Upía",
+    "en": "Barranca de Upia",
+    "slug": "barranca-de-upia-co50110"
+  },
+  "code": {
+    "id": "CO50110",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO50",
+    "level": 1,
+    "name": {
+      "local": "Meta",
+      "en": "Meta",
+      "slug": "meta-co50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.461",
+    "lon": "-72.978"
+  },
+  "metadata": {},
+  "source": {}
+}

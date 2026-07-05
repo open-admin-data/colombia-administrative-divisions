@@ -1,0 +1,33 @@
+{
+  "id": "CO86",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Putumayo",
+    "en": "Putumayo",
+    "slug": "putumayo-co86"
+  },
+  "code": {
+    "id": "CO86",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.478",
+    "lon": "-75.862"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/putumayo-co86/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

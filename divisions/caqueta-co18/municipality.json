@@ -1,0 +1,722 @@
+[
+  {
+    "id": "CO18029",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Albania",
+      "en": "Albania",
+      "slug": "albania-co18029"
+    },
+    "code": {
+      "id": "CO18029",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.791",
+      "lon": "-73.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18094",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Belén de los Andaquíes",
+      "en": "Belen de los Andaquies",
+      "slug": "belen-de-los-andaquies-co18094"
+    },
+    "code": {
+      "id": "CO18094",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.459",
+      "lon": "-75.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18150",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cartagena del Chairá",
+      "en": "Cartagena del Chaira",
+      "slug": "cartagena-del-chaira-co18150"
+    },
+    "code": {
+      "id": "CO18150",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.684",
+      "lon": "-74.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18205",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Curillo",
+      "en": "Curillo",
+      "slug": "curillo-co18205"
+    },
+    "code": {
+      "id": "CO18205",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.046",
+      "lon": "-75.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18247",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Doncello",
+      "en": "El Doncello",
+      "slug": "el-doncello-co18247"
+    },
+    "code": {
+      "id": "CO18247",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.721",
+      "lon": "-75.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18256",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Paujíl",
+      "en": "El Paujil",
+      "slug": "el-paujil-co18256"
+    },
+    "code": {
+      "id": "CO18256",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.63",
+      "lon": "-75.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Florencia",
+      "en": "Florencia",
+      "slug": "florencia-co18001"
+    },
+    "code": {
+      "id": "CO18001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.696",
+      "lon": "-77.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18410",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Montañita",
+      "en": "La Montanita",
+      "slug": "la-montanita-co18410"
+    },
+    "code": {
+      "id": "CO18410",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.309",
+      "lon": "-75.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18460",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Milán",
+      "en": "Milan",
+      "slug": "milan-co18460"
+    },
+    "code": {
+      "id": "CO18460",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.119",
+      "lon": "-75.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18479",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Morelia",
+      "en": "Morelia",
+      "slug": "morelia-co18479"
+    },
+    "code": {
+      "id": "CO18479",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.407",
+      "lon": "-75.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18592",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Rico",
+      "en": "Puerto Rico",
+      "slug": "puerto-rico-co18592"
+    },
+    "code": {
+      "id": "CO18592",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.715",
+      "lon": "-73.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18610",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José del Fragua",
+      "en": "San Jose del Fragua",
+      "slug": "san-jose-del-fragua-co18610"
+    },
+    "code": {
+      "id": "CO18610",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.305",
+      "lon": "-76.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18753",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Vicente del Caguán",
+      "en": "San Vicente del Caguan",
+      "slug": "san-vicente-del-caguan-co18753"
+    },
+    "code": {
+      "id": "CO18753",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.474",
+      "lon": "-74.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18756",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Solano",
+      "en": "Solano",
+      "slug": "solano-co18756"
+    },
+    "code": {
+      "id": "CO18756",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.404",
+      "lon": "-73.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18785",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Solita",
+      "en": "Solita",
+      "slug": "solita-co18785"
+    },
+    "code": {
+      "id": "CO18785",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.892",
+      "lon": "-75.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO18860",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valparaíso",
+      "en": "Valparaiso",
+      "slug": "valparaiso-co18860"
+    },
+    "code": {
+      "id": "CO18860",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO18",
+        "level": 1,
+        "name": {
+          "local": "Caquetá",
+          "en": "Caqueta",
+          "slug": "caqueta-co18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.136",
+      "lon": "-75.701"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

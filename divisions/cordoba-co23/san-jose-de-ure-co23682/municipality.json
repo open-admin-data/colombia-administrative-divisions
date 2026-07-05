@@ -1,0 +1,45 @@
+{
+  "id": "CO23682",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San José de Uré",
+    "en": "San Jose de Ure",
+    "slug": "san-jose-de-ure-co23682"
+  },
+  "code": {
+    "id": "CO23682",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.815",
+    "lon": "-75.562"
+  },
+  "metadata": {},
+  "source": {}
+}

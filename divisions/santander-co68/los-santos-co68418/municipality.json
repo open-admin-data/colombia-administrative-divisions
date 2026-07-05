@@ -1,0 +1,45 @@
+{
+  "id": "CO68418",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Los Santos",
+    "en": "Los Santos",
+    "slug": "los-santos-co68418"
+  },
+  "code": {
+    "id": "CO68418",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.826",
+    "lon": "-73.106"
+  },
+  "metadata": {},
+  "source": {}
+}

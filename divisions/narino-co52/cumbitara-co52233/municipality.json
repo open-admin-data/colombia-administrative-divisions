@@ -1,0 +1,45 @@
+{
+  "id": "CO52233",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cumbitara",
+    "en": "Cumbitara",
+    "slug": "cumbitara-co52233"
+  },
+  "code": {
+    "id": "CO52233",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.745",
+    "lon": "-77.594"
+  },
+  "metadata": {},
+  "source": {}
+}

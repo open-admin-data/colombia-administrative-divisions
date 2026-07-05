@@ -1,0 +1,45 @@
+{
+  "id": "CO44110",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Molino",
+    "en": "El Molino",
+    "slug": "el-molino-co44110"
+  },
+  "code": {
+    "id": "CO44110",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO44",
+    "level": 1,
+    "name": {
+      "local": "La Guajira",
+      "en": "La Guajira",
+      "slug": "la-guajira-co44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO44",
+      "level": 1,
+      "name": {
+        "local": "La Guajira",
+        "en": "La Guajira",
+        "slug": "la-guajira-co44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.645",
+    "lon": "-72.906"
+  },
+  "metadata": {},
+  "source": {}
+}

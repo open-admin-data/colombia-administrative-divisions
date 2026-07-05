@@ -1,0 +1,45 @@
+{
+  "id": "CO41676",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa María",
+    "en": "Santa Maria",
+    "slug": "santa-maria-co41676"
+  },
+  "code": {
+    "id": "CO41676",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO41",
+    "level": 1,
+    "name": {
+      "local": "Huila",
+      "en": "Huila",
+      "slug": "huila-co41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.926",
+    "lon": "-75.629"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO23570",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pueblo Nuevo",
+    "en": "Pueblo Nuevo",
+    "slug": "pueblo-nuevo-co23570"
+  },
+  "code": {
+    "id": "CO23570",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.508",
+    "lon": "-75.435"
+  },
+  "metadata": {},
+  "source": {}
+}

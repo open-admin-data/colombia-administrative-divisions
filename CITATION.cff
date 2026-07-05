@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Colombia Administrative Divisions Dataset"
+version: "2026.07"
+date-released: "2026-07-05"
+url: "https://github.com/open-admin-data/colombia-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/colombia-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - colombia
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Colombia's administrative hierarchy:
+  33 departments, 1,122 municipalitys.
+  Bilingual with coordinates and postal codes where available.

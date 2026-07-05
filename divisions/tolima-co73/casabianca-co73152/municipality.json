@@ -1,0 +1,45 @@
+{
+  "id": "CO73152",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Casabianca",
+    "en": "Casabianca",
+    "slug": "casabianca-co73152"
+  },
+  "code": {
+    "id": "CO73152",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO73",
+    "level": 1,
+    "name": {
+      "local": "Tolima",
+      "en": "Tolima",
+      "slug": "tolima-co73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO73",
+      "level": 1,
+      "name": {
+        "local": "Tolima",
+        "en": "Tolima",
+        "slug": "tolima-co73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.031",
+    "lon": "-75.165"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO50124",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cabuyaro",
+    "en": "Cabuyaro",
+    "slug": "cabuyaro-co50124"
+  },
+  "code": {
+    "id": "CO50124",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO50",
+    "level": 1,
+    "name": {
+      "local": "Meta",
+      "en": "Meta",
+      "slug": "meta-co50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.333",
+    "lon": "-72.941"
+  },
+  "metadata": {},
+  "source": {}
+}

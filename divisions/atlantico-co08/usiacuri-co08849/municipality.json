@@ -1,0 +1,45 @@
+{
+  "id": "CO08849",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Usiacurí",
+    "en": "Usiacuri",
+    "slug": "usiacuri-co08849"
+  },
+  "code": {
+    "id": "CO08849",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.738",
+    "lon": "-74.984"
+  },
+  "metadata": {},
+  "source": {}
+}

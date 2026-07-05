@@ -1,0 +1,45 @@
+{
+  "id": "CO23574",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Escondido",
+    "en": "Puerto Escondido",
+    "slug": "puerto-escondido-co23574"
+  },
+  "code": {
+    "id": "CO23574",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO23",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO23",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-co23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.999",
+    "lon": "-76.156"
+  },
+  "metadata": {},
+  "source": {}
+}

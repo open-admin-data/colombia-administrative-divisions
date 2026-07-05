@@ -1,0 +1,45 @@
+{
+  "id": "CO52390",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Tola",
+    "en": "La Tola",
+    "slug": "la-tola-co52390"
+  },
+  "code": {
+    "id": "CO52390",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.308",
+    "lon": "-78.207"
+  },
+  "metadata": {},
+  "source": {}
+}

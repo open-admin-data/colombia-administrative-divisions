@@ -1,0 +1,624 @@
+# Boyaca — Colombia Administrative Divisions
+
+> 123 municipalitys
+> Code: CO15
+> Coordinates: 5.869, -73.237
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Almeida
+
+Code: CO15022, Coordinates: 4.961, -73.389
+
+
+### Aquitania
+
+Code: CO15047, Coordinates: 5.438, -72.847
+
+
+### Arcabuco
+
+Code: CO15051, Coordinates: 5.751, -73.435
+
+
+### Belén (Belen)
+
+Code: CO15087, Coordinates: 1.597, -77.047
+
+
+### Berbeo
+
+Code: CO15090, Coordinates: 5.22, -73.1
+
+
+### Betéitiva (Beteitiva)
+
+Code: CO15092, Coordinates: 5.92, -72.844
+
+
+### Boavita
+
+Code: CO15097, Coordinates: 6.338, -72.62
+
+
+### Boyacá (Boyaca)
+
+Code: CO15104, Coordinates: 5.438, -73.383
+
+
+### Briceño (Briceno)
+
+Code: CO15106, Coordinates: 7.099, -75.549
+
+
+### Buenavista
+
+Code: CO15109, Coordinates: 9.334, -74.95
+
+
+### Busbanzá (Busbanza)
+
+Code: CO15114, Coordinates: 5.844, -72.873
+
+
+### Caldas
+
+Code: CO15131, Coordinates: 6.057, -75.63
+
+
+### Campohermoso
+
+Code: CO15135, Coordinates: 5.003, -73.148
+
+
+### Cerinza
+
+Code: CO15162, Coordinates: 5.963, -72.962
+
+
+### Chinavita
+
+Code: CO15172, Coordinates: 5.204, -73.344
+
+
+### Chiquinquirá (Chiquinquira)
+
+Code: CO15176, Coordinates: 5.626, -73.807
+
+
+### Chíquiza (Chiquiza)
+
+Code: CO15232, Coordinates: 5.642, -73.445
+
+
+### Chiscas
+
+Code: CO15180, Coordinates: 6.673, -72.433
+
+
+### Chita
+
+Code: CO15183, Coordinates: 6.093, -72.428
+
+
+### Chitaraque
+
+Code: CO15185, Coordinates: 5.987, -73.41
+
+
+### Chivatá (Chivata)
+
+Code: CO15187, Coordinates: 5.577, -73.252
+
+
+### Chivor
+
+Code: CO15236, Coordinates: 4.872, -73.364
+
+
+### Ciénega (Cienega)
+
+Code: CO15189, Coordinates: 5.402, -73.282
+
+
+### Cómbita (Combita)
+
+Code: CO15204, Coordinates: 5.692, -73.326
+
+
+### Coper
+
+Code: CO15212, Coordinates: 5.452, -74.025
+
+
+### Corrales
+
+Code: CO15215, Coordinates: 5.826, -72.848
+
+
+### Covarachía (Covarachia)
+
+Code: CO15218, Coordinates: 6.523, -72.745
+
+
+### Cubará (Cubara)
+
+Code: CO15223, Coordinates: 6.877, -72.24
+
+
+### Cucaita
+
+Code: CO15224, Coordinates: 5.533, -73.447
+
+
+### Cuítiva (Cuitiva)
+
+Code: CO15226, Coordinates: 5.593, -72.947
+
+
+### Duitama
+
+Code: CO15238, Coordinates: 5.885, -73.065
+
+
+### El Cocuy
+
+Code: CO15244, Coordinates: 6.353, -72.422
+
+
+### El Espino
+
+Code: CO15248, Coordinates: 6.508, -72.482
+
+
+### Firavitoba
+
+Code: CO15272, Coordinates: 5.668, -73.017
+
+
+### Floresta
+
+Code: CO15276, Coordinates: 5.858, -72.921
+
+
+### Gachantivá (Gachantiva)
+
+Code: CO15293, Coordinates: 5.744, -73.544
+
+
+### Gámeza (Gameza)
+
+Code: CO15296, Coordinates: 5.805, -72.73
+
+
+### Garagoa
+
+Code: CO15299, Coordinates: 5.075, -73.317
+
+
+### Guacamayas
+
+Code: CO15317, Coordinates: 6.446, -72.517
+
+
+### Guateque
+
+Code: CO15322, Coordinates: 5.017, -73.481
+
+
+### Guayatá (Guayata)
+
+Code: CO15325, Coordinates: 4.939, -73.491
+
+
+### Güicán de la Sierra (Guican de la Sierra)
+
+Code: CO15332, Coordinates: 5.869, -73.237
+
+
+### Iza
+
+Code: CO15362, Coordinates: 5.623, -72.969
+
+
+### Jenesano
+
+Code: CO15367, Coordinates: 5.371, -73.37
+
+
+### Jericó (Jerico)
+
+Code: CO15368, Coordinates: 5.758, -75.772
+
+
+### La Capilla
+
+Code: CO15380, Coordinates: 5.109, -73.457
+
+
+### La Uvita
+
+Code: CO15403, Coordinates: 6.276, -72.559
+
+
+### La Victoria
+
+Code: CO15401, Coordinates: 4.465, -75.96
+
+
+### Labranzagrande
+
+Code: CO15377, Coordinates: 5.557, -72.596
+
+
+### Macanal
+
+Code: CO15425, Coordinates: 4.984, -73.289
+
+
+### Maripí (Maripi)
+
+Code: CO15442, Coordinates: 5.576, -74.018
+
+
+### Miraflores
+
+Code: CO15455, Coordinates: 1.435, -72.033
+
+
+### Mongua
+
+Code: CO15464, Coordinates: 5.701, -72.685
+
+
+### Monguí (Mongui)
+
+Code: CO15466, Coordinates: 5.7, -72.834
+
+
+### Moniquirá (Moniquira)
+
+Code: CO15469, Coordinates: 5.859, -73.549
+
+
+### Motavita
+
+Code: CO15476, Coordinates: 5.607, -73.376
+
+
+### Muzo
+
+Code: CO15480, Coordinates: 5.533, -74.114
+
+
+### Nobsa
+
+Code: CO15491, Coordinates: 5.771, -72.93
+
+
+### Nuevo Colón (Nuevo Colon)
+
+Code: CO15494, Coordinates: 5.352, -73.449
+
+
+### Oicatá (Oicata)
+
+Code: CO15500, Coordinates: 5.612, -73.279
+
+
+### Otanche
+
+Code: CO15507, Coordinates: 5.734, -74.203
+
+
+### Pachavita
+
+Code: CO15511, Coordinates: 5.154, -73.393
+
+
+### Páez (Paez)
+
+Code: CO15514, Coordinates: 2.695, -75.985
+
+
+### Paipa
+
+Code: CO15516, Coordinates: 5.823, -73.134
+
+
+### Pajarito
+
+Code: CO15518, Coordinates: 5.381, -72.69
+
+
+### Panqueba
+
+Code: CO15522, Coordinates: 6.437, -72.464
+
+
+### Pauna
+
+Code: CO15531, Coordinates: 5.675, -74.003
+
+
+### Paya
+
+Code: CO15533, Coordinates: 5.634, -72.357
+
+
+### Paz de Río (Paz de Rio)
+
+Code: CO15537, Coordinates: 6.017, -72.763
+
+
+### Pesca
+
+Code: CO15542, Coordinates: 5.493, -73.077
+
+
+### Pisba
+
+Code: CO15550, Coordinates: 5.733, -72.449
+
+
+### Puerto Boyacá (Puerto Boyaca)
+
+Code: CO15572, Coordinates: 5.949, -74.42
+
+
+### Quípama (Quipama)
+
+Code: CO15580, Coordinates: 5.563, -74.219
+
+
+### Ramiriquí (Ramiriqui)
+
+Code: CO15599, Coordinates: 5.327, -73.311
+
+
+### Ráquira (Raquira)
+
+Code: CO15600, Coordinates: 5.493, -73.634
+
+
+### Rondón (Rondon)
+
+Code: CO15621, Coordinates: 5.382, -73.202
+
+
+### Saboyá (Saboya)
+
+Code: CO15632, Coordinates: 5.699, -73.764
+
+
+### Sáchica (Sachica)
+
+Code: CO15638, Coordinates: 5.583, -73.547
+
+
+### Samacá (Samaca)
+
+Code: CO15646, Coordinates: 5.472, -73.535
+
+
+### San Eduardo
+
+Code: CO15660, Coordinates: 5.234, -73.06
+
+
+### San José de Pare (San Jose de Pare)
+
+Code: CO15664, Coordinates: 5.993, -73.549
+
+
+### San Luis de Gaceno
+
+Code: CO15667, Coordinates: 4.82, -73.126
+
+
+### San Mateo
+
+Code: CO15673, Coordinates: 6.411, -72.558
+
+
+### San Miguel de Sema
+
+Code: CO15676, Coordinates: 5.542, -73.743
+
+
+### San Pablo de Borbur
+
+Code: CO15681, Coordinates: 5.682, -74.123
+
+
+### Santa María (Santa Maria)
+
+Code: CO15690, Coordinates: 2.926, -75.629
+
+
+### Santa Rosa de Viterbo
+
+Code: CO15693, Coordinates: 5.892, -72.989
+
+
+### Santa Sofía (Santa Sofia)
+
+Code: CO15696, Coordinates: 5.736, -73.594
+
+
+### Santana
+
+Code: CO15686, Coordinates: 6.061, -73.496
+
+
+### Sativanorte
+
+Code: CO15720, Coordinates: 6.13, -72.739
+
+
+### Sativasur
+
+Code: CO15723, Coordinates: 6.073, -72.717
+
+
+### Siachoque
+
+Code: CO15740, Coordinates: 5.503, -73.222
+
+
+### Soatá (Soata)
+
+Code: CO15753, Coordinates: 6.322, -72.696
+
+
+### Socha
+
+Code: CO15757, Coordinates: 5.976, -72.695
+
+
+### Socotá (Socota)
+
+Code: CO15755, Coordinates: 5.946, -72.56
+
+
+### Sogamoso
+
+Code: CO15759, Coordinates: 5.681, -72.886
+
+
+### Somondoco
+
+Code: CO15761, Coordinates: 4.973, -73.424
+
+
+### Sora
+
+Code: CO15762, Coordinates: 5.579, -73.445
+
+
+### Soracá (Soraca)
+
+Code: CO15764, Coordinates: 5.488, -73.32
+
+
+### Sotaquirá (Sotaquira)
+
+Code: CO15763, Coordinates: 5.778, -73.253
+
+
+### Susacón (Susacon)
+
+Code: CO15774, Coordinates: 6.218, -72.719
+
+
+### Sutamarchán (Sutamarchan)
+
+Code: CO15776, Coordinates: 5.635, -73.618
+
+
+### Sutatenza
+
+Code: CO15778, Coordinates: 5.026, -73.436
+
+
+### Tasco
+
+Code: CO15790, Coordinates: 5.907, -72.733
+
+
+### Tenza
+
+Code: CO15798, Coordinates: 5.073, -73.426
+
+
+### Tibaná (Tibana)
+
+Code: CO15804, Coordinates: 5.305, -73.396
+
+
+### Tibasosa
+
+Code: CO15806, Coordinates: 5.757, -73.004
+
+
+### Tinjacá (Tinjaca)
+
+Code: CO15808, Coordinates: 5.579, -73.67
+
+
+### Tipacoque
+
+Code: CO15810, Coordinates: 6.418, -72.692
+
+
+### Toca
+
+Code: CO15814, Coordinates: 5.587, -73.162
+
+
+### Togüí (Togui)
+
+Code: CO15816, Coordinates: 5.919, -73.498
+
+
+### Tópaga (Topaga)
+
+Code: CO15820, Coordinates: 5.766, -72.846
+
+
+### Tota
+
+Code: CO15822, Coordinates: 5.467, -73.017
+
+
+### Tunja
+
+Code: CO15001, Coordinates: 5.524, -73.377
+
+
+### Tununguá (Tunungua)
+
+Code: CO15832, Coordinates: 5.717, -73.942
+
+
+### Turmequé (Turmeque)
+
+Code: CO15835, Coordinates: 5.305, -73.508
+
+
+### Tuta
+
+Code: CO15837, Coordinates: 5.664, -73.179
+
+
+### Tutazá (Tutaza)
+
+Code: CO15839, Coordinates: 6.084, -72.851
+
+
+### Úmbita (Umbita)
+
+Code: CO15842, Coordinates: 5.229, -73.459
+
+
+### Ventaquemada
+
+Code: CO15861, Coordinates: 5.39, -73.508
+
+
+### Villa de Leyva
+
+Code: CO15407, Coordinates: 5.67, -73.524
+
+
+### Viracachá (Viracacha)
+
+Code: CO15879, Coordinates: 5.439, -73.268
+
+
+### Zetaquira
+
+Code: CO15897, Coordinates: 5.281, -73.178
+
+

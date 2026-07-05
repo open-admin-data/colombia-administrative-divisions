@@ -1,0 +1,45 @@
+{
+  "id": "CO19392",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Sierra",
+    "en": "La Sierra",
+    "slug": "la-sierra-co19392"
+  },
+  "code": {
+    "id": "CO19392",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.196",
+    "lon": "-76.818"
+  },
+  "metadata": {},
+  "source": {}
+}

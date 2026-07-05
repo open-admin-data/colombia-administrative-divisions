@@ -1,0 +1,45 @@
+{
+  "id": "CO91540",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Nariño",
+    "en": "Puerto Narino",
+    "slug": "puerto-narino-co91540"
+  },
+  "code": {
+    "id": "CO91540",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO91",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-co91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.76",
+    "lon": "-70.385"
+  },
+  "metadata": {},
+  "source": {}
+}

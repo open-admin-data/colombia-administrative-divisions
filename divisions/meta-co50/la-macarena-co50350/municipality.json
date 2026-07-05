@@ -1,0 +1,45 @@
+{
+  "id": "CO50350",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Macarena",
+    "en": "La Macarena",
+    "slug": "la-macarena-co50350"
+  },
+  "code": {
+    "id": "CO50350",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO50",
+    "level": 1,
+    "name": {
+      "local": "Meta",
+      "en": "Meta",
+      "slug": "meta-co50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.323",
+    "lon": "-74.102"
+  },
+  "metadata": {},
+  "source": {}
+}

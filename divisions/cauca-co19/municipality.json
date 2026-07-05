@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "CO19022",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Almaguer",
+      "en": "Almaguer",
+      "slug": "almaguer-co19022"
+    },
+    "code": {
+      "id": "CO19022",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.912",
+      "lon": "-76.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19050",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Argelia",
+      "en": "Argelia",
+      "slug": "argelia-co19050"
+    },
+    "code": {
+      "id": "CO19050",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.709",
+      "lon": "-76.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19075",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Balboa",
+      "en": "Balboa",
+      "slug": "balboa-co19075"
+    },
+    "code": {
+      "id": "CO19075",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.915",
+      "lon": "-75.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19100",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co19100"
+    },
+    "code": {
+      "id": "CO19100",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.356",
+      "lon": "-76.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19110",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-co19110"
+    },
+    "code": {
+      "id": "CO19110",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.057",
+      "lon": "-76.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19130",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cajibío",
+      "en": "Cajibio",
+      "slug": "cajibio-co19130"
+    },
+    "code": {
+      "id": "CO19130",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.632",
+      "lon": "-76.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19137",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caldono",
+      "en": "Caldono",
+      "slug": "caldono-co19137"
+    },
+    "code": {
+      "id": "CO19137",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.83",
+      "lon": "-76.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19142",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caloto",
+      "en": "Caloto",
+      "slug": "caloto-co19142"
+    },
+    "code": {
+      "id": "CO19142",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.093",
+      "lon": "-76.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19212",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Corinto",
+      "en": "Corinto",
+      "slug": "corinto-co19212"
+    },
+    "code": {
+      "id": "CO19212",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.141",
+      "lon": "-76.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19256",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Tambo",
+      "en": "El Tambo",
+      "slug": "el-tambo-co19256"
+    },
+    "code": {
+      "id": "CO19256",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.433",
+      "lon": "-77.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19290",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Florencia",
+      "en": "Florencia",
+      "slug": "florencia-co19290"
+    },
+    "code": {
+      "id": "CO19290",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.696",
+      "lon": "-77.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19300",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guachené",
+      "en": "Guachene",
+      "slug": "guachene-co19300"
+    },
+    "code": {
+      "id": "CO19300",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.145",
+      "lon": "-76.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19318",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guapi",
+      "en": "Guapi",
+      "slug": "guapi-co19318"
+    },
+    "code": {
+      "id": "CO19318",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.434",
+      "lon": "-77.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19355",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Inzá",
+      "en": "Inza",
+      "slug": "inza-co19355"
+    },
+    "code": {
+      "id": "CO19355",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.507",
+      "lon": "-76.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19364",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jambaló",
+      "en": "Jambalo",
+      "slug": "jambalo-co19364"
+    },
+    "code": {
+      "id": "CO19364",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.859",
+      "lon": "-76.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19392",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Sierra",
+      "en": "La Sierra",
+      "slug": "la-sierra-co19392"
+    },
+    "code": {
+      "id": "CO19392",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.196",
+      "lon": "-76.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19397",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Vega",
+      "en": "La Vega",
+      "slug": "la-vega-co19397"
+    },
+    "code": {
+      "id": "CO19397",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.063",
+      "lon": "-76.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19418",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "López de Micay",
+      "en": "Lopez de Micay",
+      "slug": "lopez-de-micay-co19418"
+    },
+    "code": {
+      "id": "CO19418",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.329",
+      "lon": "-76.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19450",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mercaderes",
+      "en": "Mercaderes",
+      "slug": "mercaderes-co19450"
+    },
+    "code": {
+      "id": "CO19450",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.778",
+      "lon": "-77.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19455",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-co19455"
+    },
+    "code": {
+      "id": "CO19455",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.229",
+      "lon": "-76.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19473",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Morales",
+      "en": "Morales",
+      "slug": "morales-co19473"
+    },
+    "code": {
+      "id": "CO19473",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.822",
+      "lon": "-76.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19513",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Padilla",
+      "en": "Padilla",
+      "slug": "padilla-co19513"
+    },
+    "code": {
+      "id": "CO19513",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.201",
+      "lon": "-76.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19517",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Páez",
+      "en": "Paez",
+      "slug": "paez-co19517"
+    },
+    "code": {
+      "id": "CO19517",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.695",
+      "lon": "-75.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19532",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Patía",
+      "en": "Patia",
+      "slug": "patia-co19532"
+    },
+    "code": {
+      "id": "CO19532",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.118",
+      "lon": "-77.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19533",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Piamonte",
+      "en": "Piamonte",
+      "slug": "piamonte-co19533"
+    },
+    "code": {
+      "id": "CO19533",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.203",
+      "lon": "-76.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19548",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Piendamó - Tunía",
+      "en": "Piendamo - Tunia",
+      "slug": "piendamo-tunia-co19548"
+    },
+    "code": {
+      "id": "CO19548",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.329",
+      "lon": "-76.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Popayán",
+      "en": "Popayan",
+      "slug": "popayan-co19001"
+    },
+    "code": {
+      "id": "CO19001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.466",
+      "lon": "-76.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19573",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Tejada",
+      "en": "Puerto Tejada",
+      "slug": "puerto-tejada-co19573"
+    },
+    "code": {
+      "id": "CO19573",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.259",
+      "lon": "-76.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19585",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puracé",
+      "en": "Purace",
+      "slug": "purace-co19585"
+    },
+    "code": {
+      "id": "CO19585",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.329",
+      "lon": "-76.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19622",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rosas",
+      "en": "Rosas",
+      "slug": "rosas-co19622"
+    },
+    "code": {
+      "id": "CO19622",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.254",
+      "lon": "-76.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19693",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Sebastián",
+      "en": "San Sebastian",
+      "slug": "san-sebastian-co19693"
+    },
+    "code": {
+      "id": "CO19693",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.859",
+      "lon": "-76.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19701",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-co19701"
+    },
+    "code": {
+      "id": "CO19701",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.479",
+      "lon": "-76.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19698",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santander de Quilichao",
+      "en": "Santander de Quilichao",
+      "slug": "santander-de-quilichao-co19698"
+    },
+    "code": {
+      "id": "CO19698",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.987",
+      "lon": "-76.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19743",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Silvia",
+      "en": "Silvia",
+      "slug": "silvia-co19743"
+    },
+    "code": {
+      "id": "CO19743",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.677",
+      "lon": "-76.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19760",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sotará - Paispamba",
+      "en": "Sotara - Paispamba",
+      "slug": "sotara-paispamba-co19760"
+    },
+    "code": {
+      "id": "CO19760",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.247",
+      "lon": "-76.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19780",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Suárez",
+      "en": "Suarez",
+      "slug": "suarez-co19780"
+    },
+    "code": {
+      "id": "CO19780",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.074",
+      "lon": "-74.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19785",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-co19785"
+    },
+    "code": {
+      "id": "CO19785",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.766",
+      "lon": "-74.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19807",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Timbío",
+      "en": "Timbio",
+      "slug": "timbio-co19807"
+    },
+    "code": {
+      "id": "CO19807",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.375",
+      "lon": "-76.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19809",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Timbiquí",
+      "en": "Timbiqui",
+      "slug": "timbiqui-co19809"
+    },
+    "code": {
+      "id": "CO19809",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.72",
+      "lon": "-77.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19821",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Toribío",
+      "en": "Toribio",
+      "slug": "toribio-co19821"
+    },
+    "code": {
+      "id": "CO19821",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.979",
+      "lon": "-76.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19824",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Totoró",
+      "en": "Totoro",
+      "slug": "totoro-co19824"
+    },
+    "code": {
+      "id": "CO19824",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.522",
+      "lon": "-76.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO19845",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villa Rica",
+      "en": "Villa Rica",
+      "slug": "villa-rica-co19845"
+    },
+    "code": {
+      "id": "CO19845",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO19",
+        "level": 1,
+        "name": {
+          "local": "Cauca",
+          "en": "Cauca",
+          "slug": "cauca-co19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.2",
+      "lon": "-76.464"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

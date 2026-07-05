@@ -1,0 +1,45 @@
+{
+  "id": "CO68051",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Aratoca",
+    "en": "Aratoca",
+    "slug": "aratoca-co68051"
+  },
+  "code": {
+    "id": "CO68051",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.726",
+    "lon": "-73.019"
+  },
+  "metadata": {},
+  "source": {}
+}

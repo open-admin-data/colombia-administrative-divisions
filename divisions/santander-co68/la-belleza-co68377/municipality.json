@@ -1,0 +1,45 @@
+{
+  "id": "CO68377",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Belleza",
+    "en": "La Belleza",
+    "slug": "la-belleza-co68377"
+  },
+  "code": {
+    "id": "CO68377",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.911",
+    "lon": "-74.049"
+  },
+  "metadata": {},
+  "source": {}
+}

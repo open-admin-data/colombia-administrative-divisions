@@ -1,0 +1,45 @@
+{
+  "id": "CO52260",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Tambo",
+    "en": "El Tambo",
+    "slug": "el-tambo-co52260"
+  },
+  "code": {
+    "id": "CO52260",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.433",
+    "lon": "-77.392"
+  },
+  "metadata": {},
+  "source": {}
+}

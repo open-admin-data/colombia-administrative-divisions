@@ -1,0 +1,33 @@
+{
+  "id": "CO23",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Córdoba",
+    "en": "Cordoba",
+    "slug": "cordoba-co23"
+  },
+  "code": {
+    "id": "CO23",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 30
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.63",
+    "lon": "-75.61"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/cordoba-co23/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

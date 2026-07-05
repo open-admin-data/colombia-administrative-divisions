@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "CO13006",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Achí",
+      "en": "Achi",
+      "slug": "achi-co13006"
+    },
+    "code": {
+      "id": "CO13006",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.579",
+      "lon": "-74.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13030",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Altos del Rosario",
+      "en": "Altos del Rosario",
+      "slug": "altos-del-rosario-co13030"
+    },
+    "code": {
+      "id": "CO13030",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.744",
+      "lon": "-74.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13042",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arenal",
+      "en": "Arenal",
+      "slug": "arenal-co13042"
+    },
+    "code": {
+      "id": "CO13042",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.342",
+      "lon": "-74.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13052",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arjona",
+      "en": "Arjona",
+      "slug": "arjona-co13052"
+    },
+    "code": {
+      "id": "CO13052",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.179",
+      "lon": "-75.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13062",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arroyohondo",
+      "en": "Arroyohondo",
+      "slug": "arroyohondo-co13062"
+    },
+    "code": {
+      "id": "CO13062",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.237",
+      "lon": "-75.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13074",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Barranco de Loba",
+      "en": "Barranco de Loba",
+      "slug": "barranco-de-loba-co13074"
+    },
+    "code": {
+      "id": "CO13074",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.793",
+      "lon": "-74.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13140",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Calamar",
+      "en": "Calamar",
+      "slug": "calamar-co13140"
+    },
+    "code": {
+      "id": "CO13140",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.472",
+      "lon": "-72.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13160",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cantagallo",
+      "en": "Cantagallo",
+      "slug": "cantagallo-co13160"
+    },
+    "code": {
+      "id": "CO13160",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.254",
+      "lon": "-74.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cartagena de Indias",
+      "en": "Cartagena de Indias",
+      "slug": "cartagena-de-indias-co13001"
+    },
+    "code": {
+      "id": "CO13001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.373",
+      "lon": "-75.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13188",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cicuco",
+      "en": "Cicuco",
+      "slug": "cicuco-co13188"
+    },
+    "code": {
+      "id": "CO13188",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.23",
+      "lon": "-74.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13222",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Clemencia",
+      "en": "Clemencia",
+      "slug": "clemencia-co13222"
+    },
+    "code": {
+      "id": "CO13222",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.554",
+      "lon": "-75.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13212",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co13212"
+    },
+    "code": {
+      "id": "CO13212",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.793",
+      "lon": "-77.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13244",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Carmen de Bolívar",
+      "en": "El Carmen de Bolivar",
+      "slug": "el-carmen-de-bolivar-co13244"
+    },
+    "code": {
+      "id": "CO13244",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.706",
+      "lon": "-75.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13248",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Guamo",
+      "en": "El Guamo",
+      "slug": "el-guamo-co13248"
+    },
+    "code": {
+      "id": "CO13248",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.03",
+      "lon": "-74.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13268",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Peñón",
+      "en": "El Penon",
+      "slug": "el-penon-co13268"
+    },
+    "code": {
+      "id": "CO13268",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.1",
+      "lon": "-73.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13300",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Hatillo de Loba",
+      "en": "Hatillo de Loba",
+      "slug": "hatillo-de-loba-co13300"
+    },
+    "code": {
+      "id": "CO13300",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.986",
+      "lon": "-74.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13430",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Magangué",
+      "en": "Magangue",
+      "slug": "magangue-co13430"
+    },
+    "code": {
+      "id": "CO13430",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.124",
+      "lon": "-74.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13433",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mahates",
+      "en": "Mahates",
+      "slug": "mahates-co13433"
+    },
+    "code": {
+      "id": "CO13433",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.169",
+      "lon": "-75.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13440",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Margarita",
+      "en": "Margarita",
+      "slug": "margarita-co13440"
+    },
+    "code": {
+      "id": "CO13440",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.048",
+      "lon": "-74.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13442",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "María La Baja",
+      "en": "Maria La Baja",
+      "slug": "maria-la-baja-co13442"
+    },
+    "code": {
+      "id": "CO13442",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.969",
+      "lon": "-75.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13468",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mompós",
+      "en": "Mompos",
+      "slug": "mompos-co13468"
+    },
+    "code": {
+      "id": "CO13468",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.134",
+      "lon": "-74.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13458",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Montecristo",
+      "en": "Montecristo",
+      "slug": "montecristo-co13458"
+    },
+    "code": {
+      "id": "CO13458",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.954",
+      "lon": "-74.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13473",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Morales",
+      "en": "Morales",
+      "slug": "morales-co13473"
+    },
+    "code": {
+      "id": "CO13473",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.822",
+      "lon": "-76.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13490",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Norosí",
+      "en": "Norosi",
+      "slug": "norosi-co13490"
+    },
+    "code": {
+      "id": "CO13490",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.492",
+      "lon": "-74.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13549",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pinillos",
+      "en": "Pinillos",
+      "slug": "pinillos-co13549"
+    },
+    "code": {
+      "id": "CO13549",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.898",
+      "lon": "-74.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13580",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Regidor",
+      "en": "Regidor",
+      "slug": "regidor-co13580"
+    },
+    "code": {
+      "id": "CO13580",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.702",
+      "lon": "-73.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13600",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Río Viejo",
+      "en": "Rio Viejo",
+      "slug": "rio-viejo-co13600"
+    },
+    "code": {
+      "id": "CO13600",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.488",
+      "lon": "-74.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13620",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Cristóbal",
+      "en": "San Cristobal",
+      "slug": "san-cristobal-co13620"
+    },
+    "code": {
+      "id": "CO13620",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.368",
+      "lon": "-75.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13647",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Estanislao",
+      "en": "San Estanislao",
+      "slug": "san-estanislao-co13647"
+    },
+    "code": {
+      "id": "CO13647",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.363",
+      "lon": "-75.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13650",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-co13650"
+    },
+    "code": {
+      "id": "CO13650",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.092",
+      "lon": "-74.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13654",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Jacinto",
+      "en": "San Jacinto",
+      "slug": "san-jacinto-co13654"
+    },
+    "code": {
+      "id": "CO13654",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.843",
+      "lon": "-75.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13655",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Jacinto del Cauca",
+      "en": "San Jacinto del Cauca",
+      "slug": "san-jacinto-del-cauca-co13655"
+    },
+    "code": {
+      "id": "CO13655",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.251",
+      "lon": "-74.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13657",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan Nepomuceno",
+      "en": "San Juan Nepomuceno",
+      "slug": "san-juan-nepomuceno-co13657"
+    },
+    "code": {
+      "id": "CO13657",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.977",
+      "lon": "-75.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13667",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Martín de Loba",
+      "en": "San Martin de Loba",
+      "slug": "san-martin-de-loba-co13667"
+    },
+    "code": {
+      "id": "CO13667",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.763",
+      "lon": "-74.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13670",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-co13670"
+    },
+    "code": {
+      "id": "CO13670",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.677",
+      "lon": "-76.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13673",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Catalina",
+      "en": "Santa Catalina",
+      "slug": "santa-catalina-co13673"
+    },
+    "code": {
+      "id": "CO13673",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.638",
+      "lon": "-75.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13683",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-co13683"
+    },
+    "code": {
+      "id": "CO13683",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.479",
+      "lon": "-76.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13688",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rosa del Sur",
+      "en": "Santa Rosa del Sur",
+      "slug": "santa-rosa-del-sur-co13688"
+    },
+    "code": {
+      "id": "CO13688",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.736",
+      "lon": "-74.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13744",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Simití",
+      "en": "Simiti",
+      "slug": "simiti-co13744"
+    },
+    "code": {
+      "id": "CO13744",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.818",
+      "lon": "-74.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13760",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Soplaviento",
+      "en": "Soplaviento",
+      "slug": "soplaviento-co13760"
+    },
+    "code": {
+      "id": "CO13760",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.331",
+      "lon": "-75.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13780",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Talaigua Nuevo",
+      "en": "Talaigua Nuevo",
+      "slug": "talaigua-nuevo-co13780"
+    },
+    "code": {
+      "id": "CO13780",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.275",
+      "lon": "-74.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13810",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tiquisio",
+      "en": "Tiquisio",
+      "slug": "tiquisio-co13810"
+    },
+    "code": {
+      "id": "CO13810",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.218",
+      "lon": "-74.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13836",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Turbaco",
+      "en": "Turbaco",
+      "slug": "turbaco-co13836"
+    },
+    "code": {
+      "id": "CO13836",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.343",
+      "lon": "-75.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13838",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Turbaná",
+      "en": "Turbana",
+      "slug": "turbana-co13838"
+    },
+    "code": {
+      "id": "CO13838",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "-75.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13873",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villanueva",
+      "en": "Villanueva",
+      "slug": "villanueva-co13873"
+    },
+    "code": {
+      "id": "CO13873",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.487",
+      "lon": "-72.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO13894",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zambrano",
+      "en": "Zambrano",
+      "slug": "zambrano-co13894"
+    },
+    "code": {
+      "id": "CO13894",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO13",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-co13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.765",
+      "lon": "-74.899"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

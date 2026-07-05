@@ -1,0 +1,45 @@
+{
+  "id": "CO99624",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Rosalía",
+    "en": "Santa Rosalia",
+    "slug": "santa-rosalia-co99624"
+  },
+  "code": {
+    "id": "CO99624",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO99",
+    "level": 1,
+    "name": {
+      "local": "Vichada",
+      "en": "Vichada",
+      "slug": "vichada-co99"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO99",
+      "level": 1,
+      "name": {
+        "local": "Vichada",
+        "en": "Vichada",
+        "slug": "vichada-co99"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.83",
+    "lon": "-70.637"
+  },
+  "metadata": {},
+  "source": {}
+}

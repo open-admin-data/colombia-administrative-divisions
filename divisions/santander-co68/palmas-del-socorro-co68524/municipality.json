@@ -1,0 +1,45 @@
+{
+  "id": "CO68524",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Palmas del Socorro",
+    "en": "Palmas del Socorro",
+    "slug": "palmas-del-socorro-co68524"
+  },
+  "code": {
+    "id": "CO68524",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.387",
+    "lon": "-73.285"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,329 @@
+# Narino — Colombia Administrative Divisions
+
+> 64 municipalitys
+> Code: CO52
+> Coordinates: 1.503, -77.98
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Albán (Alban)
+
+Code: CO52019, Coordinates: 4.893, -74.45
+
+
+### Aldana
+
+Code: CO52022, Coordinates: 0.906, -77.693
+
+
+### Ancuya
+
+Code: CO52036, Coordinates: 1.25, -77.534
+
+
+### Arboleda
+
+Code: CO52051, Coordinates: 1.48, -77.13
+
+
+### Barbacoas
+
+Code: CO52079, Coordinates: 1.493, -78.142
+
+
+### Belén (Belen)
+
+Code: CO52083, Coordinates: 1.597, -77.047
+
+
+### Buesaco
+
+Code: CO52110, Coordinates: 1.331, -77.099
+
+
+### Chachagüí (Chachagui)
+
+Code: CO52240, Coordinates: 1.4, -77.276
+
+
+### Colón (Colon)
+
+Code: CO52203, Coordinates: 1.234, -76.966
+
+
+### Consacá (Consaca)
+
+Code: CO52207, Coordinates: 1.211, -77.449
+
+
+### Contadero
+
+Code: CO52210, Coordinates: 0.936, -77.518
+
+
+### Córdoba (Cordoba)
+
+Code: CO52215, Coordinates: 0.793, -77.4
+
+
+### Cuaspud Carlosama
+
+Code: CO52224, Coordinates: 1.503, -77.98
+
+
+### Cumbal
+
+Code: CO52227, Coordinates: 0.911, -77.951
+
+
+### Cumbitara
+
+Code: CO52233, Coordinates: 1.745, -77.594
+
+
+### El Charco
+
+Code: CO52250, Coordinates: 2.167, -77.821
+
+
+### El Peñol (El Penol)
+
+Code: CO52254, Coordinates: 1.514, -77.43
+
+
+### El Rosario
+
+Code: CO52256, Coordinates: 1.837, -77.453
+
+
+### El Tablón de Gómez (El Tablon de Gomez)
+
+Code: CO52258, Coordinates: 1.4, -76.994
+
+
+### El Tambo
+
+Code: CO52260, Coordinates: 1.433, -77.392
+
+
+### Francisco Pizarro
+
+Code: CO52520, Coordinates: 1.503, -77.98
+
+
+### Funes
+
+Code: CO52287, Coordinates: 0.92, -77.334
+
+
+### Guachucal
+
+Code: CO52317, Coordinates: 0.976, -77.711
+
+
+### Guaitarilla
+
+Code: CO52320, Coordinates: 1.155, -77.53
+
+
+### Gualmatán (Gualmatan)
+
+Code: CO52323, Coordinates: 0.929, -77.582
+
+
+### Iles
+
+Code: CO52352, Coordinates: 0.978, -77.522
+
+
+### Imués (Imues)
+
+Code: CO52354, Coordinates: 1.075, -77.505
+
+
+### Ipiales
+
+Code: CO52356, Coordinates: 0.628, -77.451
+
+
+### La Cruz
+
+Code: CO52378, Coordinates: 1.59, -76.932
+
+
+### La Florida
+
+Code: CO52381, Coordinates: 1.339, -77.375
+
+
+### La Llanada
+
+Code: CO52385, Coordinates: 1.565, -77.738
+
+
+### La Tola
+
+Code: CO52390, Coordinates: 2.308, -78.207
+
+
+### La Unión (La Union)
+
+Code: CO52399, Coordinates: 8.804, -75.276
+
+
+### Leiva
+
+Code: CO52405, Coordinates: 1.972, -77.31
+
+
+### Linares
+
+Code: CO52411, Coordinates: 1.405, -77.523
+
+
+### Los Andes
+
+Code: CO52418, Coordinates: 1.661, -77.706
+
+
+### Magüí (Magui)
+
+Code: CO52427, Coordinates: 1.503, -77.98
+
+
+### Mallama
+
+Code: CO52435, Coordinates: 1.503, -77.98
+
+
+### Mosquera
+
+Code: CO52473, Coordinates: 2.404, -78.474
+
+
+### Nariño (Narino)
+
+Code: CO52480, Coordinates: 1.279, -77.353
+
+
+### Olaya Herrera
+
+Code: CO52490, Coordinates: 1.503, -77.98
+
+
+### Ospina
+
+Code: CO52506, Coordinates: 1.029, -77.546
+
+
+### Pasto
+
+Code: CO52001, Coordinates: 1.102, -77.223
+
+
+### Policarpa
+
+Code: CO52540, Coordinates: 1.729, -77.492
+
+
+### Potosí (Potosi)
+
+Code: CO52560, Coordinates: 0.751, -77.473
+
+
+### Providencia
+
+Code: CO52565, Coordinates: 1.233, -77.597
+
+
+### Puerres
+
+Code: CO52573, Coordinates: 0.838, -77.365
+
+
+### Pupiales
+
+Code: CO52585, Coordinates: 0.907, -77.628
+
+
+### Ricaurte
+
+Code: CO52612, Coordinates: 1.256, -78.021
+
+
+### Roberto Payán (Roberto Payan)
+
+Code: CO52621, Coordinates: 1.503, -77.98
+
+
+### Samaniego
+
+Code: CO52678, Coordinates: 1.439, -77.713
+
+
+### San Andrés de Tumaco (San Andres de Tumaco)
+
+Code: CO52835, Coordinates: 1.503, -77.98
+
+
+### San Bernardo
+
+Code: CO52685, Coordinates: 1.526, -77.01
+
+
+### San Lorenzo
+
+Code: CO52687, Coordinates: 1.568, -77.23
+
+
+### San Pablo
+
+Code: CO52693, Coordinates: 1.677, -76.988
+
+
+### San Pedro de Cartago
+
+Code: CO52694, Coordinates: 1.532, -77.099
+
+
+### Sandoná (Sandona)
+
+Code: CO52683, Coordinates: 1.289, -77.454
+
+
+### Santa Bárbara (Santa Barbara)
+
+Code: CO52696, Coordinates: 6.987, -72.895
+
+
+### Santacruz
+
+Code: CO52699, Coordinates: 1.503, -77.98
+
+
+### Sapuyes
+
+Code: CO52720, Coordinates: 1.035, -77.667
+
+
+### Taminango
+
+Code: CO52786, Coordinates: 1.598, -77.316
+
+
+### Tangua
+
+Code: CO52788, Coordinates: 1.07, -77.344
+
+
+### Túquerres (Tuquerres)
+
+Code: CO52838, Coordinates: 1.148, -77.626
+
+
+### Yacuanquer
+
+Code: CO52885, Coordinates: 1.123, -77.429
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "CO19809",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Timbiquí",
+    "en": "Timbiqui",
+    "slug": "timbiqui-co19809"
+  },
+  "code": {
+    "id": "CO19809",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.72",
+    "lon": "-77.512"
+  },
+  "metadata": {},
+  "source": {}
+}

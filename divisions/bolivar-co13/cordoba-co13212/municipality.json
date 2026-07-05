@@ -1,0 +1,45 @@
+{
+  "id": "CO13212",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Córdoba",
+    "en": "Cordoba",
+    "slug": "cordoba-co13212"
+  },
+  "code": {
+    "id": "CO13212",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.793",
+    "lon": "-77.4"
+  },
+  "metadata": {},
+  "source": {}
+}

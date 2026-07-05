@@ -1,0 +1,45 @@
+{
+  "id": "CO13300",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Hatillo de Loba",
+    "en": "Hatillo de Loba",
+    "slug": "hatillo-de-loba-co13300"
+  },
+  "code": {
+    "id": "CO13300",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.986",
+    "lon": "-74.099"
+  },
+  "metadata": {},
+  "source": {}
+}

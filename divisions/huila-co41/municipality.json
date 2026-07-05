@@ -1,0 +1,1667 @@
+[
+  {
+    "id": "CO41006",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Acevedo",
+      "en": "Acevedo",
+      "slug": "acevedo-co41006"
+    },
+    "code": {
+      "id": "CO41006",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.712",
+      "lon": "-75.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41013",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agrado",
+      "en": "Agrado",
+      "slug": "agrado-co41013"
+    },
+    "code": {
+      "id": "CO41013",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.269",
+      "lon": "-75.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41016",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aipe",
+      "en": "Aipe",
+      "slug": "aipe-co41016"
+    },
+    "code": {
+      "id": "CO41016",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.268",
+      "lon": "-75.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Algeciras",
+      "en": "Algeciras",
+      "slug": "algeciras-co41020"
+    },
+    "code": {
+      "id": "CO41020",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.51",
+      "lon": "-75.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41026",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Altamira",
+      "en": "Altamira",
+      "slug": "altamira-co41026"
+    },
+    "code": {
+      "id": "CO41026",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.077",
+      "lon": "-75.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41078",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Baraya",
+      "en": "Baraya",
+      "slug": "baraya-co41078"
+    },
+    "code": {
+      "id": "CO41078",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.13",
+      "lon": "-74.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41132",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Campoalegre",
+      "en": "Campoalegre",
+      "slug": "campoalegre-co41132"
+    },
+    "code": {
+      "id": "CO41132",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.66",
+      "lon": "-75.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41206",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Colombia",
+      "en": "Colombia",
+      "slug": "colombia-co41206"
+    },
+    "code": {
+      "id": "CO41206",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.464",
+      "lon": "-74.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41244",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Elías",
+      "en": "Elias",
+      "slug": "elias-co41244"
+    },
+    "code": {
+      "id": "CO41244",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.009",
+      "lon": "-75.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41298",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Garzón",
+      "en": "Garzon",
+      "slug": "garzon-co41298"
+    },
+    "code": {
+      "id": "CO41298",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.183",
+      "lon": "-75.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41306",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gigante",
+      "en": "Gigante",
+      "slug": "gigante-co41306"
+    },
+    "code": {
+      "id": "CO41306",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.382",
+      "lon": "-75.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41319",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guadalupe",
+      "en": "Guadalupe",
+      "slug": "guadalupe-co41319"
+    },
+    "code": {
+      "id": "CO41319",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.863",
+      "lon": "-75.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41349",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Hobo",
+      "en": "Hobo",
+      "slug": "hobo-co41349"
+    },
+    "code": {
+      "id": "CO41349",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.559",
+      "lon": "-75.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41357",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Íquira",
+      "en": "Iquira",
+      "slug": "iquira-co41357"
+    },
+    "code": {
+      "id": "CO41357",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.673",
+      "lon": "-75.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41359",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Isnos",
+      "en": "Isnos",
+      "slug": "isnos-co41359"
+    },
+    "code": {
+      "id": "CO41359",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.028",
+      "lon": "-76.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41378",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Argentina",
+      "en": "La Argentina",
+      "slug": "la-argentina-co41378"
+    },
+    "code": {
+      "id": "CO41378",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.195",
+      "lon": "-76.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41396",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Plata",
+      "en": "La Plata",
+      "slug": "la-plata-co41396"
+    },
+    "code": {
+      "id": "CO41396",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.323",
+      "lon": "-75.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41483",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nátaga",
+      "en": "Nataga",
+      "slug": "nataga-co41483"
+    },
+    "code": {
+      "id": "CO41483",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.585",
+      "lon": "-75.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Neiva",
+      "en": "Neiva",
+      "slug": "neiva-co41001"
+    },
+    "code": {
+      "id": "CO41001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.026",
+      "lon": "-75.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41503",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Oporapa",
+      "en": "Oporapa",
+      "slug": "oporapa-co41503"
+    },
+    "code": {
+      "id": "CO41503",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.065",
+      "lon": "-76.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41518",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paicol",
+      "en": "Paicol",
+      "slug": "paicol-co41518"
+    },
+    "code": {
+      "id": "CO41518",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.416",
+      "lon": "-75.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41524",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palermo",
+      "en": "Palermo",
+      "slug": "palermo-co41524"
+    },
+    "code": {
+      "id": "CO41524",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.929",
+      "lon": "-75.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41530",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palestina",
+      "en": "Palestina",
+      "slug": "palestina-co41530"
+    },
+    "code": {
+      "id": "CO41530",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.685",
+      "lon": "-76.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41548",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pital",
+      "en": "Pital",
+      "slug": "pital-co41548"
+    },
+    "code": {
+      "id": "CO41548",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.252",
+      "lon": "-75.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41551",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pitalito",
+      "en": "Pitalito",
+      "slug": "pitalito-co41551"
+    },
+    "code": {
+      "id": "CO41551",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.845",
+      "lon": "-76.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41615",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rivera",
+      "en": "Rivera",
+      "slug": "rivera-co41615"
+    },
+    "code": {
+      "id": "CO41615",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.782",
+      "lon": "-75.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41660",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Saladoblanco",
+      "en": "Saladoblanco",
+      "slug": "saladoblanco-co41660"
+    },
+    "code": {
+      "id": "CO41660",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.073",
+      "lon": "-76.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41668",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Agustín",
+      "en": "San Agustin",
+      "slug": "san-agustin-co41668"
+    },
+    "code": {
+      "id": "CO41668",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.939",
+      "lon": "-76.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41676",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa María",
+      "en": "Santa Maria",
+      "slug": "santa-maria-co41676"
+    },
+    "code": {
+      "id": "CO41676",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.926",
+      "lon": "-75.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41770",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Suaza",
+      "en": "Suaza",
+      "slug": "suaza-co41770"
+    },
+    "code": {
+      "id": "CO41770",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.878",
+      "lon": "-75.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41791",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tarqui",
+      "en": "Tarqui",
+      "slug": "tarqui-co41791"
+    },
+    "code": {
+      "id": "CO41791",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.124",
+      "lon": "-75.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41799",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tello",
+      "en": "Tello",
+      "slug": "tello-co41799"
+    },
+    "code": {
+      "id": "CO41799",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.046",
+      "lon": "-75.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41801",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Teruel",
+      "en": "Teruel",
+      "slug": "teruel-co41801"
+    },
+    "code": {
+      "id": "CO41801",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.83",
+      "lon": "-75.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41797",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tesalia",
+      "en": "Tesalia",
+      "slug": "tesalia-co41797"
+    },
+    "code": {
+      "id": "CO41797",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.512",
+      "lon": "-75.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41807",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Timaná",
+      "en": "Timana",
+      "slug": "timana-co41807"
+    },
+    "code": {
+      "id": "CO41807",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.96",
+      "lon": "-75.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41872",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villavieja",
+      "en": "Villavieja",
+      "slug": "villavieja-co41872"
+    },
+    "code": {
+      "id": "CO41872",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.249",
+      "lon": "-75.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO41885",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yaguará",
+      "en": "Yaguara",
+      "slug": "yaguara-co41885"
+    },
+    "code": {
+      "id": "CO41885",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO41",
+        "level": 1,
+        "name": {
+          "local": "Huila",
+          "en": "Huila",
+          "slug": "huila-co41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.645",
+      "lon": "-75.5"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

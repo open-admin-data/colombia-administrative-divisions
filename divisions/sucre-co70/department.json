@@ -1,0 +1,33 @@
+{
+  "id": "CO70",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Sucre",
+    "en": "Sucre",
+    "slug": "sucre-co70"
+  },
+  "code": {
+    "id": "CO70",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.168",
+    "lon": "-75.164"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/sucre-co70/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

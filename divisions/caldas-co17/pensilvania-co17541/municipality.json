@@ -1,0 +1,45 @@
+{
+  "id": "CO17541",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pensilvania",
+    "en": "Pensilvania",
+    "slug": "pensilvania-co17541"
+  },
+  "code": {
+    "id": "CO17541",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO17",
+    "level": 1,
+    "name": {
+      "local": "Caldas",
+      "en": "Caldas",
+      "slug": "caldas-co17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO17",
+      "level": 1,
+      "name": {
+        "local": "Caldas",
+        "en": "Caldas",
+        "slug": "caldas-co17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.405",
+    "lon": "-75.187"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CO41396",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Plata",
+    "en": "La Plata",
+    "slug": "la-plata-co41396"
+  },
+  "code": {
+    "id": "CO41396",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO41",
+    "level": 1,
+    "name": {
+      "local": "Huila",
+      "en": "Huila",
+      "slug": "huila-co41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.323",
+    "lon": "-75.976"
+  },
+  "metadata": {},
+  "source": {}
+}

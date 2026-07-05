@@ -1,0 +1,45 @@
+{
+  "id": "CO47545",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pijiño del Carmen",
+    "en": "Pijino del Carmen",
+    "slug": "pijino-del-carmen-co47545"
+  },
+  "code": {
+    "id": "CO47545",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO47",
+    "level": 1,
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-co47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.532",
+    "lon": "-74.125"
+  },
+  "metadata": {},
+  "source": {}
+}

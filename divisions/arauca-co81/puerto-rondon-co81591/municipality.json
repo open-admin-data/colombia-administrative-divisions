@@ -1,0 +1,45 @@
+{
+  "id": "CO81591",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Rondón",
+    "en": "Puerto Rondon",
+    "slug": "puerto-rondon-co81591"
+  },
+  "code": {
+    "id": "CO81591",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO81",
+    "level": 1,
+    "name": {
+      "local": "Arauca",
+      "en": "Arauca",
+      "slug": "arauca-co81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO81",
+      "level": 1,
+      "name": {
+        "local": "Arauca",
+        "en": "Arauca",
+        "slug": "arauca-co81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.479",
+    "lon": "-70.999"
+  },
+  "metadata": {},
+  "source": {}
+}

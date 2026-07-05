@@ -1,0 +1,33 @@
+{
+  "id": "CO20",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Cesar",
+    "en": "Cesar",
+    "slug": "cesar-co20"
+  },
+  "code": {
+    "id": "CO20",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 25
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.517",
+    "lon": "-73.516"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/cesar-co20/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

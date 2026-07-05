@@ -1,0 +1,45 @@
+{
+  "id": "CO18610",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San José del Fragua",
+    "en": "San Jose del Fragua",
+    "slug": "san-jose-del-fragua-co18610"
+  },
+  "code": {
+    "id": "CO18610",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO18",
+    "level": 1,
+    "name": {
+      "local": "Caquetá",
+      "en": "Caqueta",
+      "slug": "caqueta-co18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO18",
+      "level": 1,
+      "name": {
+        "local": "Caquetá",
+        "en": "Caqueta",
+        "slug": "caqueta-co18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.305",
+    "lon": "-76.125"
+  },
+  "metadata": {},
+  "source": {}
+}

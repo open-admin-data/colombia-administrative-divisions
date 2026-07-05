@@ -1,0 +1,45 @@
+{
+  "id": "CO50001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Villavicencio",
+    "en": "Villavicencio",
+    "slug": "villavicencio-co50001"
+  },
+  "code": {
+    "id": "CO50001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO50",
+    "level": 1,
+    "name": {
+      "local": "Meta",
+      "en": "Meta",
+      "slug": "meta-co50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.13",
+    "lon": "-73.538"
+  },
+  "metadata": {},
+  "source": {}
+}

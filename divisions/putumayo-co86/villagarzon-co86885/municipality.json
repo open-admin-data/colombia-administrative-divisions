@@ -1,0 +1,45 @@
+{
+  "id": "CO86885",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Villagarzón",
+    "en": "Villagarzon",
+    "slug": "villagarzon-co86885"
+  },
+  "code": {
+    "id": "CO86885",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO86",
+    "level": 1,
+    "name": {
+      "local": "Putumayo",
+      "en": "Putumayo",
+      "slug": "putumayo-co86"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO86",
+      "level": 1,
+      "name": {
+        "local": "Putumayo",
+        "en": "Putumayo",
+        "slug": "putumayo-co86"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.928",
+    "lon": "-76.748"
+  },
+  "metadata": {},
+  "source": {}
+}

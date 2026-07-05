@@ -1,0 +1,45 @@
+{
+  "id": "CO13074",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Barranco de Loba",
+    "en": "Barranco de Loba",
+    "slug": "barranco-de-loba-co13074"
+  },
+  "code": {
+    "id": "CO13074",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.793",
+    "lon": "-74.163"
+  },
+  "metadata": {},
+  "source": {}
+}

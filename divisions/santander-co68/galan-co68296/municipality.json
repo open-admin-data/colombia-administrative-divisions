@@ -1,0 +1,45 @@
+{
+  "id": "CO68296",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Galán",
+    "en": "Galan",
+    "slug": "galan-co68296"
+  },
+  "code": {
+    "id": "CO68296",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.671",
+    "lon": "-73.325"
+  },
+  "metadata": {},
+  "source": {}
+}

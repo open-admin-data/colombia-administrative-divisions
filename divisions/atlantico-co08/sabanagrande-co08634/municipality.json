@@ -1,0 +1,45 @@
+{
+  "id": "CO08634",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sabanagrande",
+    "en": "Sabanagrande",
+    "slug": "sabanagrande-co08634"
+  },
+  "code": {
+    "id": "CO08634",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.797",
+    "lon": "-74.781"
+  },
+  "metadata": {},
+  "source": {}
+}

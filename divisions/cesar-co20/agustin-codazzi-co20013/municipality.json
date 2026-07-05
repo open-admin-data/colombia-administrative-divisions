@@ -1,0 +1,45 @@
+{
+  "id": "CO20013",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Agustín Codazzi",
+    "en": "Agustin Codazzi",
+    "slug": "agustin-codazzi-co20013"
+  },
+  "code": {
+    "id": "CO20013",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.926",
+    "lon": "-73.31"
+  },
+  "metadata": {},
+  "source": {}
+}

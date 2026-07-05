@@ -1,0 +1,45 @@
+{
+  "id": "CO91407",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Pedrera",
+    "en": "La Pedrera",
+    "slug": "la-pedrera-co91407"
+  },
+  "code": {
+    "id": "CO91407",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO91",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-co91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.937",
+    "lon": "-69.968"
+  },
+  "metadata": {},
+  "source": {}
+}

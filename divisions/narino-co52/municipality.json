@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "CO52019",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Albán",
+      "en": "Alban",
+      "slug": "alban-co52019"
+    },
+    "code": {
+      "id": "CO52019",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.893",
+      "lon": "-74.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52022",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aldana",
+      "en": "Aldana",
+      "slug": "aldana-co52022"
+    },
+    "code": {
+      "id": "CO52022",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.906",
+      "lon": "-77.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52036",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ancuya",
+      "en": "Ancuya",
+      "slug": "ancuya-co52036"
+    },
+    "code": {
+      "id": "CO52036",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.25",
+      "lon": "-77.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52051",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arboleda",
+      "en": "Arboleda",
+      "slug": "arboleda-co52051"
+    },
+    "code": {
+      "id": "CO52051",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.48",
+      "lon": "-77.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52079",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Barbacoas",
+      "en": "Barbacoas",
+      "slug": "barbacoas-co52079"
+    },
+    "code": {
+      "id": "CO52079",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.493",
+      "lon": "-78.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52083",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Belén",
+      "en": "Belen",
+      "slug": "belen-co52083"
+    },
+    "code": {
+      "id": "CO52083",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.597",
+      "lon": "-77.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52110",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buesaco",
+      "en": "Buesaco",
+      "slug": "buesaco-co52110"
+    },
+    "code": {
+      "id": "CO52110",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.331",
+      "lon": "-77.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52240",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chachagüí",
+      "en": "Chachagui",
+      "slug": "chachagui-co52240"
+    },
+    "code": {
+      "id": "CO52240",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.4",
+      "lon": "-77.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52203",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Colón",
+      "en": "Colon",
+      "slug": "colon-co52203"
+    },
+    "code": {
+      "id": "CO52203",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.234",
+      "lon": "-76.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52207",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Consacá",
+      "en": "Consaca",
+      "slug": "consaca-co52207"
+    },
+    "code": {
+      "id": "CO52207",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.211",
+      "lon": "-77.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52210",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Contadero",
+      "en": "Contadero",
+      "slug": "contadero-co52210"
+    },
+    "code": {
+      "id": "CO52210",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.936",
+      "lon": "-77.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52215",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-co52215"
+    },
+    "code": {
+      "id": "CO52215",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.793",
+      "lon": "-77.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52224",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cuaspud Carlosama",
+      "en": "Cuaspud Carlosama",
+      "slug": "cuaspud-carlosama-co52224"
+    },
+    "code": {
+      "id": "CO52224",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.503",
+      "lon": "-77.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52227",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cumbal",
+      "en": "Cumbal",
+      "slug": "cumbal-co52227"
+    },
+    "code": {
+      "id": "CO52227",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.911",
+      "lon": "-77.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52233",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cumbitara",
+      "en": "Cumbitara",
+      "slug": "cumbitara-co52233"
+    },
+    "code": {
+      "id": "CO52233",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.745",
+      "lon": "-77.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52250",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Charco",
+      "en": "El Charco",
+      "slug": "el-charco-co52250"
+    },
+    "code": {
+      "id": "CO52250",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.167",
+      "lon": "-77.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52254",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Peñol",
+      "en": "El Penol",
+      "slug": "el-penol-co52254"
+    },
+    "code": {
+      "id": "CO52254",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.514",
+      "lon": "-77.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52256",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Rosario",
+      "en": "El Rosario",
+      "slug": "el-rosario-co52256"
+    },
+    "code": {
+      "id": "CO52256",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.837",
+      "lon": "-77.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52258",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Tablón de Gómez",
+      "en": "El Tablon de Gomez",
+      "slug": "el-tablon-de-gomez-co52258"
+    },
+    "code": {
+      "id": "CO52258",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.4",
+      "lon": "-76.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52260",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Tambo",
+      "en": "El Tambo",
+      "slug": "el-tambo-co52260"
+    },
+    "code": {
+      "id": "CO52260",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.433",
+      "lon": "-77.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Francisco Pizarro",
+      "en": "Francisco Pizarro",
+      "slug": "francisco-pizarro-co52520"
+    },
+    "code": {
+      "id": "CO52520",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.503",
+      "lon": "-77.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52287",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Funes",
+      "en": "Funes",
+      "slug": "funes-co52287"
+    },
+    "code": {
+      "id": "CO52287",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.92",
+      "lon": "-77.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52317",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guachucal",
+      "en": "Guachucal",
+      "slug": "guachucal-co52317"
+    },
+    "code": {
+      "id": "CO52317",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.976",
+      "lon": "-77.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52320",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guaitarilla",
+      "en": "Guaitarilla",
+      "slug": "guaitarilla-co52320"
+    },
+    "code": {
+      "id": "CO52320",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.155",
+      "lon": "-77.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52323",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gualmatán",
+      "en": "Gualmatan",
+      "slug": "gualmatan-co52323"
+    },
+    "code": {
+      "id": "CO52323",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.929",
+      "lon": "-77.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52352",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Iles",
+      "en": "Iles",
+      "slug": "iles-co52352"
+    },
+    "code": {
+      "id": "CO52352",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.978",
+      "lon": "-77.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52354",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Imués",
+      "en": "Imues",
+      "slug": "imues-co52354"
+    },
+    "code": {
+      "id": "CO52354",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.075",
+      "lon": "-77.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52356",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ipiales",
+      "en": "Ipiales",
+      "slug": "ipiales-co52356"
+    },
+    "code": {
+      "id": "CO52356",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.628",
+      "lon": "-77.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52378",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Cruz",
+      "en": "La Cruz",
+      "slug": "la-cruz-co52378"
+    },
+    "code": {
+      "id": "CO52378",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.59",
+      "lon": "-76.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52381",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Florida",
+      "en": "La Florida",
+      "slug": "la-florida-co52381"
+    },
+    "code": {
+      "id": "CO52381",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.339",
+      "lon": "-77.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52385",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Llanada",
+      "en": "La Llanada",
+      "slug": "la-llanada-co52385"
+    },
+    "code": {
+      "id": "CO52385",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.565",
+      "lon": "-77.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52390",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Tola",
+      "en": "La Tola",
+      "slug": "la-tola-co52390"
+    },
+    "code": {
+      "id": "CO52390",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.308",
+      "lon": "-78.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52399",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Unión",
+      "en": "La Union",
+      "slug": "la-union-co52399"
+    },
+    "code": {
+      "id": "CO52399",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.804",
+      "lon": "-75.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52405",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Leiva",
+      "en": "Leiva",
+      "slug": "leiva-co52405"
+    },
+    "code": {
+      "id": "CO52405",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.972",
+      "lon": "-77.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52411",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Linares",
+      "en": "Linares",
+      "slug": "linares-co52411"
+    },
+    "code": {
+      "id": "CO52411",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.405",
+      "lon": "-77.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52418",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Los Andes",
+      "en": "Los Andes",
+      "slug": "los-andes-co52418"
+    },
+    "code": {
+      "id": "CO52418",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.661",
+      "lon": "-77.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52427",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Magüí",
+      "en": "Magui",
+      "slug": "magui-co52427"
+    },
+    "code": {
+      "id": "CO52427",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.503",
+      "lon": "-77.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52435",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mallama",
+      "en": "Mallama",
+      "slug": "mallama-co52435"
+    },
+    "code": {
+      "id": "CO52435",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.503",
+      "lon": "-77.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52473",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mosquera",
+      "en": "Mosquera",
+      "slug": "mosquera-co52473"
+    },
+    "code": {
+      "id": "CO52473",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.404",
+      "lon": "-78.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52480",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52480"
+    },
+    "code": {
+      "id": "CO52480",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.279",
+      "lon": "-77.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52490",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Olaya Herrera",
+      "en": "Olaya Herrera",
+      "slug": "olaya-herrera-co52490"
+    },
+    "code": {
+      "id": "CO52490",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.503",
+      "lon": "-77.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52506",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ospina",
+      "en": "Ospina",
+      "slug": "ospina-co52506"
+    },
+    "code": {
+      "id": "CO52506",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.029",
+      "lon": "-77.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pasto",
+      "en": "Pasto",
+      "slug": "pasto-co52001"
+    },
+    "code": {
+      "id": "CO52001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.102",
+      "lon": "-77.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52540",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Policarpa",
+      "en": "Policarpa",
+      "slug": "policarpa-co52540"
+    },
+    "code": {
+      "id": "CO52540",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.729",
+      "lon": "-77.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52560",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Potosí",
+      "en": "Potosi",
+      "slug": "potosi-co52560"
+    },
+    "code": {
+      "id": "CO52560",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.751",
+      "lon": "-77.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52565",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Providencia",
+      "en": "Providencia",
+      "slug": "providencia-co52565"
+    },
+    "code": {
+      "id": "CO52565",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.233",
+      "lon": "-77.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52573",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerres",
+      "en": "Puerres",
+      "slug": "puerres-co52573"
+    },
+    "code": {
+      "id": "CO52573",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.838",
+      "lon": "-77.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52585",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pupiales",
+      "en": "Pupiales",
+      "slug": "pupiales-co52585"
+    },
+    "code": {
+      "id": "CO52585",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "0.907",
+      "lon": "-77.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52612",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ricaurte",
+      "en": "Ricaurte",
+      "slug": "ricaurte-co52612"
+    },
+    "code": {
+      "id": "CO52612",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.256",
+      "lon": "-78.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52621",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Roberto Payán",
+      "en": "Roberto Payan",
+      "slug": "roberto-payan-co52621"
+    },
+    "code": {
+      "id": "CO52621",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.503",
+      "lon": "-77.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52678",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Samaniego",
+      "en": "Samaniego",
+      "slug": "samaniego-co52678"
+    },
+    "code": {
+      "id": "CO52678",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.439",
+      "lon": "-77.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52835",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Andrés de Tumaco",
+      "en": "San Andres de Tumaco",
+      "slug": "san-andres-de-tumaco-co52835"
+    },
+    "code": {
+      "id": "CO52835",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.503",
+      "lon": "-77.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52685",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Bernardo",
+      "en": "San Bernardo",
+      "slug": "san-bernardo-co52685"
+    },
+    "code": {
+      "id": "CO52685",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.526",
+      "lon": "-77.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52687",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Lorenzo",
+      "en": "San Lorenzo",
+      "slug": "san-lorenzo-co52687"
+    },
+    "code": {
+      "id": "CO52687",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.568",
+      "lon": "-77.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52693",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-co52693"
+    },
+    "code": {
+      "id": "CO52693",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.677",
+      "lon": "-76.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52694",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Pedro de Cartago",
+      "en": "San Pedro de Cartago",
+      "slug": "san-pedro-de-cartago-co52694"
+    },
+    "code": {
+      "id": "CO52694",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.532",
+      "lon": "-77.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52683",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sandoná",
+      "en": "Sandona",
+      "slug": "sandona-co52683"
+    },
+    "code": {
+      "id": "CO52683",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.289",
+      "lon": "-77.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52696",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Bárbara",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-co52696"
+    },
+    "code": {
+      "id": "CO52696",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.987",
+      "lon": "-72.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52699",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santacruz",
+      "en": "Santacruz",
+      "slug": "santacruz-co52699"
+    },
+    "code": {
+      "id": "CO52699",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.503",
+      "lon": "-77.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52720",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sapuyes",
+      "en": "Sapuyes",
+      "slug": "sapuyes-co52720"
+    },
+    "code": {
+      "id": "CO52720",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.035",
+      "lon": "-77.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52786",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Taminango",
+      "en": "Taminango",
+      "slug": "taminango-co52786"
+    },
+    "code": {
+      "id": "CO52786",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.598",
+      "lon": "-77.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52788",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tangua",
+      "en": "Tangua",
+      "slug": "tangua-co52788"
+    },
+    "code": {
+      "id": "CO52788",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.07",
+      "lon": "-77.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52838",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Túquerres",
+      "en": "Tuquerres",
+      "slug": "tuquerres-co52838"
+    },
+    "code": {
+      "id": "CO52838",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.148",
+      "lon": "-77.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "CO52885",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Yacuanquer",
+      "en": "Yacuanquer",
+      "slug": "yacuanquer-co52885"
+    },
+    "code": {
+      "id": "CO52885",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO52",
+        "level": 1,
+        "name": {
+          "local": "Nariño",
+          "en": "Narino",
+          "slug": "narino-co52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.123",
+      "lon": "-77.429"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

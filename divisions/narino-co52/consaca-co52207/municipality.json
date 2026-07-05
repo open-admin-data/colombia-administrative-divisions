@@ -1,0 +1,45 @@
+{
+  "id": "CO52207",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Consacá",
+    "en": "Consaca",
+    "slug": "consaca-co52207"
+  },
+  "code": {
+    "id": "CO52207",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO52",
+    "level": 1,
+    "name": {
+      "local": "Nariño",
+      "en": "Narino",
+      "slug": "narino-co52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO52",
+      "level": 1,
+      "name": {
+        "local": "Nariño",
+        "en": "Narino",
+        "slug": "narino-co52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.211",
+    "lon": "-77.449"
+  },
+  "metadata": {},
+  "source": {}
+}

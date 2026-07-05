@@ -1,0 +1,45 @@
+{
+  "id": "CO15232",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Chíquiza",
+    "en": "Chiquiza",
+    "slug": "chiquiza-co15232"
+  },
+  "code": {
+    "id": "CO15232",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO15",
+    "level": 1,
+    "name": {
+      "local": "Boyacá",
+      "en": "Boyaca",
+      "slug": "boyaca-co15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO15",
+      "level": 1,
+      "name": {
+        "local": "Boyacá",
+        "en": "Boyaca",
+        "slug": "boyaca-co15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.642",
+    "lon": "-73.445"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "CO11001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bogotá, D.C.",
+      "en": "Bogota, D.C.",
+      "slug": "bogota-d-c-co11001"
+    },
+    "code": {
+      "id": "CO11001",
+      "iso": null
+    },
+    "parent": {
+      "id": "CO11",
+      "level": 1,
+      "name": {
+        "local": "Bogotá, D.C.",
+        "en": "Bogota, D.C.",
+        "slug": "bogota-d-c-co11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "CO11",
+        "level": 1,
+        "name": {
+          "local": "Bogotá, D.C.",
+          "en": "Bogota, D.C.",
+          "slug": "bogota-d-c-co11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.411",
+      "lon": "-74.184"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

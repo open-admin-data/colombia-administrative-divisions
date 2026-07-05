@@ -1,0 +1,45 @@
+{
+  "id": "CO97001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Mitú",
+    "en": "Mitu",
+    "slug": "mitu-co97001"
+  },
+  "code": {
+    "id": "CO97001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO97",
+    "level": 1,
+    "name": {
+      "local": "Vaupés",
+      "en": "Vaupes",
+      "slug": "vaupes-co97"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO97",
+      "level": 1,
+      "name": {
+        "local": "Vaupés",
+        "en": "Vaupes",
+        "slug": "vaupes-co97"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "0.961",
+    "lon": "-70.342"
+  },
+  "metadata": {},
+  "source": {}
+}

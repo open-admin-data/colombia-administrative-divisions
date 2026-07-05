@@ -1,0 +1,33 @@
+{
+  "id": "CO68",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Santander",
+    "en": "Santander",
+    "slug": "santander-co68"
+  },
+  "code": {
+    "id": "CO68",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 87
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.673",
+    "lon": "-73.386"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/co/departments/santander-co68/",
+    "api": "https://openadmindata.org/api/co/"
+  }
+}

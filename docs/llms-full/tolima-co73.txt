@@ -1,0 +1,244 @@
+# Tolima — Colombia Administrative Divisions
+
+> 47 municipalitys
+> Code: CO73
+> Coordinates: 4.1, -75.235
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Alpujarra
+
+Code: CO73024, Coordinates: 3.402, -74.943
+
+
+### Alvarado
+
+Code: CO73026, Coordinates: 4.58, -74.984
+
+
+### Ambalema
+
+Code: CO73030, Coordinates: 4.826, -74.817
+
+
+### Anzoátegui (Anzoategui)
+
+Code: CO73043, Coordinates: 4.64, -75.148
+
+
+### Armero
+
+Code: CO73055, Coordinates: 5.008, -74.86
+
+
+### Ataco
+
+Code: CO73067, Coordinates: 3.444, -75.44
+
+
+### Cajamarca
+
+Code: CO73124, Coordinates: 4.407, -75.506
+
+
+### Carmen de Apicalá (Carmen de Apicala)
+
+Code: CO73148, Coordinates: 4.161, -74.732
+
+
+### Casabianca
+
+Code: CO73152, Coordinates: 5.031, -75.165
+
+
+### Chaparral
+
+Code: CO73168, Coordinates: 3.752, -75.593
+
+
+### Coello
+
+Code: CO73200, Coordinates: 4.36, -74.919
+
+
+### Coyaima
+
+Code: CO73217, Coordinates: 3.711, -75.162
+
+
+### Cunday
+
+Code: CO73226, Coordinates: 3.946, -74.698
+
+
+### Dolores
+
+Code: CO73236, Coordinates: 3.618, -74.773
+
+
+### Espinal
+
+Code: CO73268, Coordinates: 4.176, -74.897
+
+
+### Falan
+
+Code: CO73270, Coordinates: 5.077, -74.956
+
+
+### Flandes
+
+Code: CO73275, Coordinates: 4.245, -74.856
+
+
+### Fresno
+
+Code: CO73283, Coordinates: 5.185, -75.062
+
+
+### Guamo
+
+Code: CO73319, Coordinates: 4.081, -74.979
+
+
+### Herveo
+
+Code: CO73347, Coordinates: 5.067, -75.237
+
+
+### Honda
+
+Code: CO73349, Coordinates: 5.2, -74.799
+
+
+### Ibagué (Ibague)
+
+Code: CO73001, Coordinates: 4.435, -75.219
+
+
+### Icononzo
+
+Code: CO73352, Coordinates: 4.128, -74.54
+
+
+### Lérida (Lerida)
+
+Code: CO73408, Coordinates: 4.862, -74.917
+
+
+### Líbano (Libano)
+
+Code: CO73411, Coordinates: 4.879, -75.038
+
+
+### Melgar
+
+Code: CO73449, Coordinates: 4.195, -74.676
+
+
+### Murillo
+
+Code: CO73461, Coordinates: 4.815, -75.182
+
+
+### Natagaima
+
+Code: CO73483, Coordinates: 3.542, -75.152
+
+
+### Ortega
+
+Code: CO73504, Coordinates: 3.921, -75.278
+
+
+### Palocabildo
+
+Code: CO73520, Coordinates: 5.089, -75.023
+
+
+### Piedras
+
+Code: CO73547, Coordinates: 4.496, -74.922
+
+
+### Planadas
+
+Code: CO73555, Coordinates: 3.119, -75.834
+
+
+### Prado
+
+Code: CO73563, Coordinates: 3.738, -74.864
+
+
+### Purificación (Purificacion)
+
+Code: CO73585, Coordinates: 3.858, -74.862
+
+
+### Rioblanco
+
+Code: CO73616, Coordinates: 3.474, -75.833
+
+
+### Roncesvalles
+
+Code: CO73622, Coordinates: 4.098, -75.579
+
+
+### Rovira
+
+Code: CO73624, Coordinates: 4.21, -75.339
+
+
+### Saldaña (Saldana)
+
+Code: CO73671, Coordinates: 3.906, -75.015
+
+
+### San Antonio
+
+Code: CO73675, Coordinates: 3.985, -75.486
+
+
+### San Luis
+
+Code: CO73678, Coordinates: 4.135, -75.105
+
+
+### San Sebastián de Mariquita (San Sebastian de Mariquita)
+
+Code: CO73443, Coordinates: 5.231, -74.897
+
+
+### Santa Isabel
+
+Code: CO73686, Coordinates: 4.733, -75.177
+
+
+### Suárez (Suarez)
+
+Code: CO73770, Coordinates: 4.074, -74.816
+
+
+### Valle de San Juan
+
+Code: CO73854, Coordinates: 4.194, -75.173
+
+
+### Venadillo
+
+Code: CO73861, Coordinates: 4.715, -74.92
+
+
+### Villahermosa
+
+Code: CO73870, Coordinates: 4.971, -75.142
+
+
+### Villarrica
+
+Code: CO73873, Coordinates: 3.854, -74.638
+
+

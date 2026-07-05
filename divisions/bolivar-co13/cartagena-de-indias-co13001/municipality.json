@@ -1,0 +1,45 @@
+{
+  "id": "CO13001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cartagena de Indias",
+    "en": "Cartagena de Indias",
+    "slug": "cartagena-de-indias-co13001"
+  },
+  "code": {
+    "id": "CO13001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO13",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-co13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO13",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-co13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.373",
+    "lon": "-75.507"
+  },
+  "metadata": {},
+  "source": {}
+}

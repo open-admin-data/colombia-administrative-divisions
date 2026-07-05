@@ -1,0 +1,45 @@
+{
+  "id": "CO68077",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Barbosa",
+    "en": "Barbosa",
+    "slug": "barbosa-co68077"
+  },
+  "code": {
+    "id": "CO68077",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.438",
+    "lon": "-75.329"
+  },
+  "metadata": {},
+  "source": {}
+}

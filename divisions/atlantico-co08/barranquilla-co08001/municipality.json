@@ -1,0 +1,45 @@
+{
+  "id": "CO08001",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Barranquilla",
+    "en": "Barranquilla",
+    "slug": "barranquilla-co08001"
+  },
+  "code": {
+    "id": "CO08001",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO08",
+    "level": 1,
+    "name": {
+      "local": "Atlántico",
+      "en": "Atlantico",
+      "slug": "atlantico-co08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO08",
+      "level": 1,
+      "name": {
+        "local": "Atlántico",
+        "en": "Atlantico",
+        "slug": "atlantico-co08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.716",
+    "lon": "-75.014"
+  },
+  "metadata": {},
+  "source": {}
+}

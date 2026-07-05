@@ -1,0 +1,45 @@
+{
+  "id": "CO68872",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Villanueva",
+    "en": "Villanueva",
+    "slug": "villanueva-co68872"
+  },
+  "code": {
+    "id": "CO68872",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.487",
+    "lon": "-72.766"
+  },
+  "metadata": {},
+  "source": {}
+}

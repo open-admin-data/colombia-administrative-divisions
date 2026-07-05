@@ -1,0 +1,45 @@
+{
+  "id": "CO47161",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cerro de San Antonio",
+    "en": "Cerro de San Antonio",
+    "slug": "cerro-de-san-antonio-co47161"
+  },
+  "code": {
+    "id": "CO47161",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO47",
+    "level": 1,
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-co47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO47",
+      "level": 1,
+      "name": {
+        "local": "Magdalena",
+        "en": "Magdalena",
+        "slug": "magdalena-co47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.288",
+    "lon": "-74.796"
+  },
+  "metadata": {},
+  "source": {}
+}

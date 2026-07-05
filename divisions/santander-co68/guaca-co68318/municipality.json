@@ -1,0 +1,45 @@
+{
+  "id": "CO68318",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Guaca",
+    "en": "Guaca",
+    "slug": "guaca-co68318"
+  },
+  "code": {
+    "id": "CO68318",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.93",
+    "lon": "-72.841"
+  },
+  "metadata": {},
+  "source": {}
+}

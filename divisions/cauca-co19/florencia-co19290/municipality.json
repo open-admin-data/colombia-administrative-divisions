@@ -1,0 +1,45 @@
+{
+  "id": "CO19290",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Florencia",
+    "en": "Florencia",
+    "slug": "florencia-co19290"
+  },
+  "code": {
+    "id": "CO19290",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.696",
+    "lon": "-77.092"
+  },
+  "metadata": {},
+  "source": {}
+}

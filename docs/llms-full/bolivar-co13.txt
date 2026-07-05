@@ -1,0 +1,239 @@
+# Bolivar — Colombia Administrative Divisions
+
+> 46 municipalitys
+> Code: CO13
+> Coordinates: 9.218, -74.886
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Achí (Achi)
+
+Code: CO13006, Coordinates: 8.579, -74.475
+
+
+### Altos del Rosario
+
+Code: CO13030, Coordinates: 8.744, -74.202
+
+
+### Arenal
+
+Code: CO13042, Coordinates: 8.342, -74.096
+
+
+### Arjona
+
+Code: CO13052, Coordinates: 10.179, -75.36
+
+
+### Arroyohondo
+
+Code: CO13062, Coordinates: 10.237, -75.036
+
+
+### Barranco de Loba
+
+Code: CO13074, Coordinates: 8.793, -74.163
+
+
+### Calamar
+
+Code: CO13140, Coordinates: 1.472, -72.91
+
+
+### Cantagallo
+
+Code: CO13160, Coordinates: 7.254, -74.148
+
+
+### Cartagena de Indias
+
+Code: CO13001, Coordinates: 10.373, -75.507
+
+
+### Cicuco
+
+Code: CO13188, Coordinates: 9.23, -74.677
+
+
+### Clemencia
+
+Code: CO13222, Coordinates: 10.554, -75.309
+
+
+### Córdoba (Cordoba)
+
+Code: CO13212, Coordinates: 0.793, -77.4
+
+
+### El Carmen de Bolívar (El Carmen de Bolivar)
+
+Code: CO13244, Coordinates: 9.706, -75.179
+
+
+### El Guamo
+
+Code: CO13248, Coordinates: 10.03, -74.964
+
+
+### El Peñón (El Penon)
+
+Code: CO13268, Coordinates: 6.1, -73.936
+
+
+### Hatillo de Loba
+
+Code: CO13300, Coordinates: 8.986, -74.099
+
+
+### Magangué (Magangue)
+
+Code: CO13430, Coordinates: 9.124, -74.742
+
+
+### Mahates
+
+Code: CO13433, Coordinates: 10.169, -75.165
+
+
+### Margarita
+
+Code: CO13440, Coordinates: 9.048, -74.22
+
+
+### María La Baja (Maria La Baja)
+
+Code: CO13442, Coordinates: 9.969, -75.339
+
+
+### Mompós (Mompos)
+
+Code: CO13468, Coordinates: 9.134, -74.525
+
+
+### Montecristo
+
+Code: CO13458, Coordinates: 7.954, -74.489
+
+
+### Morales
+
+Code: CO13473, Coordinates: 2.822, -76.747
+
+
+### Norosí (Norosi)
+
+Code: CO13490, Coordinates: 8.492, -74.13
+
+
+### Pinillos
+
+Code: CO13549, Coordinates: 8.898, -74.398
+
+
+### Regidor
+
+Code: CO13580, Coordinates: 8.702, -73.879
+
+
+### Río Viejo (Rio Viejo)
+
+Code: CO13600, Coordinates: 8.488, -74.043
+
+
+### San Cristóbal (San Cristobal)
+
+Code: CO13620, Coordinates: 10.368, -75.071
+
+
+### San Estanislao
+
+Code: CO13647, Coordinates: 10.363, -75.216
+
+
+### San Fernando
+
+Code: CO13650, Coordinates: 9.092, -74.361
+
+
+### San Jacinto
+
+Code: CO13654, Coordinates: 9.843, -75.125
+
+
+### San Jacinto del Cauca
+
+Code: CO13655, Coordinates: 8.251, -74.642
+
+
+### San Juan Nepomuceno
+
+Code: CO13657, Coordinates: 9.977, -75.077
+
+
+### San Martín de Loba (San Martin de Loba)
+
+Code: CO13667, Coordinates: 8.763, -74.005
+
+
+### San Pablo
+
+Code: CO13670, Coordinates: 1.677, -76.988
+
+
+### Santa Catalina
+
+Code: CO13673, Coordinates: 10.638, -75.271
+
+
+### Santa Rosa
+
+Code: CO13683, Coordinates: 1.479, -76.56
+
+
+### Santa Rosa del Sur
+
+Code: CO13688, Coordinates: 7.736, -74.265
+
+
+### Simití (Simiti)
+
+Code: CO13744, Coordinates: 7.818, -74.033
+
+
+### Soplaviento
+
+Code: CO13760, Coordinates: 10.331, -75.112
+
+
+### Talaigua Nuevo
+
+Code: CO13780, Coordinates: 9.275, -74.634
+
+
+### Tiquisio
+
+Code: CO13810, Coordinates: 9.218, -74.886
+
+
+### Turbaco
+
+Code: CO13836, Coordinates: 10.343, -75.368
+
+
+### Turbaná (Turbana)
+
+Code: CO13838, Coordinates: 10.215, -75.482
+
+
+### Villanueva
+
+Code: CO13873, Coordinates: 4.487, -72.766
+
+
+### Zambrano
+
+Code: CO13894, Coordinates: 9.765, -74.899
+
+

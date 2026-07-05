@@ -1,0 +1,45 @@
+{
+  "id": "CO91669",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Santander",
+    "en": "Puerto Santander",
+    "slug": "puerto-santander-co91669"
+  },
+  "code": {
+    "id": "CO91669",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO91",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-co91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO91",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-co91"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.324",
+    "lon": "-72.409"
+  },
+  "metadata": {},
+  "source": {}
+}

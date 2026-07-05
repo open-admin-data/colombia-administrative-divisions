@@ -1,0 +1,45 @@
+{
+  "id": "CO68207",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Concepción",
+    "en": "Concepcion",
+    "slug": "concepcion-co68207"
+  },
+  "code": {
+    "id": "CO68207",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO68",
+    "level": 1,
+    "name": {
+      "local": "Santander",
+      "en": "Santander",
+      "slug": "santander-co68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO68",
+      "level": 1,
+      "name": {
+        "local": "Santander",
+        "en": "Santander",
+        "slug": "santander-co68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.794",
+    "lon": "-72.6"
+  },
+  "metadata": {},
+  "source": {}
+}

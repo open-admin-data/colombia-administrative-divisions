@@ -1,0 +1,45 @@
+{
+  "id": "CO41006",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Acevedo",
+    "en": "Acevedo",
+    "slug": "acevedo-co41006"
+  },
+  "code": {
+    "id": "CO41006",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO41",
+    "level": 1,
+    "name": {
+      "local": "Huila",
+      "en": "Huila",
+      "slug": "huila-co41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO41",
+      "level": 1,
+      "name": {
+        "local": "Huila",
+        "en": "Huila",
+        "slug": "huila-co41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.712",
+    "lon": "-75.991"
+  },
+  "metadata": {},
+  "source": {}
+}

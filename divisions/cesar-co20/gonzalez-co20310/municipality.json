@@ -1,0 +1,45 @@
+{
+  "id": "CO20310",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "González",
+    "en": "Gonzalez",
+    "slug": "gonzalez-co20310"
+  },
+  "code": {
+    "id": "CO20310",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO20",
+    "level": 1,
+    "name": {
+      "local": "Cesar",
+      "en": "Cesar",
+      "slug": "cesar-co20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO20",
+      "level": 1,
+      "name": {
+        "local": "Cesar",
+        "en": "Cesar",
+        "slug": "cesar-co20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.395",
+    "lon": "-73.38"
+  },
+  "metadata": {},
+  "source": {}
+}

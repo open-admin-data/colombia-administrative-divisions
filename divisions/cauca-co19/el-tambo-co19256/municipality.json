@@ -1,0 +1,45 @@
+{
+  "id": "CO19256",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "El Tambo",
+    "en": "El Tambo",
+    "slug": "el-tambo-co19256"
+  },
+  "code": {
+    "id": "CO19256",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO19",
+    "level": 1,
+    "name": {
+      "local": "Cauca",
+      "en": "Cauca",
+      "slug": "cauca-co19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO19",
+      "level": 1,
+      "name": {
+        "local": "Cauca",
+        "en": "Cauca",
+        "slug": "cauca-co19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.433",
+    "lon": "-77.392"
+  },
+  "metadata": {},
+  "source": {}
+}

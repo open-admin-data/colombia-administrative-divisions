@@ -1,0 +1,45 @@
+{
+  "id": "CO50689",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Martín",
+    "en": "San Martin",
+    "slug": "san-martin-co50689"
+  },
+  "code": {
+    "id": "CO50689",
+    "iso": null
+  },
+  "parent": {
+    "id": "CO50",
+    "level": 1,
+    "name": {
+      "local": "Meta",
+      "en": "Meta",
+      "slug": "meta-co50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "CO50",
+      "level": 1,
+      "name": {
+        "local": "Meta",
+        "en": "Meta",
+        "slug": "meta-co50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.523",
+    "lon": "-72.92"
+  },
+  "metadata": {},
+  "source": {}
+}
