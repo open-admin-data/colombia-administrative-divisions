@@ -3,7 +3,7 @@
 > 30 municipalitys
 > Code: CO23
 > Coordinates: 8.63, -75.61
-> Last updated: 2026-07-05. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Municipalitys
 

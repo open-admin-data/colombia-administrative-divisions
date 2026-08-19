@@ -3,7 +3,7 @@
 > 29 municipalitys
 > Code: CO50
 > Coordinates: 3.231, -73.139
-> Last updated: 2026-07-05. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Municipalitys
 

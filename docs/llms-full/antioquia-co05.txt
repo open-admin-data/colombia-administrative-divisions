@@ -3,7 +3,7 @@
 > 125 municipalitys
 > Code: CO05
 > Coordinates: 7.035, -75.885
-> Last updated: 2026-07-05. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Municipalitys
 

@@ -3,7 +3,7 @@
 > 7 municipalitys
 > Code: CO81
 > Coordinates: 6.533, -71.084
-> Last updated: 2026-07-05. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Municipalitys
 
