@@ -11,9 +11,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-08-19 |
+| Last Updated | 2026-08-20 |
 | Website | [openadmindata.org/co](https://openadmindata.org/co/) |
 | API | [openadmindata.org/api/co](https://openadmindata.org/api/co/) |
+| Flag | [PNG](https://onlygames.me/flags-png/co/) · [SVG](https://onlygames.me/flags-svg/co/) · [PDF](https://onlygames.me/flags-pdf/co/) |
 | National Anthem | [🎵 Listen & Download Colombia National Anthem MP3](https://onlygames.me/national-anthems/co/) |
 
 ## Browse by Department
