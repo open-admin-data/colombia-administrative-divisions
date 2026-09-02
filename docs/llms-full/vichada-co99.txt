@@ -3,7 +3,7 @@
 > 4 municipalitys
 > Code: CO99
 > Coordinates: 4.338, -69.243
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Municipalitys
 

@@ -3,7 +3,7 @@
 > 19 municipalitys
 > Code: CO85
 > Coordinates: 5.585, -71.643
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Municipalitys
 

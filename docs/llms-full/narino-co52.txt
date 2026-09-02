@@ -3,7 +3,7 @@
 > 64 municipalitys
 > Code: CO52
 > Coordinates: 1.503, -77.98
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Municipalitys
 

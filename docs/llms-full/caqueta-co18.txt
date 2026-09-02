@@ -3,7 +3,7 @@
 > 16 municipalitys
 > Code: CO18
 > Coordinates: 0.845, -73.774
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Municipalitys
 
