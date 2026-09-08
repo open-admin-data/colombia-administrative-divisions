@@ -3,7 +3,7 @@
 > 40 municipalitys
 > Code: CO54
 > Coordinates: 8.051, -72.88
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Municipalitys
 

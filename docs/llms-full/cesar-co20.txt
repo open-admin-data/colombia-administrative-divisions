@@ -3,7 +3,7 @@
 > 25 municipalitys
 > Code: CO20
 > Coordinates: 9.517, -73.516
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Municipalitys
 

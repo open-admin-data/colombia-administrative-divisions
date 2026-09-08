@@ -3,7 +3,7 @@
 > 30 municipalitys
 > Code: CO47
 > Coordinates: 10.372, -74.072
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Municipalitys
 
